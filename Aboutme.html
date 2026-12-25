@@ -4,7 +4,7 @@
 -->
 <html lang="en">
 	<head>
-		<title>Erika Hernandez | IT Projects &amp; Clinic Shift</title>
+		<title>Erika Hernandez | Server Room Cleanup &amp; IT Asset Lab</title>
 <meta name="description" content="Erika Hernandez leads secure IT operations, teaches cybersecurity at Weber State University, and studies cyber defense at Dakota State University.">
 		<!-- This is for the image on the title bar -->
 		<link rel="icon" href="images/letterHnew.png" type="images/">
@@ -186,7 +186,7 @@
   #main[data-twe-theme="gaming"] :is(.soc-card,.cyber-console) { color: #e6edf9; background: #121d32; border: 1px solid #485984; }
   #main[data-twe-theme="gaming"] .status { color: #91f8e5; }
   #main[data-twe-theme="gaming"] .status.warning { color: #ffd28d; }
-  #main[data-twe-theme="gaming"] button:not([data-theme-choice]) { color: #91f8e5 !important; box-shadow: inset 0 0 0 2px #528f99; }
+  #main[data-twe-theme="gaming"] button:not([data-theme-choice]):not(.project button) { color: #91f8e5 !important; box-shadow: inset 0 0 0 2px #528f99; }
   #main footer .pagination {
     display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem; width: auto;
   }
@@ -836,36 +836,42 @@
 #main .project h2{font:800 clamp(1.9rem,4vw,3rem)/1.1 system-ui,sans-serif;letter-spacing:-.04em}
 #main .project h3{font:750 1.35rem/1.25 system-ui,sans-serif}
 .project .tag{font:bold .85rem/1.5 monospace;color:var(--accent);letter-spacing:.09em;text-transform:uppercase;display:block;margin-bottom:.55rem}
-#consoleBox{border:1px solid var(--edge);border-radius:15px;overflow:hidden;background:var(--paper);margin:1.6rem 0}
-.shiftHead{display:grid;grid-template-columns:1fr 1fr;align-items:center;background:#0d1731;color:white;gap:1rem;padding:1.25rem 1.6rem}
-#sky{width:100%;display:block}
-#meters{font:bold .9rem/1.6 monospace}
-#meters span{float:right}
-#meters i{display:block;height:9px;background:#354565;margin:.25rem 0 .6rem;border-radius:2px;overflow:hidden}
-#meters b{display:block;height:100%;background:#75f6d2;transition:width .35s}
-#meters i:nth-of-type(2) b{background:#b8a3ff}
-#meters i:last-child{background:repeating-linear-gradient(90deg,#ffd387 0 calc(100% / 6 - 3px),transparent 0 calc(100% / 6)),#354565}
-#meters i:last-child b{background:#354565;float:right}
-#stage{padding:clamp(1rem,3vw,2rem);outline:none;scroll-margin:12px}
-#main[data-twe-theme] #stage button,#main #resetShift{display:flex;align-items:center;justify-content:space-between;white-space:normal;gap:1rem;width:100%;height:auto;min-height:48px;margin:.6rem 0;padding:.85rem 1rem;border:1px solid var(--edge);border-radius:9px;background:var(--panel);color:var(--ink)!important;box-shadow:none;text-align:left;cursor:pointer;font:600 1rem/1.4 system-ui,sans-serif;text-transform:none;letter-spacing:normal}
-#main #stage button:is(:hover,:focus-visible){border-color:var(--accent);box-shadow:0 3px 10px #48519025}
-#stage button small{flex-shrink:0;color:var(--accent);font:bold .87rem monospace}
-#main[data-twe-theme] #stage button.next{background:var(--accent);color:var(--paper)!important;width:auto}
-#main #resetShift{width:auto;background:none;color:var(--accent)!important;margin:0;padding:.5rem;border:none;text-decoration:underline;font-size:.91rem}
-.shiftFoot{display:flex;justify-content:space-between;align-items:center;padding:.4rem 1.4rem;background:var(--panel);font:600 .83rem system-ui}
-#stage aside{background:var(--msg);border-radius:9px;padding:1rem;margin:1rem 0;font:1rem/1.55 system-ui}
-#stage details,.project-grid figcaption{font:1rem/1.55 system-ui;padding:.7rem 0}
-#stage summary{cursor:pointer;font-weight:700}
-#stage details{border-top:1px solid var(--edge)}
-.project-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem}
-.project-grid img,.project video{width:100%;display:block;border-radius:.6rem;background:var(--panel)}
-.project-grid img{aspect-ratio:4/3;object-fit:contain}
-.project video{max-height:26rem;background:#081023}
 .project a{color:var(--accent)}
-.project-grid a{display:block;border:none}
-.project .introSplit{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;margin:1.5rem 0}
-@media(max-width:660px){.project-grid,.project .introSplit,.shiftHead{grid-template-columns:1fr;gap:.65rem}.shiftHead{padding:1rem}#sky{max-height:95px}#main .project p{font-size:1rem}#main #stage button{gap:.5rem;padding:.75rem}.portfolio-status-bar{flex-wrap:wrap;justify-content:center}}
-@media(prefers-reduced-motion:reduce){#professional-hero *,#meters b{animation:none!important;transition:none!important}}
+.project .pair,.bench{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1rem,3vw,2.3rem);align-items:center;margin:1.6rem 0}
+.project .pair>* ,.bench>*{min-width:0}
+#main .project button{box-sizing:border-box;display:block;background:var(--paper);color:var(--ink)!important;box-shadow:none;border:1px solid var(--edge);border-radius:9px;height:auto;min-height:46px;white-space:normal;letter-spacing:normal;text-transform:none;font:650 1rem/1.35 system-ui;padding:.72rem 1rem;cursor:pointer}
+#main .project button:hover{border-color:var(--accent)}
+#main #compare{perspective:1200px;width:100%;text-align:left;background:none;padding:0;border:0}
+#turn{display:grid;transform-style:preserve-3d;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+#compare[aria-pressed=true] #turn{transform:rotateY(180deg)}
+.face{grid-area:1/1;position:relative;backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden;border-radius:12px;background:#0a1224}
+.face:last-child{transform:rotateY(180deg)}
+.face em{position:absolute;left:12px;top:12px;background:#10192eee;color:white;border:1px solid #ffffff70;padding:.4rem .9rem;font:700 .92rem system-ui;border-radius:20px}
+.face:last-child em{background:#8fffe1;color:#081829}
+.project img,.project video{display:block;width:100%;object-fit:contain;background:#0a1224;aspect-ratio:4/3;border-radius:12px}
+#flipHint{display:block;padding:.85rem 0 .2rem;color:var(--accent)}
+#main .project figcaption{font-size:.93rem;margin-top:.5rem}
+.project figure a{display:block;border:0}
+.project figure a img{transition:transform .25s,box-shadow .25s}
+.project figure a:hover img{transform:translateY(-3px);box-shadow:0 7px 23px #665ba345}
+.bench{background:var(--panel);border:1px solid var(--edge);border-radius:16px;padding:clamp(.8rem,2vw,1.6rem);align-items:start}
+#cabinet{background:linear-gradient(135deg,#293959,#0c1223);border:5px solid #253450;box-shadow:inset 0 0 0 2px #42506f,0 7px 16px #09142a30;border-radius:12px;padding:1rem .85rem;font:700 .85rem/1.6 monospace;color:#bcceec}
+#cabinet .rail{display:flex;justify-content:space-between;gap:.3rem;align-items:center}
+#count{color:#8fffe1}
+#main #cabinet button{position:relative;width:100%;background:#121e35;color:#eef4ff!important;border-radius:5px;border:1px solid #52617c;padding:.44rem .6rem;display:grid;grid-template-columns:2rem 1fr 1.45rem;gap:.35rem;align-items:center;margin:.52rem 0;font:bold .95rem monospace;text-align:left}
+#main #cabinet button:is([aria-pressed=true],:hover){border-color:#8fffe1;background:#233852;box-shadow:0 0 0 1px #8fffe1}
+#main #cabinet button:disabled{color:#92fada!important;opacity:1;cursor:default;background:#0e3037;border-color:#296259;box-shadow:none}
+#cabinet svg{width:100%;height:38px;display:block}
+#cabinet small{color:#9cf8e4;font-size:1.1rem}
+#main #choices button{width:100%;margin:.45rem 0;text-align:left}
+#main #choices button:hover{color:var(--accent)!important}
+#main #choices button:disabled{opacity:.65;cursor:default}
+#main #restart{background:none;border:none;color:var(--accent)!important;text-decoration:underline;margin:auto;padding:.4rem}
+#main #feedback:not(:empty){background:var(--paper);border-left:4px solid var(--accent);padding:.75rem;font-size:.94rem;margin:.85rem 0 0}
+#main #feedback.good{background:var(--msg)}
+#main .project .rule{padding:1rem 1.25rem;border-left:4px solid var(--accent);background:var(--panel);max-width:none}
+@media(max-width:760px){.project .pair,.bench{grid-template-columns:1fr;gap:1rem}.portfolio-status-bar{flex-wrap:wrap;justify-content:center}#cabinet{padding:.5rem}#main #cabinet button{min-height:44px;margin:.32rem 0;padding:.25rem .55rem}#cabinet svg{height:32px}#main .project p{font-size:1rem}}
+@media(prefers-reduced-motion:reduce){#professional-hero *,#turn,.project figure a img{animation:none!important;transition:none!important}}
 </style>
 </head>
 	<body class="is-preload">
@@ -898,8 +904,8 @@
     <h1><span class="twe-tv-name"><span class="twe-crt-title" data-text="Erika Hernandez">Erika Hernandez</span></span></h1>
 
 <div class="professional-title">IT projects &amp; cybersecurity labs</div>
-<p class="professional-description">How do you keep a clinic running when four security alerts arrive at once? Take my seat as IT lead, then explore a real server room cleanup I worked on.</p>
-<div class="professional-actions"><a class="hero-primary" href="#main">Play Clinic Shift</a><a class="hero-secure" href="#rack">View server project</a></div>
+<p class="professional-description">One unlabeled cable can turn a quick repair into an outage. See how I helped organize a server room, then try sorting a rack yourself.</p>
+<div class="professional-actions"><a class="hero-primary" href="#main">See the cleanup</a><a class="hero-secure" href="#lab">Try the rack challenge</a></div>
 </div></section>
 <script>
   function updatePortfolioClock() {
@@ -1085,108 +1091,140 @@
   </script>
 
 
-<section class="project" id="shift" aria-labelledby="shift-title">
-<span class="tag">Interactive lab &nbsp; / &nbsp; Fictional scenario</span>
-<h2 id="shift-title">Clinic Shift: You’re the IT lead</h2>
-<p>Four alerts land before the clinics open. You have six staff hours. Can you finish with security and service both at 80 or higher? Save at least one hour for each remaining alert.</p>
-<div id="consoleBox">
-<div class="shiftHead">
-<svg id="sky" viewBox="0 0 320 116" aria-hidden="true" shape-rendering="crispEdges">
-<defs>
-<linearGradient id="dawn" x2="0" y2="1"><stop stop-color="#131e43"/><stop offset="1" stop-color="#7056a6"/></linearGradient>
-<pattern id="lit" width="14" height="12" patternUnits="userSpaceOnUse"><path fill="#96d4f8" d="M2 2h8v6H2z"/></pattern>
-<g id="tree"><path fill="#967ba8" d="M0 0h4v-22H0z"/><path fill="#2ba5a1" d="M-8-10v-16h5v-10H7v10h5v16z"/></g>
-</defs>
-<rect width="320" height="116" fill="url(#dawn)"/>
-<circle cx="263" cy="37" r="21" fill="#ffcf96"/>
-<path fill="#343965" d="M0 27h20v32h8V42h19v21h14V28h18v50h151V55h14V41h9v-9h10v28h15V44h21v-9h21v70H0z"/>
-<path fill="#131f3f" d="M48 98V51h65V17h94v34h65v47z"/>
-<path fill="#758abd" d="M52 96V55h65V21h86v34h65v41z"/>
-<path id="windows" fill="url(#lit)" d="M56 60h56v32H56zM210 60h56v32h-56zM126 48h70v19h-70z"/>
-<path fill="#16294a" d="M134 98V70h52v28zM0 98h320v18H0z"/>
-<path fill="#72f3ce" d="M156 24h8v7h7v8h-7v7h-8v-7h-7v-8h7zM140 76h18v22h-18zM162 76h18v22h-18z"/>
-<path stroke="#667baa" stroke-width="2" stroke-dasharray="18 12" d="M0 109h320"/>
-<use href="#tree" x="28" y="98"/><use href="#tree" x="288" y="98"/>
-<g id="signals"></g></svg>
-<div id="meters" aria-live="polite"></div></div>
-<div id="stage" tabindex="-1" aria-live="polite"><noscript>Enable JavaScript to play Clinic Shift.</noscript></div>
-<div class="shiftFoot"><span>Practice simulation · Illustrative scores</span><button id="resetShift" type="button">Restart</button></div>
+<section id="rack" class="project" aria-labelledby="rackTitle">
+<span class="tag">Infrastructure project / February 2022</span>
+<h2 id="rackTitle">What’s actually in the rack?</h2>
+<p>Imagine a clinic loses its connection. You find the switch, but the cables have no labels and the person who installed them left years ago. Which connection can you touch without taking another team offline?</p>
+<div class="pair">
+<figure>
+<button type="button" id="compare" aria-label="Show the rack after cleanup" aria-pressed="false">
+<span id="turn">
+<span class="face"><img src="images/14thbefore.png" alt="14th floor rack with tangled cabling before cleanup"><em>Before</em></span>
+<span class="face"><img src="images/14thrackafter.png" alt="Organized 14th floor rack after cleanup"><em>After</em></span>
+</span><span id="flipHint">↻ Hover or tap to compare</span></button>
+<figcaption>Open full photo: <a style="display:inline" href="images/14thbefore.png">Before</a> · <a style="display:inline" href="images/14thrackafter.png">After</a></figcaption>
+</figure>
+<div><span class="tag">14th floor / Server room</span><h3>Why I took on this cleanup</h3>
+<p>Years of changes and staff turnover had left the team with tangled cables and gaps in the documentation. Even a routine repair meant spending time figuring out what went where.</p>
+<p>I helped identify unused cabling, organize the remaining runs and improve the labels. That made it easier for the next technician to follow a connection and troubleshoot without guessing.</p>
+<a href="images/14thrackbefore.png">See another view of the original rack ↗</a></div>
 </div>
-<p><strong>Why I built this:</strong> At MLPT, I led IT and security for more than 60 clinics. In my classroom, I ask students to explain who their decisions affect and how they’ll know a fix worked. This exercise brings those two parts of my work together.</p>
+<div class="pair">
+<figure><video id="cleanup" controls autoplay muted loop playsinline preload="auto" poster="images/14thrackbefore.png" aria-label="Video of the server room cleanup"><source src="images/ServerCleanUp.mp4" type="video/mp4"></video><figcaption>Server room cleanup · <a style="display:inline" href="images/ServerCleanUp.mp4">Open video</a></figcaption></figure>
+<div><h3>Why “just in case” piles up</h3>
+<p>When a ticket is urgent, updating the rack diagram can wait. A technician saves an old switch because a replacement might take weeks. A new team inherits it and nobody knows whether it still works.</p>
+<p>A tested spare can save a shift. An unmarked spare can waste one. I want the team to know what each device supports, who owns it and when someone last checked it.</p></div>
+</div>
+<p class="rule"><strong>My handoff test:</strong> If I’m out tomorrow, can another technician trace the connection, identify who depends on it and explain what would happen if it went offline?</p>
+</section>
+<section class="project" id="lab" aria-labelledby="labTitle">
+<span class="tag">Interactive lab / Practice rack</span>
+<h2 id="labTitle">Keep it, check it or retire it?</h2>
+<p>Five items are waiting for a decision. Select a numbered slot, read the evidence and choose the safest next step. Clear all five without guessing what’s safe to unplug.</p>
+<div class="bench">
+<div id="cabinet"><div class="rail">RACK 14 <span id="count">0 / 5 resolved</span></div><div id="slots"></div><div class="rail">● ● ● <span>TRAINING UNIT</span></div></div>
+<div><div id="task" aria-live="polite"><span class="tag" id="unit"></span><h3 id="item"></h3><p id="clue"></p></div>
+<div id="choices"><button type="button">Keep &amp; label</button><button type="button">Verify first</button><button type="button">Retire safely</button></div>
+<p id="feedback" role="status" aria-live="polite"></p><button id="restart" type="button">Start over</button>
+<noscript>Enable JavaScript to sort the rack.</noscript></div>
+</div>
+<p>At MLPT, I led IT and security across more than 60 clinics. Today, I teach students to explain the evidence behind a decision. This practice rack uses fictional examples so you can try that process yourself.</p>
+<a href="programming.html">Explore my teaching →</a>
+</section>
+<section class="project" id="retired">
+<span class="tag">Project closeout</span><h2>Where the old equipment went</h2>
+<div class="pair">
+<figure><a href="images/cables.png"><img loading="lazy" src="images/cables.png" alt="Cabling removed during the cleanup"></a><figcaption><strong>Unused cables.</strong> Separating the excess made the remaining connections easier to follow.</figcaption></figure>
+<figure><a href="images/donated.png"><img loading="lazy" src="images/donated.png" alt="Equipment sorted for electronics recycling"></a><figcaption><strong>Retired equipment.</strong> We sorted the materials and sent them to an electronics recycler.</figcaption></figure>
+</div>
+<p>For future cleanups, I’d make the inventory update part of closing each change ticket. Record the port, device, owner and date. For equipment that stores data, confirm approved sanitization or destruction before it leaves custody.</p>
 <a href="career.html">Explore my IT experience →</a>
 </section>
 <script>
 (()=>{
-const cases=[
-["Vendor access","An unfamiliar vendor account is active. The clinic manager says a technician is due today, but there’s no work order.",[
-["Pause that session and call the vendor’s verified contact.",1,6,0,"You catch an expired contract. Other support sessions continue."],
-["Pause all vendor connections and review every contract.",2,8,-14,"Access is contained, but scheduled equipment support stops at three clinics."],
-["Keep the session open while you look for the ticket.",1,-17,4,"Support continues, but an unverified account stays connected."]],
-"I’d pause the specific session, preserve the logs and verify the work order with a known contact. That contains the risk without stopping unrelated support."],
-["A missed backup","The overnight backup failed. Yesterday’s copy exists, but no one has verified that it restores.",[
-["Restart the job and check for a green status.",1,1,-9,"The retry finishes, but the team still doesn’t know whether records can be recovered."],
-["Check the failure, retry and test a restore in isolation.",2,9,8,"A test restore proves the team can recover the records without interrupting check-in."],
-["Wait for the next scheduled run and alert the team.",1,-11,2,"Staff stay available now, but the recovery gap keeps growing."]],
-"I’d spend the extra hour here. A completed job is useful, but a successful restore is the evidence I want before reporting that recovery works."],
-["Shared administrator login","Two technicians use one admin login. Their individual accounts already have the right permissions and multifactor authentication.",[
-["Rotate the shared password and keep using it.",1,-10,2,"The old password stops working, but the audit trail still can’t distinguish the technicians."],
-["Rebuild every support account before reopening the queue.",2,7,-12,"The rebuild works, but avoidable delays pile up in the support queue."],
-["Verify both named accounts, then retire the shared login.",1,8,3,"Both technicians keep working. The audit trail now ties each change to a person."]],
-"I’d test individual access first, then remove the shared login. That gives the team accountability without locking anyone out."],
-["A critical patch","The scheduling server needs an urgent update. A standby server is available, and the morning appointment rush is starting.",[
-["Patch the live server immediately without switching over.",1,6,-20,"The update succeeds, but reception loses scheduling during check-in."],
-["Test on standby, switch traffic, then patch and verify.",2,10,9,"Staff keep scheduling visits while both systems receive the update."],
-["Limit exposure and book the next maintenance window.",1,-6,3,"Check-in continues. The vulnerability remains until the scheduled work is complete."]],
-"I’d test the standby server, confirm a rollback plan and verify scheduling after the switch. If time runs short, I’d document temporary safeguards and assign an owner and deadline."]];
-const $=id=>document.getElementById(id), stage=$('stage');
-let history,security,service,hours;
-const signed=n=>n>0?'+'+n:String(n);
-function meters(){
- $('meters').innerHTML=[['Security',security],['Service',service],['Staff hours',hours]].map(([name,n],i)=>name+'<span>'+n+' / '+(i===2?6:100)+'</span><i><b style="width:'+(i===2?(6-n)*100/6:n)+'%"></b></i>').join('');
- $('windows').setAttribute('fill',service<70?'#e59972':'url(#lit)');
- $('signals').innerHTML=cases.map((_,i)=>'<rect x="'+(7+i*15)+'" y="6" width="11" height="7" fill="'+(i<history.length?'#77f7cd':i===history.length?'#ffd387':'#596189')+'"/>').join('');
+const el=id=>document.getElementById(id);
+const compare=el('compare');
+let pinned=false;
+function flip(on){
+ compare.setAttribute('aria-pressed',String(on));
+ el('flipHint').textContent=on?(pinned?'↻ Tap or click to see before':'↻ Click to hold this view'):'↻ Hover or tap to compare';
 }
-function show(html,focus=true){
- stage.innerHTML=html; meters();
- if(focus){stage.focus({preventScroll:true});if(stage.getBoundingClientRect().top<0||stage.getBoundingClientRect().bottom>innerHeight)stage.scrollIntoView({block:'start'})}
+compare.onpointerenter=e=>{if(e.pointerType==='mouse')flip(true)};
+compare.onpointerleave=()=>flip(pinned);
+compare.onclick=()=>{pinned=!pinned;flip(pinned)};
+compare.onkeydown=e=>{if(e.key==='Escape'){pinned=false;flip(false)}};
+const video=el('cleanup');
+video.muted=true;
+video.play()?.catch(()=>{ /* Native controls remain available. */ });
+const items=[
+['A cable with no label','The port light is dark. The diagram is out of date, and the cable disappears into a wall.',1,'A dark port can belong to a powered-off device. Trace both ends and confirm the owner before changing anything.','Trace both ends first. A dark light alone doesn’t tell you whether the device is retired.'],
+['The spare switch','The model matches the active switches. It passed a test last week and is listed in the recovery plan.',0,'A tested, compatible spare has a job. Label its location and next test date so the team can find it.','The recovery plan already identifies this tested spare. Losing it could extend an outage.'],
+['An old backup drive','The records owner approved disposal, the retention period has ended and the replacement was tested. The drive still contains data.',2,'Keep the drive secure through approved sanitization or destruction. Document the result before recycling.','The owner approved retirement. The data still requires secure handling, so ordinary recycling is not enough.'],
+['The “temporary” router','A note says “vendor demo.” It still has power, but no one on shift knows who uses it or what network it serves.',1,'Check the inventory and vendor records with the network team. An unknown device may expose access or support a live service.','The note is not proof. Changing a live device without confirming its purpose could interrupt service.'],
+['A box of patch cords','Both ends are disconnected. These cords failed testing, and the team already has working replacements.',2,'Separate failed cords from usable stock and route them to electronics recycling. That keeps a known fault out of the next repair.','The cords have already failed testing. Putting them back with good spares could cause another outage.']
+];
+const slots=el('slots'),choices=Array.from(el('choices').querySelectorAll('button'));
+const labels=['Kept','To verify','To retire'];
+let order,current,done,missed;
+function art(i){
+ const ports=Array.from({length:10},(_,j)=>'<rect x="'+(5+19*j)+'" y="9" width="15" height="14" fill="#091022" stroke="#7388a5"/><path stroke="'+(j%3===0?'#7cf9c3':'#f8bc63')+'" stroke-width="2" d="M'+(7+j*19)+' 6h5"/>').join('');
+ const hardware=[
+ ports+'<path d="M12 16v11C12 43 89 10 100 34S171 19 171 16" stroke="#ae99ff" stroke-width="4" fill="none"/>',
+ ports+'<path stroke="#6c8199" stroke-width="3" stroke-dasharray="4" d="M6 31H186"/>',
+ '<rect x="6" y="4" width="179" height="31" rx="4" fill="#344864"/><circle cx="25" cy="19" r="11" fill="#98adc3"/><circle cx="25" cy="19" r="4" fill="#263448"/><path stroke="#f3b96b" stroke-width="12" d="M53 19h60"/><path stroke="#a0b3cc" stroke-width="17" stroke-dasharray="3" d="M132 19h45"/>',
+ '<path d="M20 24V2M169 24V2" stroke="#8b9abb" stroke-width="4"/><rect x="8" y="17" width="174" height="18" rx="4" fill="#526787"/><path stroke="#91ffcb" stroke-width="4" stroke-dasharray="4 7" d="M23 26h60"/><path stroke="#172441" stroke-width="8" stroke-dasharray="3" d="M110 26h58"/>',
+ ['#75cbff','#ad91ff','#f4bf66'].map((color,j)=>'<ellipse cx="'+(44+50*j)+'" cy="20" rx="36" ry="13" stroke="'+color+'" stroke-width="4" fill="none"/>').join('')];
+ return '<svg viewBox="0 0 192 40" aria-hidden="true">'+hardware[i]+'</svg>';
 }
-function play(focus=true){
- const i=history.length;
- if(i===4)return finish();
- const [title,story,choices]=cases[i];
- const blocked=hours===4-i;
- show('<span class="tag">Alert '+(i+1)+' / 4 · '+hours+' staff hours left</span><h3>'+title+'</h3><p>'+story+'</p>'+choices.map(([action,cost],j)=>'<button type="button" data-pick="'+j+'" '+(blocked&&cost>1?'disabled style="opacity:.55;cursor:not-allowed"':'')+'>'+action+'<small>'+cost+' h</small></button>').join('')+(blocked?'<p>Only one hour per alert remains.</p>':''),focus);
+function select(n){
+ current=n;
+ Array.from(slots.children).forEach((b,j)=>b.setAttribute('aria-pressed',String(j===n)));
+ const item=items[order[n]];
+ el('unit').textContent='Slot 0'+(n+1);
+ el('item').textContent=item[0];
+ el('clue').textContent=item[1];
+ choices.forEach(b=>b.disabled=false);
 }
-function choose(j){
- const i=history.length,[name,,choices,why]=cases[i], [action,cost,s,v,msg]=choices[j];
- if(cost>hours-(3-i))return;
- hours-=cost; security+=s;service+=v;history.push({name,action,msg,s,v,why});
- show('<span class="tag">Decision '+(i+1)+' / 4 · '+hours+' h left</span><h3>'+name+'</h3><p>'+msg+'</p><strong>Security '+signed(s)+' &nbsp; · &nbsp; Service '+signed(v)+'</strong><aside><strong>My approach</strong><br>'+why+'</aside><button class="next" data-next>'+(i===3?'Review your shift':'Next alert')+' →</button>');
+function feedback(text,good=false){
+ el('feedback').textContent=text;el('feedback').className=good?'good':'';
 }
-function finish(){
- const win=security>=80&&service>=80;
- show('<span class="tag">Shift complete · '+(6-hours)+' of 6 hours used</span><h3>'+(win?'Both targets met':security<80&&service<80?'Both targets need work':security<80?'Security fell short':'Service fell short')+'</h3><p>Security: '+security+'/100 · Service: '+service+'/100. '+(win?'You balanced risk and clinic access.':'Try a different allocation of staff hours to reach 80 in both areas.')+'</p>'+history.map(h=>'<details><summary>'+h.name+' · Security '+signed(h.s)+' / Service '+signed(h.v)+'</summary><b>Your choice:</b> '+h.action+' '+h.msg+'<br><b>My approach:</b> '+h.why+'</details>').join('')+'<button class="next" data-replay>Play again ↻</button>');
+function resolve(choice){
+ if(done.has(current))return;
+ const [name,,correct,why,hint]=items[order[current]];
+ if(choice!==correct){missed.add(current);feedback('Try again. '+hint);return}
+ done.add(current);
+ const b=slots.children[current];
+ b.disabled=true;b.setAttribute('aria-pressed','false');
+ b.innerHTML='0'+(current+1)+'<span>'+labels[correct]+'</span><small>✓</small>';
+ b.setAttribute('aria-label',name+': '+labels[correct]);
+ el('count').textContent=done.size+' / 5 resolved';
+ feedback(name+' · '+why,true);
+ if(done.size===5){
+  el('unit').textContent='Rack complete';
+  el('item').textContent=(5-missed.size)+' of 5 right on the first try';
+  el('clue').textContent='One tested spare stays. Two items need investigation and two go through retirement. The next technician now has a clear handoff.';
+  el('choices').hidden=true;el('restart').textContent='Play again';el('restart').focus({preventScroll:true});
+ }else{
+  select(order.findIndex((_,j)=>!done.has(j)));
+  
+ }
 }
-function reset(focus=true){security=65;service=72;hours=6;history=[];play(focus)}
-stage.addEventListener('click',e=>{const btn=e.target.closest('button');if(!btn||btn.disabled)return;if(btn.hasAttribute('data-pick'))choose(Number(btn.dataset.pick));else if(btn.hasAttribute('data-next'))play();else reset()});
-$('resetShift').onclick=()=>reset();reset(false);
+function start(shuffle){
+ done=new Set();missed=new Set();order=items.map((_,i)=>i);
+ if(shuffle)for(let i=4;i>0;i--){const j=Math.floor(Math.random()*(i+1));[order[i],order[j]]=[order[j],order[i]]}
+ slots.replaceChildren();
+ order.forEach((i,n)=>{
+  const button=document.createElement('button');button.type='button';
+  button.innerHTML='0'+(n+1)+art(i)+'<small>›</small>';
+  button.setAttribute('aria-label','Slot '+(n+1)+': '+items[i][0]);
+  button.onclick=()=>{select(n);feedback('')};slots.append(button);
+ });
+ el('choices').hidden=false;el('restart').textContent='Start over';el('count').textContent='0 / 5 resolved';feedback('');select(0)
+}
+choices.forEach((button,i)=>button.onclick=()=>resolve(i));
+el('restart').onclick=()=>start(true);start(false);
 })();
 </script>
-<section id="rack" class="project">
-<span class="tag">Infrastructure project / February 2022</span>
-<h2>Making a server rack easier to troubleshoot</h2>
-<div class="introSplit">
-<div><p>On the 14th floor, years of cabling changes and gaps in documentation made it hard to trace connections. A technician looking for a single port had to untangle the history of the rack first.</p>
-<p>I helped identify unused cables, organize the remaining runs and improve the labels. The goal was simple: give the next technician a clear path from a device to its connection.</p>
-<a href="images/14thrackbefore.png">View the original rack photo ↗</a></div>
-<figure><video controls playsinline preload="none" poster="images/14thrackbefore.png" aria-label="Server room cleanup project"><source src="images/ServerCleanUp.mp4" type="video/mp4"></video><figcaption>Watch the server room cleanup.</figcaption></figure>
-</div>
-<div class="project-grid">
-<figure><a href="images/14thbefore.png"><img loading="lazy" src="images/14thbefore.png" alt="Before: Overlapping cable runs made individual connections hard to trace."></a><figcaption><strong>Before</strong><br>Overlapping cable runs made individual connections hard to trace.</figcaption></figure>
-<figure><a href="images/14thrackafter.png"><img loading="lazy" src="images/14thrackafter.png" alt="After: Organized runs and clearer labels made troubleshooting easier."></a><figcaption><strong>After</strong><br>Organized runs and clearer labels made troubleshooting easier.</figcaption></figure>
-<figure><a href="images/cables.png"><img loading="lazy" src="images/cables.png" alt="What came out: We separated unused cabling to clear the workspace."></a><figcaption><strong>What came out</strong><br>We separated unused cabling to clear the workspace.</figcaption></figure>
-<figure><a href="images/donated.png"><img loading="lazy" src="images/donated.png" alt="Equipment recycling: We sorted retired equipment for an electronics recycler."></a><figcaption><strong>Equipment recycling</strong><br>We sorted retired equipment for an electronics recycler.</figcaption></figure>
-</div><a href="programming.html">See how I teach cybersecurity →</a></section>
 <!-- Chatbase Chat Bubble Embed -->
 <script>
 (function(){if(!window.chatbase||window.chatbase("getState")!=="initialized"){window.chatbase=(...arguments)=>{if(!window.chatbase.q){window.chatbase.q=[]}window.chatbase.q.push(arguments)};window.chatbase=new Proxy(window.chatbase,{get(target,prop){if(prop==="q"){return target.q}return(...args)=>target(prop,...args)}})}const onLoad=function(){const script=document.createElement("script");script.src="https://www.chatbase.co/embed.min.js";script.id="iMbCDAlvqlZg0IMqmuEpO";script.domain="www.chatbase.co";document.body.appendChild(script)};if(document.readyState==="complete"){onLoad()}else{window.addEventListener("load",onLoad)}})();
