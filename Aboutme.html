@@ -868,7 +868,21 @@
 #main #choices button:disabled{opacity:.65;cursor:default}
 #main #restart{background:none;border:none;color:var(--accent)!important;text-decoration:underline;margin:auto;padding:.4rem}
 #main #feedback:not(:empty){background:var(--paper);border-left:4px solid var(--accent);padding:.75rem;font-size:.94rem;margin:.85rem 0 0}
-#main #feedback.good{background:var(--msg)}
+#main #feedback.good{background:var(--msg);border-color:#16936b}
+#main #feedback.wrong,#main #choices button.wrong{background:#fff0ef;color:#94152a!important;border-color:#c0203d;font-weight:700}
+#main[data-twe-theme=gaming] #feedback.wrong,#main[data-twe-theme=gaming] #choices button.wrong{background:#481b2b;color:#ffd4d7!important;border-color:#ff687f}
+#award{position:relative;isolation:isolate;overflow:hidden;text-align:center;background:linear-gradient(125deg,#101939,#392366);border:2px solid #82ffe0;color:white;border-radius:12px;padding:1rem;margin-bottom:1rem;font:800 1.35rem/1.25 system-ui}
+#award.perfect{border-color:#ffd86a;background:radial-gradient(ellipse at top,#60412c,#221948 75%)}
+#award svg{display:block;width:75px;margin:0 auto .4rem}
+#award small{display:block;font:700 .85rem/1.8 monospace;color:#a3ffe6}
+#award.perfect small{color:#ffe28c}
+#award i{position:absolute;top:-15px;width:6px;height:11px;z-index:-1}
+@media(prefers-reduced-motion:no-preference){
+ #award svg{animation:prize .6s ease-out}
+ #award i{animation:rain 2.4s linear 2}
+ @keyframes prize{0%{transform:scale(.3) rotate(-15deg)}65%{transform:scale(1.18) rotate(5deg)}100%{transform:scale(1)}}
+ @keyframes rain{to{transform:translateY(260px) rotate(640deg)}}
+}
 #main .project .rule{padding:1rem 1.25rem;border-left:4px solid var(--accent);background:var(--panel);max-width:none}
 @media(max-width:760px){.project .pair,.bench{grid-template-columns:1fr;gap:1rem}.portfolio-status-bar{flex-wrap:wrap;justify-content:center}#cabinet{padding:.5rem}#main #cabinet button{min-height:44px;margin:.32rem 0;padding:.25rem .55rem}#cabinet svg{height:32px}#main .project p{font-size:1rem}}
 @media(prefers-reduced-motion:reduce){#professional-hero *,#turn,.project figure a img{animation:none!important;transition:none!important}}
@@ -1094,7 +1108,7 @@
 <section id="rack" class="project" aria-labelledby="rackTitle">
 <span class="tag">Infrastructure project / February 2022</span>
 <h2 id="rackTitle">What’s actually in the rack?</h2>
-<p>Imagine a clinic loses its connection. You find the switch, but the cables have no labels and the person who installed them left years ago. Which connection can you touch without taking another team offline?</p>
+<p>A switch fails and part of the building goes offline. You have a replacement. Can you find it, reach the failed switch and trace each cable back to the right port without disconnecting anyone else?</p>
 <div class="pair">
 <figure>
 <button type="button" id="compare" aria-label="Show the rack after cleanup" aria-pressed="false">
@@ -1102,10 +1116,10 @@
 <span class="face"><img src="images/14thbefore.png" alt="14th floor rack with tangled cabling before cleanup"><em>Before</em></span>
 <span class="face"><img src="images/14thrackafter.png" alt="Organized 14th floor rack after cleanup"><em>After</em></span>
 </span><span id="flipHint">↻ Hover or tap to compare</span></button>
-<figcaption>Open full photo: <a style="display:inline" href="images/14thbefore.png">Before</a> · <a style="display:inline" href="images/14thrackafter.png">After</a></figcaption>
+<figcaption>MRM · 14th floor · Full photos: <a style="display:inline" href="images/14thbefore.png">Before</a> · <a style="display:inline" href="images/14thrackafter.png">After</a></figcaption>
 </figure>
-<div><span class="tag">14th floor / Server room</span><h3>Why I took on this cleanup</h3>
-<p>Years of changes and staff turnover had left the team with tangled cables and gaps in the documentation. Even a routine repair meant spending time figuring out what went where.</p>
+<div><span class="tag">MRM / Server room</span><h3>Why I took on this cleanup</h3>
+<p>These photos show the server room at MRM. After years of equipment changes and staff turnover, the cables were hard to trace and the documentation didn’t tell the whole story.</p>
 <p>I helped identify unused cabling, organize the remaining runs and improve the labels. That made it easier for the next technician to follow a connection and troubleshoot without guessing.</p>
 <a href="images/14thrackbefore.png">See another view of the original rack ↗</a></div>
 </div>
@@ -1115,7 +1129,11 @@
 <p>When a ticket is urgent, updating the rack diagram can wait. A technician saves an old switch because a replacement might take weeks. A new team inherits it and nobody knows whether it still works.</p>
 <p>A tested spare can save a shift. An unmarked spare can waste one. I want the team to know what each device supports, who owns it and when someone last checked it.</p></div>
 </div>
+<h3>How I keep a server room ready for repairs</h3>
+<p>I’ve done similar cleanups at Head Start and MLPT. In every server room, I want a technician to be able to find a working spare, reach the hardware and see exactly what each cable connects. During an outage, every minute spent hunting for parts is a minute the team could spend restoring service.</p>
+<p>That’s why I treat cleanup as part of the repair. Label both ends of each cable, keep vents and hardware accessible, update the rack diagram and decide what happens to the old equipment before closing the ticket.</p>
 <p class="rule"><strong>My handoff test:</strong> If I’m out tomorrow, can another technician trace the connection, identify who depends on it and explain what would happen if it went offline?</p>
+<p><strong>Further reading:</strong> <a href="https://blog.se.com/datacenter/2015/11/02/seven-steps-to-achieve-effective-power-and-data-cable-management-in-it-racks/" target="_blank" rel="noopener noreferrer">Schneider Electric’s seven steps for managing rack cables ↗</a> explains how routing, labels and documentation help prevent mistakes, improve airflow and shorten troubleshooting time.</p>
 </section>
 <section class="project" id="lab" aria-labelledby="labTitle">
 <span class="tag">Interactive lab / Practice rack</span>
@@ -1123,12 +1141,14 @@
 <p>Five items are waiting for a decision. Select a numbered slot, read the evidence and choose the safest next step. Clear all five without guessing what’s safe to unplug.</p>
 <div class="bench">
 <div id="cabinet"><div class="rail">RACK 14 <span id="count">0 / 5 resolved</span></div><div id="slots"></div><div class="rail">● ● ● <span>TRAINING UNIT</span></div></div>
-<div><div id="task" aria-live="polite"><span class="tag" id="unit"></span><h3 id="item"></h3><p id="clue"></p></div>
+<div><div id="award" hidden tabindex="-1" role="status">
+<svg viewBox="0 0 96 80" aria-hidden="true"><path d="M29 16H12Q12 43 37 40M67 16H84Q84 43 59 40" fill="none" stroke="#fdb63c" stroke-width="6"/><path fill="#ffcb4d" d="M25 9H71Q71 48 52 50V61L66 66V72H30V66L44 61V50Q25 48 25 9Z"/><path fill="#fff4aa" d="M23 6H73V12H23Z"/><path fill="#87521b" d="M48 15L52 23L61 24L54 31L56 40L48 35L40 40L42 31L35 24L44 23Z"/><path fill="#f48032" d="M28 70H68V76H28Z"/></svg>
+<span id="badge"></span><small>5 / 5 items resolved</small><span id="rain" aria-hidden="true"></span></div><div id="task" aria-live="polite"><span class="tag" id="unit"></span><h3 id="item"></h3><p id="clue"></p></div>
 <div id="choices"><button type="button">Keep &amp; label</button><button type="button">Verify first</button><button type="button">Retire safely</button></div>
 <p id="feedback" role="status" aria-live="polite"></p><button id="restart" type="button">Start over</button>
 <noscript>Enable JavaScript to sort the rack.</noscript></div>
 </div>
-<p>At MLPT, I led IT and security across more than 60 clinics. Today, I teach students to explain the evidence behind a decision. This practice rack uses fictional examples so you can try that process yourself.</p>
+<p>I use fictional examples here to practice a question I ask my students: What evidence would you need before making that change?</p>
 <a href="programming.html">Explore my teaching →</a>
 </section>
 <section class="project" id="retired">
@@ -1137,7 +1157,7 @@
 <figure><a href="images/cables.png"><img loading="lazy" src="images/cables.png" alt="Cabling removed during the cleanup"></a><figcaption><strong>Unused cables.</strong> Separating the excess made the remaining connections easier to follow.</figcaption></figure>
 <figure><a href="images/donated.png"><img loading="lazy" src="images/donated.png" alt="Equipment sorted for electronics recycling"></a><figcaption><strong>Retired equipment.</strong> We sorted the materials and sent them to an electronics recycler.</figcaption></figure>
 </div>
-<p>For future cleanups, I’d make the inventory update part of closing each change ticket. Record the port, device, owner and date. For equipment that stores data, confirm approved sanitization or destruction before it leaves custody.</p>
+<p>Before a device leaves the organization, I want a record of who approved its retirement and, if it stored data, how the team verified secure erasure or destruction.</p>
 <a href="career.html">Explore my IT experience →</a>
 </section>
 <script>
@@ -1183,33 +1203,39 @@ function select(n){
  el('unit').textContent='Slot 0'+(n+1);
  el('item').textContent=item[0];
  el('clue').textContent=item[1];
- choices.forEach(b=>b.disabled=false);
+ choices.forEach(b=>{b.disabled=false;b.className=''});
 }
 function feedback(text,good=false){
- el('feedback').textContent=text;el('feedback').className=good?'good':'';
+ el('feedback').textContent=text;el('feedback').className=good?'good':text?'wrong':'';
 }
 function resolve(choice){
  if(done.has(current))return;
  const [name,,correct,why,hint]=items[order[current]];
- if(choice!==correct){missed.add(current);feedback('Try again. '+hint);return}
+ choices.forEach(b=>b.className='');
+ if(choice!==correct){choices[choice].className='wrong';missed.add(current);feedback('✕ Not quite. '+hint);return}
  done.add(current);
  const b=slots.children[current];
  b.disabled=true;b.setAttribute('aria-pressed','false');
  b.innerHTML='0'+(current+1)+'<span>'+labels[correct]+'</span><small>✓</small>';
  b.setAttribute('aria-label',name+': '+labels[correct]);
  el('count').textContent=done.size+' / 5 resolved';
- feedback(name+' · '+why,true);
+ feedback('✓ Correct! '+name+' · '+why,true);
  if(done.size===5){
-  el('unit').textContent='Rack complete';
+  el('unit').textContent='Challenge complete';
+  el('badge').textContent=missed.size?'You cleared the rack!':'Perfect rack!';
+  el('award').className=missed.size?'':'perfect';
+  el('rain').innerHTML=Array.from({length:36},(_,j)=>'<i style="left:'+((j*37)%100)+'%;background:'+['#ffb850','#a8ffe1','#dcb4ff','#fff','#67ccff'][j%5]+';animation-delay:'+((j*7)%19)/10+'s"></i>').join('');
+  el('award').hidden=false;
   el('item').textContent=(5-missed.size)+' of 5 right on the first try';
   el('clue').textContent='One tested spare stays. Two items need investigation and two go through retirement. The next technician now has a clear handoff.';
-  el('choices').hidden=true;el('restart').textContent='Play again';el('restart').focus({preventScroll:true});
+  el('choices').hidden=true;el('restart').textContent='Play again';el('award').focus();
  }else{
   select(order.findIndex((_,j)=>!done.has(j)));
   
  }
 }
 function start(shuffle){
+ el('award').hidden=true;el('rain').innerHTML='';
  done=new Set();missed=new Set();order=items.map((_,i)=>i);
  if(shuffle)for(let i=4;i>0;i--){const j=Math.floor(Math.random()*(i+1));[order[i],order[j]]=[order[j],order[i]]}
  slots.replaceChildren();
