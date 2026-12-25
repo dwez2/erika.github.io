@@ -1,0 +1,82 @@
+/* Portfolio phone and tablet adjustments. Load after the site's other styles. */
+@media screen and (max-width: 1024px) {
+ #professional-hero, #professional-hero *, #main, #main *, #footer, #footer * {box-sizing:border-box}
+ #professional-hero .professional-hero-content, #main .twe-media-copy, #main .soc-card, #main .posts article, #footer>* {min-width:0}
+ #professional-hero .portfolio-status-bar{max-width:100%;flex-wrap:wrap;justify-content:center}
+ #professional-hero .portfolio-clock{white-space:normal;overflow-wrap:anywhere;line-height:1.45}
+ #professional-hero .professional-actions a,#main .actions .button,#main .post button,#main .twe-media .button{white-space:normal;min-width:0;max-width:100%;height:auto;min-height:46px;line-height:1.4;padding:.85rem 1rem;text-align:center}
+ #main :is(img,video,iframe),#professional-hero video{max-width:100%}
+ #main :is(h1,h2,h3,p,a,figcaption,pre,.status),#footer :is(p,a),#professional-hero{overflow-wrap:anywhere}
+ #main pre,#main .cyber-console{max-width:100%;white-space:pre-wrap;overflow-wrap:anywhere}
+ #main .pagination{display:flex;flex-wrap:wrap;gap:5px;justify-content:center;height:auto;max-width:100%}
+ #main footer .pagination .page{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:5px;margin:0;line-height:1}
+ #main button,#main summary,#main .button,#main .pagination a,#professional-hero a{touch-action:manipulation}
+ #main .project button,#main .project summary{min-height:46px}
+ #main .twe-theme-options button{font-size:14px}
+ #main .twe-theme-bar{justify-content:center}
+ #main .project :is(.tag,.row,.bench,.phone,.example,.pair,.genBtns,.films,.labnav){min-width:0;max-width:100%}
+ #main .project .bench,#main .project .pair{grid-template-columns:minmax(0,1fr)}
+ #main #workbench[data-activity="0"] #scene,#main #workbench[data-activity="1"] #scene{grid-row:1}
+ #main #scene #pwLength{width:100%;min-height:46px;margin:.25rem 0;touch-action:pan-y}
+ #main #scene #pwValue{min-width:0;max-width:100%;font-size:17px;line-height:1.55;word-break:break-all;overflow-wrap:anywhere}
+ #main #scene #types button,#main #scene #toggles button,#main #scene .genBtns button{min-height:46px;min-width:0}
+ #main .project .films{grid-template-columns:minmax(0,1fr)}
+ #main .films iframe{height:auto;aspect-ratio:16/9;max-height:none}
+ #main .project :is(.bench,#scene,#workbench,.films figure,.notice,#award,#authapps){scroll-margin-block:4.5rem 1rem}
+ #main .project #cabinet button{min-height:48px}
+ #main .project #choices button{min-height:48px}
+ #footer .tech-ticker-wrap,#footer .tech-ticker{overflow:hidden;max-width:100%}
+ #main .twe-profile .actions{display:flex;flex-wrap:wrap}
+ #main .soc-dashboard{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media screen and (max-width:760px){
+ #professional-hero{padding:3.6rem 1rem 2rem;min-height:0}
+ #professional-hero .portfolio-status-bar{gap:.5rem;padding:.55rem .8rem;margin-bottom:1.25rem}
+ #professional-hero .portfolio-clock{flex-basis:100%;font-size:12px}
+ #professional-hero .professional-eyebrow{font-size:12px;letter-spacing:.1em;line-height:1.6}
+ #professional-hero .twe-tv-name{margin-top:.6rem}
+ #professional-hero h1{font-size:clamp(1.9rem,9vw,3.5rem);line-height:1.12;letter-spacing:.01em}
+ #professional-hero .professional-description,#main .project p,#main .project figcaption,#main .post p,#main .project .habit p{font-size:1rem;font-size:max(16px,1rem);line-height:1.6;text-align:left}
+ #professional-hero .professional-title{margin-bottom:.85rem;line-height:1.45}
+ #professional-hero .professional-actions{gap:.7rem;align-items:stretch;margin-bottom:1rem;flex-direction:column}
+ #professional-hero .professional-actions a{width:100%}
+ #main>.project,#main>.post,#main>.twe-media,#main>footer{padding:1.5rem 1rem}
+ #main>.project .bench,#main .twe-media-grid{padding:.8rem;gap:1rem}
+ #main .project .labnav{display:grid;grid-template-columns:1.25fr 1fr .72fr;gap:.35rem}
+ #main .project .labnav button{padding:.4rem .12rem;font-size:clamp(12px,3.55vw,16px);min-width:0;overflow-wrap:anywhere}
+ #main .project .labnav button.solved:after{display:block}
+ #main #lesson{font-size:clamp(1.4rem,7.7vw,2.9rem)}
+ #main .project .phone{width:100%}
+ #main .project #scene .genBtns{display:grid;grid-template-columns:1fr 1.2fr 1fr}
+ #main #scene .genBtns button{font-size:14px}
+ #main .project #types{grid-template-columns:1fr 1.4fr .65fr}
+ #main #scene #types button{font-size:clamp(12px,3.5vw,16px);padding:.2rem .05rem}
+ #main .project #toggles{gap:0}
+ #main #scene #toggles button{font-size:14px;gap:.35rem}
+ #main .project .habit summary{line-height:1.35}
+ #main .project .habit a,#main #authapps a,#main .films figcaption a{display:block;min-height:44px;margin:0;padding:.65rem 0}
+ #main .project .pair figure{margin:0}
+ #main #compare{touch-action:manipulation}
+ #main .project #stage,#main .project .bench{overflow-wrap:anywhere}
+ #main .soc-dashboard{grid-template-columns:minmax(0,1fr)}
+ #main .twe-profile .image.right,#main .twe-profile .image.left{display:block;float:none;width:100%;max-width:100%;margin:0 0 1rem}
+ #main .twe-profile .actions li{padding:0;width:100%}
+ #main .twe-profile .actions .button{width:100%;display:block}
+ #main .pdfPreview{display:none}
+ #main a[href$=".pdf"]{display:inline-flex;align-items:center;min-height:48px;padding:.7rem 1rem;border:1px solid currentColor;border-radius:8px;line-height:1.4}
+ #main #scanResult{font-size:14px}
+ #main .twe-theme-bar{padding:.7rem .4rem;gap:.5rem}
+ #main #cabinet svg{min-width:0}
+ #main .project #choices button,#main .project .answers button{font-size:16px;line-height:1.4}
+ #main .project .row{gap:.25rem}
+}
+@media screen and (max-width:375px){
+ #main #scene #toggles button{width:100%;justify-content:space-between}
+ #main .project .labnav button{font-size:12px}
+ #main #scene .genBtns button{font-size:13px;padding:.5rem .1rem}
+ #main .twe-theme-label{display:none}
+ #main footer .pagination{display:grid;grid-template-columns:repeat(4,44px);justify-content:center}
+}
+@media (hover:none){
+ #main .habit:is(:hover,:focus-within,[open]),#main .project figure a:hover img,#professional-hero .professional-actions a:hover{transform:none}
+}
