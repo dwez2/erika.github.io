@@ -1,29 +1,1092 @@
 <!DOCTYPE HTML>
 <!--
-	the about section 
+	profile site 
 -->
-<html>
+<html lang="en">
 	<head>
-		<title>Hernandez</title>
+		<title>Erika Hernandez | Teaching Everyday Cybersecurity | Pause. Think. Verify.</title>
+<meta name="description" content="Practice password safety, phishing awareness and multifactor authentication with Weber State cybersecurity instructor Erika Hernandez.">
 		<!-- This is for the image on the title bar -->
 		<link rel="icon" href="images/letterHnew.png" type="images/">
 		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<style id="standalone">
+:where(body){margin:0;background:#121925;font:16px system-ui}
+:where(#main,#footer,#nav,#header,#copyright){max-width:1120px;margin:auto}
+:where(#main,#footer){background:white}
+:where(#nav,#header,#copyright){color:white;background:#18243a;text-align:center;padding:1rem}
+:where(#nav,#header,#footer) a{color:inherit}
+:where(#nav,#footer,#copyright) ul{display:flex;flex-wrap:wrap;gap:1rem;justify-content:center;padding:0;list-style:none}
+:where(#footer){text-align:center;padding:1rem}
+:where(.tech-ticker__track){display:flex;overflow:hidden;gap:1rem}
+:where(.tech-pill img){max-width:32px}
+:where(.tech-pill){min-width:100px}
+:where(#main footer){text-align:center;padding:1rem}
+:where(.professional-actions a){text-decoration:none}
+</style><link rel="stylesheet" href="assets/css/main.css" onload="document.getElementById('standalone')?.remove()" />
 		<link rel="stylesheet" href="assets/css/ticker.css?v=1" />
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-	</head>
+	<style id="twe-visual-updates">
+  .twe-tv-name {
+    position: relative; display: inline-block; isolation: isolate;
+    margin-top: 1.55rem; max-width: 100%; overflow-wrap: anywhere;
+    text-shadow: none;
+  }
+  .twe-crt-title {
+  	position: relative;
+  	display: inline-block;
+  	isolation: isolate;
+  	animation: twe-title-signal-flicker 5.8s steps(1, end) infinite;
+  }
+
+  .twe-crt-title::before,
+  .twe-crt-title::after {
+  	content: attr(data-text) / "";
+  	position: absolute;
+  	inset: 0;
+  	z-index: 1;
+  	opacity: 0;
+  	pointer-events: none;
+  }
+
+  .twe-crt-title::before {
+  	color: #70ff9d;
+  	text-shadow: none;
+  	animation: twe-title-static-left 5.8s steps(1, end) infinite;
+  }
+
+  .twe-crt-title::after {
+  	color: #8fffee;
+  	text-shadow: none;
+  	animation: twe-title-static-right 5.8s steps(1, end) infinite;
+  }
+
+  @keyframes twe-title-signal-flicker {
+  	0%, 86%, 88%, 91%, 94%, 100% {
+  		opacity: 1;
+  		filter: none;
+  		transform: translate(0);
+  	}
+  	87% {
+  		opacity: 0.72;
+  		filter: contrast(1.45) brightness(1.25);
+  		transform: translateX(1px);
+  	}
+  	89% {
+  		opacity: 0.92;
+  		filter: contrast(1.2);
+  		transform: translateX(-1px);
+  	}
+  	92% {
+  		opacity: 0.78;
+  		filter: brightness(1.38);
+  		transform: translate(1px, -1px);
+  	}
+  }
+
+  @keyframes twe-title-static-left {
+  	0%, 86%, 94%, 100% {
+  		opacity: 0;
+  		transform: translate(0);
+  		clip-path: inset(0 0 100% 0);
+  	}
+  	87% {
+  		opacity: 0.78;
+  		transform: translate(-4px, 1px);
+  		clip-path: inset(8% 0 66% 0);
+  	}
+  	89% {
+  		opacity: 0.55;
+  		transform: translate(3px, -1px);
+  		clip-path: inset(45% 0 34% 0);
+  	}
+  	92% {
+  		opacity: 0.72;
+  		transform: translate(-2px, 1px);
+  		clip-path: inset(72% 0 12% 0);
+  	}
+  }
+
+  @keyframes twe-title-static-right {
+  	0%, 86%, 94%, 100% {
+  		opacity: 0;
+  		transform: translate(0);
+  		clip-path: inset(100% 0 0 0);
+  	}
+  	88% {
+  		opacity: 0.68;
+  		transform: translate(4px, -1px);
+  		clip-path: inset(24% 0 57% 0);
+  	}
+  	90% {
+  		opacity: 0.5;
+  		transform: translate(-3px, 1px);
+  		clip-path: inset(58% 0 19% 0);
+  	}
+  	93% {
+  		opacity: 0.64;
+  		transform: translate(2px);
+  		clip-path: inset(4% 0 78% 0);
+  	}
+  }
+  #main > .twe-theme-bar {
+    display: flex; align-items: center; justify-content: flex-end; gap: .75rem;
+    flex-wrap: wrap; padding: .7rem clamp(.8rem, 3vw, 2rem); border-top: 0;
+    background: #f3f5f8; border-bottom: 1px solid #dce0e6; color: #212931;
+  }
+  #main .twe-theme-bar[hidden] { display: none; }
+  .twe-theme-label { font: 700 .76rem/1.4 system-ui, sans-serif; letter-spacing: .08em; text-transform: uppercase; }
+  .twe-theme-options {
+    display: inline-flex; padding: .23rem; gap: .2rem; border-radius: 999px;
+    background: #e7ebf2; border: 1px solid #d3dbe7;
+    box-shadow: inset 0 1px 3px #34486416;
+  }
+  #main .twe-theme-options button {
+    display: inline-flex; align-items: center; justify-content: center; gap: .35rem;
+    font: 700 .78rem/1.2 system-ui, sans-serif; text-transform: none;
+    letter-spacing: .01em; min-height: 44px; height: auto; padding: .45rem .76rem;
+    border: 1px solid transparent; border-radius: 999px; box-shadow: none;
+    background: transparent; color: #344358 !important; cursor: pointer;
+    transition: background .18s, box-shadow .18s, transform .18s;
+  }
+  .twe-theme-options svg {
+    width: 1rem; height: 1rem; fill: none; stroke: currentColor;
+    stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round;
+  }
+  #main .twe-theme-options button[aria-pressed="true"] {
+    background: #fff; border-color: #d6dfeb; color: #182537 !important;
+    box-shadow: 0 2px 5px #233a5726;
+  }
+  #main .twe-theme-options button:hover {
+    transform: translateY(-1px); background: #f6faff;
+    box-shadow: 0 3px 8px #233a5730;
+  }
+  #main a:focus-visible, #main button:focus-visible { outline: 3px solid #627bff; outline-offset: 4px; }
+  #main[data-twe-theme="gaming"] {
+    color-scheme: dark; color: #e6edf9;
+    background: radial-gradient(ellipse at 95% 0, #231739, transparent 42rem),
+      radial-gradient(ellipse at 0 34rem, #102f37, transparent 42rem), #0a101c;
+    box-shadow: 0 0 32px #7650e04d; border: 1px solid #665ba3;
+  }
+  #main[data-twe-theme="gaming"] > * { border-color: #354467; }
+  #main[data-twe-theme="gaming"] > .twe-theme-bar { background: #11192b; color: #e6edf9; border-bottom-color: #354467; }
+  #main[data-twe-theme="gaming"] .twe-theme-options { background: #0a1222; border-color: #354467; }
+  #main[data-twe-theme="gaming"] .twe-theme-options button { color: #c2cee4 !important; }
+  #main[data-twe-theme="gaming"] .twe-theme-options button:hover { background: #23314b; }
+  #main[data-twe-theme="gaming"] .twe-theme-options button[aria-pressed="true"] {
+    color: #a8ffec !important; border-color: #4abcae;
+    background: linear-gradient(135deg, #164237, #282047);
+    box-shadow: 0 0 12px #68f9dd33;
+  }
+  #main[data-twe-theme="gaming"] :is(h1,h2,h3,h4,h5,h6,strong,.date) { color: #f0eeff; }
+  #main[data-twe-theme="gaming"] header.major > .date::before,
+  #main[data-twe-theme="gaming"] header.major > .date::after { border-color: #4a5b7d; }
+  #main[data-twe-theme="gaming"] a { color: #91f8e5; border-bottom-color: #6c968e; }
+  #main[data-twe-theme="gaming"] a:hover { color: #d9bcff !important; }
+  #main[data-twe-theme="gaming"] :is(.soc-card,.cyber-console) { color: #e6edf9; background: #121d32; border: 1px solid #485984; }
+  #main[data-twe-theme="gaming"] .status { color: #91f8e5; }
+  #main[data-twe-theme="gaming"] .status.warning { color: #ffd28d; }
+  #main[data-twe-theme="gaming"] button:not([data-theme-choice]):not(.project button) { color: #91f8e5 !important; box-shadow: inset 0 0 0 2px #528f99; }
+  #main footer .pagination {
+    display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem; width: auto;
+  }
+  #main footer .pagination .page {
+    display: inline-flex; align-items: center; justify-content: center;
+    min-width: 44px; min-height: 44px; height: auto; line-height: 1;
+    margin: 0; padding: .5rem; border: 1px solid #ccd6e4;
+    border-radius: .55rem; background: #f5f8fc; color: #26354a !important;
+    transition: background .18s, border-color .18s, box-shadow .18s;
+  }
+  #main footer .pagination a.page:hover { background: #e7effb; border-color: #758eb6; color: #162e54 !important; }
+  #main footer .pagination .page.active { background: #24334a; color: #fff !important; border-color: #24334a; }
+  #main[data-twe-theme="gaming"] footer .pagination .page { background: #172238; color: #dfeaff !important; border-color: #4b6186; }
+  #main[data-twe-theme="gaming"] footer .pagination a.page:hover { background: #20334e; color: #b0fff0 !important; border-color: #73daca; box-shadow: 0 0 12px #73daca33; }
+  #main[data-twe-theme="gaming"] footer .pagination .page.active { background: #82ffe0; color: #0a101c !important; border-color: #82ffe0; }
+  @media (prefers-reduced-motion: reduce) {
+    .twe-crt-title, .twe-crt-title::before, .twe-crt-title::after { animation: none; }
+    .twe-crt-title::before, .twe-crt-title::after { display: none; }
+    #main .twe-theme-options button, #main footer .pagination .page { transition: none; }
+    #main .twe-theme-options button:hover { transform: none; }
+  }
+
+  #main .twe-profile > p { max-width: 48rem; margin: 0 auto 1.4rem; text-align: left; }
+  #main .twe-profile .actions { clear: both; flex-wrap: wrap; gap: .65rem; }
+  #main .twe-media { padding: clamp(1.15rem, 4vw, 3rem); }
+  .twe-media-grid { display:grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap:clamp(1.1rem, 3vw, 2.5rem); align-items:center; background:#f2f6fa; border:1px solid #ccd7e3; border-top:4px solid #267a85; border-radius:.7rem; padding:clamp(1.1rem, 3vw, 2.3rem); }
+  .twe-media-copy h2 { margin:0 0 .6rem; font-size:clamp(1.45rem, 3vw, 2.25rem); line-height:1.15; }
+  #main .twe-media-copy p { text-align:left; margin:0 0 .95rem; }
+  .twe-media-label, .twe-media-meta { font: 700 .77rem/1.5 "Source Sans Pro", sans-serif; }
+  .twe-media-label { color:#196471; letter-spacing:.14em; text-transform:uppercase; }
+  .twe-media-meta { color:#47566a; }
+  .twe-media-frame { overflow:hidden; border-radius:.5rem; background:#0c1422; aspect-ratio:16 / 9; }
+  .twe-media-frame iframe { display:block; width:100%; height:100%; border:0; }
+  #main[data-twe-theme="gaming"] .twe-media-grid { background:#152039; border-color:#485984; border-top-color:#82ffe0; }
+  #main[data-twe-theme="gaming"] .twe-media-label { color:#82ffe0; }
+  #main[data-twe-theme="gaming"] .twe-media-meta { color:#c2cee4; }
+  #main[data-twe-theme="gaming"] :is(.twe-profile, .twe-media) a.button {
+    color: #eafffa !important;
+    background-color: #182b40;
+    box-shadow: inset 0 0 0 2px #82ffe0;
+  }
+  #main[data-twe-theme="gaming"] :is(.twe-profile, .twe-media) a.button:is(:hover, :focus-visible) {
+    color: #0b1928 !important;
+    background-color: #82ffe0;
+  }
+  #main[data-twe-theme="gaming"] :is(.twe-profile, .twe-media) a.button:focus-visible {
+    outline: 2px solid #eafffa;
+    outline-offset: 3px;
+  }
+  @media (max-width: 760px) { .twe-media-grid { grid-template-columns:1fr; } }
+</style>
+<style>
+  #professional-hero {
+    position: relative;
+    min-height: 92vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    padding: 7rem 2rem 5rem;
+    background:
+      radial-gradient(circle at 20% 20%, rgba(75, 38, 130, 0.28), transparent 35%),
+      radial-gradient(circle at 80% 70%, rgba(44, 255, 114, 0.07), transparent 32%),
+      linear-gradient(135deg, #080a0f 0%, #10131a 48%, #090b10 100%);
+    color: #fff;
+  }
+
+  #portfolio-matrix {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0.17;
+    z-index: 0;
+    pointer-events: none;
+  }
+
+  #professional-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(255,255,255,0.025) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,0.025) 1px, transparent 1px);
+    background-size: 50px 50px;
+    -webkit-mask-image: linear-gradient(to bottom, rgba(0,0,0,0.8), transparent);
+    mask-image: linear-gradient(to bottom, rgba(0,0,0,0.8), transparent);
+    pointer-events: none;
+  }
+
+  #professional-hero::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: -5px;
+    width: 100%;
+    height: 2px;
+    background: linear-gradient(
+      90deg,
+      transparent,
+      rgba(44,255,114,0.15),
+      rgba(112,255,157,0.9),
+      rgba(44,255,114,0.15),
+      transparent
+    );
+    box-shadow:
+      0 0 8px rgba(44,255,114,0.5),
+      0 0 20px rgba(44,255,114,0.2);
+    animation: portfolioScan 8s linear infinite;
+    pointer-events: none;
+  }
+
+  @keyframes portfolioScan {
+    0% { top: 0%; opacity: 0; }
+    10% { opacity: 0.7; }
+    90% { opacity: 0.7; }
+    100% { top: 100%; opacity: 0; }
+  }
+
+  .professional-hero-content {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 1100px;
+    text-align: center;
+  }
+
+  .portfolio-status-bar {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.8rem;
+    margin-bottom: 2.5rem;
+    padding: 0.65rem 1.1rem;
+    border: 1px solid rgba(44,255,114,0.3);
+    border-radius: 100px;
+    background: rgba(5,15,10,0.7);
+    box-shadow:
+      inset 0 0 1rem rgba(44,255,114,0.03),
+      0 0 1.2rem rgba(44,255,114,0.07);
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+    font-family: "Courier New", Courier, monospace;
+  }
+
+  .portfolio-status-dot {
+    width: 10px;
+    height: 10px;
+    flex: 0 0 auto;
+    border-radius: 50%;
+    background: #2cff72;
+    box-shadow:
+      0 0 6px #2cff72,
+      0 0 15px rgba(44,255,114,0.8);
+    animation: portfolioPulse 1.8s ease-in-out infinite;
+  }
+
+  @keyframes portfolioPulse {
+    0%, 100% { opacity: 0.55; transform: scale(0.8); }
+    50% { opacity: 1; transform: scale(1.05); }
+  }
+
+  .portfolio-status-text {
+    color: #70ff9d;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.12rem;
+  }
+
+  .portfolio-clock {
+    color: rgba(255,255,255,0.55);
+    font-size: 0.68rem;
+    letter-spacing: 0.04rem;
+    white-space: nowrap;
+  }
+
+  .professional-eyebrow {
+    margin-bottom: 1rem;
+    color: #70ff9d;
+    font-family: "Courier New", Courier, monospace;
+    font-size: 0.75rem;
+    letter-spacing: 0.25rem;
+    text-transform: uppercase;
+  }
+
+  #professional-hero h1 {
+    margin-bottom: 0.5rem;
+    color: #fff;
+    font-size: clamp(3rem, 8vw, 6.3rem);
+    letter-spacing: 0.08rem;
+    line-height: 1;
+    text-shadow: none;
+  }
+
+  .professional-title {
+    margin-bottom: 1.6rem;
+    color: rgba(255,255,255,0.88);
+    font-size: clamp(1rem, 2vw, 1.35rem);
+    font-weight: 600;
+    letter-spacing: 0.06rem;
+  }
+
+  .professional-description {
+    max-width: 760px;
+    margin: 0 auto 2rem;
+    color: rgba(255,255,255,0.72);
+    font-size: 1rem;
+    line-height: 1.9;
+  }
+
+  .professional-terminal {
+    margin-bottom: 2.2rem;
+    color: #70ff9d;
+    font-family: "Courier New", Courier, monospace;
+    font-size: 0.9rem;
+  }
+
+  .terminal-arrow {
+    margin-right: 0.4rem;
+    color: rgba(255,255,255,0.45);
+  }
+
+  .terminal-cursor {
+    display: inline-block;
+    width: 8px;
+    height: 1rem;
+    margin-left: 5px;
+    vertical-align: middle;
+    background: #70ff9d;
+    animation: cursorBlink 1s steps(1) infinite;
+  }
+
+  @keyframes cursorBlink {
+    50% { opacity: 0; }
+  }
+
+  .professional-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 3.5rem;
+  }
+
+  .professional-actions a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 190px;
+    padding: 0.9rem 1.5rem;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.08rem;
+    text-transform: uppercase;
+    transition:
+      transform 0.25s ease,
+      box-shadow 0.25s ease,
+      background 0.25s ease;
+  }
+
+  .hero-primary {
+    border: 1px solid rgba(170, 125, 255, 0.65);
+    background: rgba(75, 38, 130, 0.38);
+    color: #e6d8ff !important;
+    box-shadow:
+      inset 0 0 1rem rgba(140, 90, 220, 0.08),
+      0 0 1rem rgba(75, 38, 130, 0.12);
+  }
+
+  .hero-primary:hover {
+    border-color: #c7a7ff;
+    background: rgba(75, 38, 130, 0.65);
+    color: #ffffff !important;
+    transform: translateY(-3px);
+    box-shadow:
+      0 0 12px rgba(170, 125, 255, 0.32),
+      0 0 30px rgba(75, 38, 130, 0.22);
+  }
+
+  .hero-secure {
+    border: 1px solid rgba(44,255,114,0.55);
+    background: rgba(5,25,14,0.65);
+    color: #70ff9d !important;
+    box-shadow: inset 0 0 1rem rgba(44,255,114,0.04);
+  }
+
+  .hero-secure:hover {
+    border-color: #70ff9d;
+    background: rgba(8,40,22,0.85);
+    transform: translateY(-3px);
+    box-shadow:
+      0 0 12px rgba(44,255,114,0.35),
+      0 0 30px rgba(44,255,114,0.12);
+  }
+
+  .professional-status-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0,1fr));
+    gap: 1rem;
+    margin: 0 auto;
+    max-width: 1000px;
+  }
+
+  .professional-status-card {
+    position: relative;
+    padding: 1.4rem 1rem;
+    overflow: hidden;
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 6px;
+    background: rgba(10,14,20,0.72);
+    box-shadow: 0 1rem 2rem rgba(0,0,0,0.2);
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+    text-align: left;
+    transition:
+      transform 0.25s ease,
+      border-color 0.25s ease,
+      box-shadow 0.25s ease;
+  }
+
+  .professional-status-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(112,255,157,0.42);
+    box-shadow:
+      0 1rem 2.5rem rgba(0,0,0,0.32),
+      0 0 1.2rem rgba(44,255,114,0.07);
+  }
+
+  .status-card-label {
+    display: block;
+    margin-bottom: 0.55rem;
+    color: rgba(255,255,255,0.45);
+    font-family: "Courier New", Courier, monospace;
+    font-size: 0.65rem;
+    letter-spacing: 0.1rem;
+  }
+
+  .status-card-value {
+    display: block;
+    margin-bottom: 0.4rem;
+    color: #fff;
+    font-size: 0.95rem;
+    font-weight: 700;
+  }
+
+  .status-card-state {
+    color: #70ff9d;
+    font-family: "Courier New", Courier, monospace;
+    font-size: 0.7rem;
+  }
+
+  .secure-card {
+    border-color: rgba(75,38,130,0.6);
+  }
+
+  .secure-card .status-card-state {
+    color: #c7a7ff;
+  }
+
+  .hero-scroll {
+    display: inline-block;
+    margin-top: 3rem;
+    color: rgba(255,255,255,0.4) !important;
+    font-family: "Courier New", Courier, monospace;
+    font-size: 0.68rem;
+    letter-spacing: 0.12rem;
+    text-decoration: none;
+    text-transform: uppercase;
+  }
+
+  .hero-scroll:hover {
+    color: #70ff9d !important;
+  }
+
+
+  /* =========================================================
+     AUTOPLAY PROFESSIONAL VIDEO FEED
+  ========================================================= */
+
+  .hero-video-wrap {
+    width: 90%;
+    max-width: 850px;
+    margin: 3.5rem auto 0;
+    text-align: center;
+  }
+
+  .hero-video-status {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.55rem;
+    margin-bottom: 0.9rem;
+    color: rgba(255,255,255,0.65);
+    font-family: "Courier New", Courier, monospace;
+    font-size: 0.68rem;
+    font-weight: 600;
+    letter-spacing: 0.12rem;
+    text-transform: uppercase;
+  }
+
+  .hero-video-live-dot {
+    display: inline-block;
+    width: 9px;
+    height: 9px;
+    flex: 0 0 auto;
+    border-radius: 50%;
+    background: #ff3b3b;
+    box-shadow:
+      0 0 5px rgba(255,59,59,0.9),
+      0 0 12px rgba(255,59,59,0.65);
+    animation: videoLivePulse 1.6s ease-in-out infinite;
+  }
+
+  @keyframes videoLivePulse {
+    0%, 100% {
+      opacity: 0.55;
+      transform: scale(0.8);
+      box-shadow:
+        0 0 4px rgba(255,59,59,0.5),
+        0 0 8px rgba(255,59,59,0.25);
+    }
+    50% {
+      opacity: 1;
+      transform: scale(1.15);
+      box-shadow:
+        0 0 7px rgba(255,59,59,1),
+        0 0 18px rgba(255,59,59,0.75);
+    }
+  }
+
+  .hero-video-frame {
+    position: relative;
+    width: 100%;
+    margin: 0 auto;
+    padding: 5px;
+    overflow: hidden;
+    border: 1px solid rgba(112,255,157,0.38);
+    border-radius: 8px;
+    background:
+      linear-gradient(
+        135deg,
+        rgba(44,255,114,0.08),
+        rgba(75,38,130,0.15)
+      );
+    animation: videoFramePulse 3.5s ease-in-out infinite;
+    transition:
+      transform 0.35s ease,
+      border-color 0.35s ease,
+      box-shadow 0.35s ease;
+  }
+
+  @keyframes videoFramePulse {
+    0%, 100% {
+      border-color: rgba(112,255,157,0.25);
+      box-shadow:
+        0 18px 45px rgba(0,0,0,0.35),
+        0 0 8px rgba(44,255,114,0.08),
+        0 0 18px rgba(44,255,114,0.04);
+    }
+    50% {
+      border-color: rgba(112,255,157,0.52);
+      box-shadow:
+        0 18px 45px rgba(0,0,0,0.38),
+        0 0 12px rgba(44,255,114,0.25),
+        0 0 30px rgba(44,255,114,0.10);
+    }
+  }
+
+  .hero-video-frame:hover {
+    transform: translateY(-5px) scale(1.008);
+    border-color: rgba(112,255,157,0.95);
+    box-shadow:
+      0 25px 60px rgba(0,0,0,0.50),
+      0 0 10px rgba(44,255,114,0.55),
+      0 0 30px rgba(44,255,114,0.28),
+      0 0 60px rgba(44,255,114,0.12),
+      0 0 80px rgba(120,75,190,0.10);
+  }
+
+  .hero-video-frame::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: -4px;
+    width: 100%;
+    height: 2px;
+    opacity: 0;
+    pointer-events: none;
+    z-index: 3;
+    background:
+      linear-gradient(
+        90deg,
+        transparent 0%,
+        rgba(112,255,157,0.15) 20%,
+        #70ff9d 50%,
+        rgba(112,255,157,0.15) 80%,
+        transparent 100%
+      );
+    box-shadow:
+      0 0 8px rgba(112,255,157,0.8),
+      0 0 15px rgba(112,255,157,0.45);
+  }
+
+  .hero-video-frame:hover::after {
+    opacity: 0.9;
+    animation: videoScanner 2.5s linear infinite;
+  }
+
+  @keyframes videoScanner {
+    from { top: 0%; }
+    to { top: 100%; }
+  }
+
+  .hero-video-frame video {
+    position: relative;
+    z-index: 1;
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0 auto;
+    border-radius: 5px;
+    background: #000;
+  }
+
+  .hero-video-corner {
+    position: absolute;
+    z-index: 4;
+    width: 18px;
+    height: 18px;
+    pointer-events: none;
+  }
+
+  .hero-video-corner.top-left {
+    top: 10px;
+    left: 10px;
+    border-top: 2px solid #70ff9d;
+    border-left: 2px solid #70ff9d;
+  }
+
+  .hero-video-corner.top-right {
+    top: 10px;
+    right: 10px;
+    border-top: 2px solid #70ff9d;
+    border-right: 2px solid #70ff9d;
+  }
+
+  .hero-video-corner.bottom-left {
+    bottom: 10px;
+    left: 10px;
+    border-bottom: 2px solid #70ff9d;
+    border-left: 2px solid #70ff9d;
+  }
+
+  .hero-video-corner.bottom-right {
+    bottom: 10px;
+    right: 10px;
+    border-bottom: 2px solid #70ff9d;
+    border-right: 2px solid #70ff9d;
+  }
+
+  .hero-video-wrap + .hero-scroll {
+    display: block;
+    width: fit-content;
+    margin: 2.5rem auto 0;
+    text-align: center;
+  }
+
+  @media screen and (max-width: 900px) {
+    .professional-status-grid {
+      grid-template-columns: repeat(2, minmax(0,1fr));
+    }
+  }
+
+  @media screen and (max-width: 600px) {
+    .hero-video-wrap {
+      width: 100%;
+      max-width: 100%;
+      margin-top: 2.5rem;
+    }
+
+    .hero-video-status {
+      font-size: 0.58rem;
+      letter-spacing: 0.08rem;
+    }
+
+    .hero-video-frame {
+      padding: 3px;
+    }
+
+    .hero-video-frame:hover {
+      transform: none;
+    }
+
+    #professional-hero {
+      min-height: auto;
+      padding: 5rem 1.2rem 4rem;
+    }
+
+    .portfolio-status-bar {
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .professional-status-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .professional-actions {
+      flex-direction: column;
+    }
+
+    .professional-actions a {
+      width: 100%;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    #professional-hero::after,
+    .portfolio-status-dot,
+    .terminal-cursor,
+    .hero-video-live-dot,
+    .hero-video-frame {
+      animation: none;
+    }
+
+    .hero-video-frame:hover {
+      transform: none;
+    }
+
+    .hero-video-frame:hover::after {
+      animation: none;
+    }
+  }
+</style>
+<style>
+#professional-hero{min-height:0;padding:4rem 1rem 3rem;box-sizing:border-box}
+#professional-hero .portfolio-status-bar{margin-bottom:1.4rem}
+#professional-hero .professional-actions{margin-bottom:0}
+#professional-hero h1{margin:0;font-size:clamp(2rem,6vw,5rem)}
+#main{--accent:#4436a3;--panel:#f1f4fc;--edge:#ced7e7;--paper:white;--msg:#e2f7f0;--ink:#18233b}
+#main[data-twe-theme=gaming]{--accent:#8efbe0;--panel:#17243c;--edge:#405478;--paper:#101a30;--msg:#103637;--ink:#edf4ff}
+#main>.project{padding:clamp(1rem,5vw,4rem);color:var(--ink);text-align:left;scroll-margin:8px}
+.project *{box-sizing:border-box}
+#main .project :is(p,h2,h3,figure){text-align:left;margin:0 0 1rem;letter-spacing:normal;text-transform:none;color:inherit}
+#main .project p,.project figcaption{font:400 1.03rem/1.6 system-ui,sans-serif;max-width:74ch}
+#main .project h2{font:800 clamp(1.9rem,4vw,3rem)/1.1 system-ui,sans-serif;letter-spacing:-.04em}
+#main .project h3{font:750 1.35rem/1.25 system-ui,sans-serif}
+.project .tag{font:bold .85rem/1.5 monospace;color:var(--accent);letter-spacing:.09em;text-transform:uppercase;display:block;margin-bottom:.55rem}
+.project a{color:var(--accent)}
+.project .pair,.bench{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1rem,3vw,2.3rem);align-items:center;margin:1.6rem 0}
+.project .pair>* ,.bench>*{min-width:0}
+#main .project button{box-sizing:border-box;display:block;background:var(--paper);color:var(--ink)!important;box-shadow:none;border:1px solid var(--edge);border-radius:9px;height:auto;min-height:46px;white-space:normal;letter-spacing:normal;text-transform:none;font:650 1rem/1.35 system-ui;padding:.72rem 1rem;cursor:pointer}
+#main .project button:hover{border-color:var(--accent)}
+#award{position:relative;isolation:isolate;overflow:hidden;text-align:center;background:linear-gradient(125deg,#101939,#392366);border:2px solid #82ffe0;color:white;border-radius:12px;padding:1rem;margin-bottom:1rem;font:800 1.35rem/1.25 system-ui}
+#award.perfect{border-color:#ffd86a;background:radial-gradient(ellipse at top,#60412c,#221948 75%)}
+#award svg{display:block;width:75px;margin:0 auto .4rem}
+#award small{display:block;font:700 .85rem/1.8 monospace;color:#a3ffe6}
+#award.perfect small{color:#ffe28c}
+#award i{position:absolute;top:-15px;width:6px;height:11px;z-index:-1}
+@media(prefers-reduced-motion:no-preference){
+ #award svg{animation:prize .6s ease-out}
+ #award i{animation:rain 2.4s linear 2}
+ @keyframes prize{0%{transform:scale(.3) rotate(-15deg)}65%{transform:scale(1.18) rotate(5deg)}100%{transform:scale(1)}}
+ @keyframes rain{to{transform:translateY(260px) rotate(640deg)}}
+}
+#main .project [hidden]{display:none!important}
+#main .project .labnav{display:flex;gap:.5rem;flex-wrap:wrap;margin:1.4rem 0 .9rem}
+#main .labnav button{flex:1 1 8rem;padding:.8rem .4rem;font-size:.96rem}
+#main .labnav button[aria-pressed=true],#main .project .primaryAction{background:var(--accent);color:var(--paper)!important;border-color:var(--accent)}
+#main .labnav button.solved:after{content:' ✓'}
+#main .project .bench{margin:0;border:1px solid var(--edge);border-radius:16px;background:var(--panel);padding:clamp(.9rem,3vw,2rem);gap:1.6rem}
+.teachPic{display:block;width:100%;height:auto;border-radius:14px}
+#main .project .example{padding:1.2rem;border-radius:14px;background:linear-gradient(145deg,#101a34,#242044);color:#f3f5ff;box-shadow:0 8px 20px #131d3920;font:1rem/1.55 system-ui;min-width:0;overflow-wrap:anywhere}
+#main .example .tag{color:#86ffe3}
+#main .example h3{color:white}
+#main .example button{width:100%;text-align:left;background:#ffffff0b;border-color:#7181a3;color:white!important;margin:.6rem 0;font-weight:500}
+#main .example button:hover{border-color:#99ffe3;background:#364567}
+#main .example button[aria-pressed=true]{color:#abffe7!important;border-color:#73efd1;background:#104442}
+#main .example button[aria-pressed=true]:before{content:'✓ '}
+#main .example .vaultRow{display:flex;justify-content:space-between;gap:.5rem;align-items:center}
+.vaultRow span{font:bold .9rem monospace;letter-spacing:.03em;color:#ffc98a}
+.vaultRow[aria-pressed=true] span{color:#95ffea}
+#main .example .vaultRow[aria-pressed=true]:before{content:none}
+#main .project .wrong,#main .project #scene button.wrong,#main .project #answers button.wrong{background:#ffeded;color:#972036!important;border-color:#d74556}
+#main[data-twe-theme=gaming] .project .wrong,#main[data-twe-theme=gaming] .project #scene button.wrong,#main[data-twe-theme=gaming] .project #answers button.wrong{background:#4a1628;color:#ffd5dc!important;border-color:#ff8794}
+#main .project .good{background:var(--msg);border-color:#24aa85}
+#main .notice:not(:empty){padding:1rem;border-left:4px solid var(--accent);font-weight:550;margin:1rem 0;background:var(--paper)}
+#main .notice.good:not(:empty){background:var(--msg)}
+#main .notice.wrong:not(:empty){background:#ffeded}
+#main[data-twe-theme=gaming] .notice.wrong:not(:empty){background:#4a1628}
+#main .project .answers button{width:100%;margin:.6rem 0;text-align:left}
+#main .project button:disabled{opacity:.85;cursor:default}
+#main .project .row{display:flex;align-items:center;justify-content:space-between;gap:.6rem;flex-wrap:wrap;margin:.8rem 0}
+#main .project .row .tag{margin:0}
+#main .project .linkBtn{background:none;border:none;text-decoration:underline;color:var(--accent)!important;padding:.5rem}
+.project .phone{max-width:19rem;margin:auto;border:5px solid #54617e;border-radius:2rem!important;text-align:center}
+.phone:before{content:'';display:block;border-radius:10px;width:4rem;height:.6rem;margin:0 auto 1.4rem;background:#090e1d}
+#main .phone svg{display:block;margin:1rem auto;width:64px}
+#main .phone button{text-align:center}
+#main .phone button:first-of-type{background:#1a5353}
+#main .phone button:last-of-type{background:#532137}
+#main .project .read{display:block;padding:1rem 0;border-bottom:1px solid var(--edge);font:650 1rem/1.5 system-ui}
+#main .read:after{content:' ↗'}
+#main .project .rule{padding:1rem 1.25rem;border-left:4px solid var(--accent);background:var(--panel);max-width:none}
+@media(max-width:760px){.project .pair,.bench{grid-template-columns:1fr;gap:1rem}.portfolio-status-bar{flex-wrap:wrap;justify-content:center}#main .project p{font-size:1rem}#main .labnav button{flex:1 1 25%;font-size:.83rem}#main .bench{scroll-margin:10px}}
+@media(prefers-reduced-motion:reduce){#professional-hero *{animation:none!important;transition:none!important}}
+</style>
+<style>
+.habitsGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin:1.5rem 0}
+#main .habit{border:1px solid var(--edge);border-radius:15px;background:var(--panel);padding:1.25rem;transition:transform .2s,box-shadow .2s,border-color .2s}
+#main .habit:is(:hover,:focus-within,[open]){transform:translateY(-6px);border-color:var(--accent);box-shadow:0 12px 25px #16174224}
+.habit summary{cursor:pointer;font:750 1.22rem/1.35 system-ui;list-style:none}
+.habit summary::-webkit-details-marker{display:none}
+.habit summary:focus-visible,#pwLength:focus-visible{outline:3px solid #708aff;outline-offset:4px}
+.habit summary:after{content:'Read my tip  +';display:block;margin-top:1rem;color:var(--accent);font:650 .88rem system-ui}
+.habit[open] summary:after{content:'Close  −'}
+#main .habit p{margin:1rem 0;font-size:1rem}
+#main .habit .read{font-size:.93rem;padding:.65rem 0}
+#main .habit .read:last-child{border-bottom:0}
+#main .example label{font:600 1rem system-ui;color:#fff;text-transform:none;letter-spacing:0;margin:0}
+#pwLength{display:block;width:100%;margin:.45rem 0;height:36px;accent-color:#81f5d5;cursor:pointer;appearance:auto}
+#pwValue{display:block;background:#090e20;border:1px solid #58678d;border-radius:9px;padding:.85rem;color:#9affdf;min-height:3.4rem;overflow-wrap:anywhere;user-select:all;font:600 1.1rem/1.5 monospace}
+#main #scene .genBtns{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.75rem}
+#main #scene .genBtns button{flex:1 1 auto;width:auto;text-align:center;margin:0;padding:.65rem}
+#main #scene .genBtns button:first-child{background:#8af8da;color:#101930!important;font-weight:700}
+#main #scene .genBtns button:hover{border-color:#fff;transform:translateY(-1px)}
+#main #scene .switcher{font:600 .92rem system-ui;padding:.6rem .75rem;width:auto}
+#main #scene .switcher[aria-pressed=true]:before{content:none}
+#copyMsg{font-size:.88rem;display:block;margin-top:.6rem}
+#main .example .bubble{background:#384467;padding:1rem;border-radius:15px 15px 15px 2px;text-align:left;margin:.75rem 0}
+#main #authapps{padding:1.35rem;background:var(--panel);border-radius:12px;margin-top:1.5rem}
+#main #authapps a{display:inline-block;margin:.4rem 1.2rem .4rem 0;font:650 1rem/1.5 system-ui}
+@media(max-width:820px){.habitsGrid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){#main .habit,#main .habit:is(:hover,:focus-within,[open]){transition:none;transform:none}}
+</style><style>
+#main #scene #pwLength{appearance:auto;-webkit-appearance:auto;box-shadow:none}
+#main #scene #pwValue{text-transform:none;letter-spacing:.03em;white-space:pre-wrap}
+@media(max-width:760px){#workbench[data-activity="1"] #scene{grid-row:1}}
+</style><style>
+#main #types{display:grid;grid-template-columns:1fr 1.3fr .68fr;background:#090f22;padding:4px;gap:3px;border-radius:12px;margin-bottom:1.4rem}
+#main #types button{margin:0;text-align:center;padding:.3rem;border:none;background:transparent;font-size:clamp(.79rem,1.25vw,1rem);min-width:0}
+#main #types button[aria-pressed=true]{background:#89f6da;color:#101832!important;font-weight:750}
+#main #types button[aria-pressed=true]:before{content:none}
+#main #types button:hover{box-shadow:inset 0 0 0 1px #89f6da}
+#toggles,.lengthLine{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.4rem}
+#amount{padding:.2rem 1rem;border:1px solid #8493c3;border-radius:.6rem;font:bold 1.15rem monospace;color:#a4ffec}
+#main #toggles{margin:0 0 1rem;border-block:1px solid #526089;padding:.5rem 0}
+#main #toggles button{font-size:.94rem;margin:0;display:flex;align-items:center;width:auto;gap:.5rem;background:none;border:none;padding:.35rem}
+#main #toggles button:after{content:'';width:40px;height:23px;border-radius:15px;background:radial-gradient(circle at 12px center,#fff 8px,transparent 9px),#61708b}
+#main #toggles button[aria-checked=true]:after{background:radial-gradient(circle at 28px center,#13233e 8px,transparent 9px),#89f6da}
+#main #pwValue{font-size:1.13rem;margin-top:.55rem}
+#main #scene .genBtns button{flex:1;padding:.65rem .35rem}
+#main #scene .genBtns button:disabled{opacity:.5}
+#award{margin:1rem 0}
+.films{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:1.5rem}
+#main .films figure{border-radius:12px;overflow:hidden;background:var(--panel);border:1px solid var(--edge);min-width:0}
+.films iframe{border:0;display:block;width:100%;height:auto;aspect-ratio:16/9;background:#101832;min-height:200px}
+#main .films figcaption{padding:1rem;font:700 1rem/1.5 system-ui}
+.films a{display:block;margin-top:.3rem;font-size:.88rem}
+@media(max-width:900px){.films{grid-template-columns:1fr}.films iframe{max-height:400px}}
+@media(max-width:520px){#main #workbench[data-activity="0"]{padding:.55rem}#main #scene.example:not(.phone){padding:.85rem}#main #types button{font-size:.8rem}#main #toggles button{font-size:.83rem;padding:0}#main #scene .genBtns button{font-size:.87rem}}
+</style></head>
 	<body class="is-preload">
 
-		<!-- Wrapper -->
-			<div id="wrapper">
 
-				<!-- Header -->
-					<header id="header">
+  <div id="wrapper" class="fade-in">
+
+  
+<!-- =========================================================
+     TECH WITH ERIKA - PROFESSIONAL CYBER HERO
+========================================================== -->
+
+
+
+<section id="professional-hero">
+  <canvas id="portfolio-matrix" aria-hidden="true"></canvas>
+
+  <div class="professional-hero-content">
+
+    <div class="portfolio-status-bar">
+      <span class="portfolio-status-dot" aria-hidden="true"></span>
+      <span class="portfolio-status-text">PORTFOLIO ONLINE</span>
+      <span class="portfolio-clock" id="portfolio-clock">LOCAL TIME LOADING</span>
+    </div>
+
+    <div class="professional-eyebrow">
+      IT OPERATIONS // CYBERSECURITY // LEADERSHIP
+    </div>
+
+    <h1><span class="twe-tv-name"><span class="twe-crt-title" data-text="Erika Hernandez">Erika Hernandez</span></span></h1>
+
+<div class="professional-title">Teaching cybersecurity at Weber State University</div>
+<p class="professional-description">My advice at home, at work and in the classroom is the same: pause, think and verify before you react. Generate a password, judge four texts and decide whether to approve a late-night login.</p>
+<div class="professional-actions"><a class="hero-primary" href="#main">Try the activities</a><a class="hero-secure" href="#video-resources">Watch videos</a><a class="hero-secure" href="#teaching">How I teach</a></div>
+</div></section>
+<script>
+  function updatePortfolioClock() {
+    const clock = document.getElementById("portfolio-clock");
+    if (!clock) return;
+
+    const now = new Date();
+
+    const formatter = new Intl.DateTimeFormat("en-US", {
+      weekday: "long",
+      year: "numeric",
+      month: "long",
+      day: "numeric",
+      hour: "numeric",
+      minute: "2-digit",
+      second: "2-digit",
+      timeZoneName: "short",
+      hour12: true
+    });
+
+    clock.textContent = formatter.format(now);
+  }
+
+  updatePortfolioClock();
+  setInterval(updatePortfolioClock, 1000);
+</script>
+
+<script>
+  (function () {
+    const canvas = document.getElementById("portfolio-matrix");
+    const hero = document.getElementById("professional-hero");
+
+    if (!canvas || !hero) return;
+
+    const ctx = canvas.getContext("2d"); if(!ctx) return;
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    let width;
+    let height;
+    let columns;
+    let drops;
+
+    const fontSize = 16;
+    const characters = "01ABCDEF<>[]{}:/\|$#@+-";
+
+    function resizeMatrix() {
+      width = canvas.width = hero.offsetWidth;
+      height = canvas.height = hero.offsetHeight;
+      columns = Math.floor(width / fontSize);
+
+      drops = new Array(columns)
+        .fill(1)
+        .map(function () {
+          return Math.floor(Math.random() * (height / fontSize));
+        });
+    }
+
+    function drawMatrix() {
+      ctx.fillStyle = "rgba(8,10,15,0.075)";
+      ctx.fillRect(0, 0, width, height);
+
+      ctx.fillStyle = "#70ff9d";
+      ctx.font = fontSize + "px Courier New";
+
+      for (let i = 0; i < drops.length; i++) {
+        const character = characters[
+          Math.floor(Math.random() * characters.length)
+        ];
+
+        ctx.fillText(
+          character,
+          i * fontSize,
+          drops[i] * fontSize
+        );
+
+        if (
+          drops[i] * fontSize > height &&
+          Math.random() > 0.975
+        ) {
+          drops[i] = 0;
+        }
+
+        drops[i]++;
+      }
+    }
+
+    resizeMatrix();
+    window.addEventListener("resize", resizeMatrix);
+
+    if (reducedMotion) {
+      drawMatrix();
+    } else {
+      setInterval(()=>{if(!document.hidden && hero.getBoundingClientRect().bottom>0) drawMatrix()},65);
+    }
+  })();
+</script>
+
+<!-- Header -->
+<header id="header">
 						<a href="index.html" class="logo">Teaching</a>
 					</header>
 
-				<!-- Nav -->
+
+
+<!-- Nav -->
 <nav id="nav">
 
   <ul class="links">
@@ -37,7 +1100,7 @@
     </li>
 
     <li class="active">
-      <a href="programming.html">Teaching</a>
+      <a aria-current="page" href="programming.html">Teaching</a>
     </li>
 
     <li>
@@ -65,318 +1128,256 @@
          class="icon brands fa-linkedin"
          target="_blank"
          rel="noopener noreferrer">
-
         <span class="label">LinkedIn</span>
       </a>
     </li>
 
   </ul>
 
-</nav>
-
+</nav>				
 				<!-- Main -->
-					<div id="main">
-
-<!-- Post -->
-<section class="post">
-
-  <header class="major">
-    <span class="date">2020 – Present</span>
-
-    <h2>
-      Teaching Technology with Clarity, Practical Experience, and Real-World Impact
-    </h2>
-
-    <p>
-      <span class="image left">
-        <img src="images/teachpython.png" alt="Teaching technology and cybersecurity" />
-      </span>
-
-      Erika Hernandez began her teaching journey in 2020 working with K–6 students, introducing foundational computer concepts through Code.org and beginner-friendly Python activities. What started as an opportunity to teach technology quickly became a passion for helping others build confidence in technical skills through clear communication and hands-on learning.
-
-      <br><br>
-
-      Since then, Erika has expanded that passion into higher education, developing and teaching courses focused on computer fundamentals, cybersecurity, networking, and industry certification preparation. Her instructional experience includes teaching:
-
-      <br><br>
-	  <br><br>
-
-      • Basic Computer Skills (BCS)
-      <br>
-      • CompTIA A+
-      <br>
-      • CompTIA Network+
-      <br>
-      • CompTIA Security+
-      <br>
-      • Cybersecurity Foundations
-      <br>
-      • Linux & Infrastructure Concepts
-      <br>
-      • Protocol Analysis & Wireshark Fundamentals
-
-      <br><br>
-
-      Erika’s teaching philosophy centers on making technology approachable, practical, and relevant to real-world careers. She is known for breaking down complex technical concepts into clear, understandable explanations that connect with students from diverse backgrounds and experience levels.
+					<div id="main" data-twe-theme="light">
+  <div class="twe-theme-bar" role="group" aria-label="Professional profile appearance" hidden>
+    <span class="twe-theme-label">Profile mode</span>
+    <div class="twe-theme-options">
+      <button type="button" data-theme-choice="light" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>Light</button>
+      <button type="button" data-theme-choice="gaming" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/></svg>Dark</button>
+    </div>
+  </div>
+  <script>
+    (() => {
+      const profile = document.getElementById("main");
+      const bar = profile.querySelector(".twe-theme-bar");
+      const buttons = bar.querySelectorAll("[data-theme-choice]");
+      const key = "twe-professional-profile-theme";
+      function applyTheme(theme) {
+        profile.dataset.tweTheme = theme;
+        buttons.forEach(button => button.setAttribute("aria-pressed", String(button.dataset.themeChoice === theme)));
+      }
+      let saved;
+      try { saved = localStorage.getItem(key); } catch {}
+      applyTheme(saved === "gaming" ? "gaming" : "light");
+      buttons.forEach(button => button.addEventListener("click", () => {
+        const theme = button.dataset.themeChoice;
+        applyTheme(theme);
+        try { localStorage.setItem(key, theme); } catch {}
+      }));
+      bar.hidden = false;
+    })();
+  </script>
 
 
-      Her classroom approach combines:
-      <br><br> 
-
-      • Hands-on technical labs
-      <br>
-      • Real-world IT and cybersecurity scenarios
-      <br>
-      • Interactive learning and discussion
-      <br>
-      • Certification-focused preparation
-      <br>
-      • Practical troubleshooting and problem-solving
-
-      <br><br>
-
-      Beyond technical instruction, Erika focuses on helping students build confidence, communication skills, and professional readiness for the IT and cybersecurity industry. Her ability to connect with both technical and non-technical audiences has become one of her strongest leadership qualities — whether teaching students, mentoring teams, or collaborating with executive leadership.
-
-      <br><br>
-
-      Teaching has strengthened Erika’s ability to lead with patience, adaptability, and clarity while helping others navigate complex technology with confidence.
-    </p>
-
-  </header>
-
+<section class="project" id="practice" aria-labelledby="lesson">
+<span class="tag">Cybersecurity for everyday life</span>
+<h2 id="lesson">Pause. Think. Verify.</h2>
+<p>When someone asks you to move money, share a code or approve a login, take a breath. Ask yourself: <strong>Did I start this? What are they asking me to do? How can I check without using anything in the message?</strong></p>
+<p>At Weber State, I ask students to explain what made them stop and think. Try it yourself with a free password generator and two practice scenarios. You never need to enter an existing password or a real code.</p>
+<noscript>Turn on JavaScript to try the challenges, or read the three habits below.</noscript>
+<div id="interactive" hidden>
+<div class="labnav" role="group" aria-label="Choose an activity">
+<button type="button">Passwords</button><button type="button">Phishing</button><button type="button">MFA</button>
+</div>
+<div class="row"><span id="progressText" class="tag" role="status"></span><button type="button" id="again" class="linkBtn">Start over</button></div>
+<div id="workbench" class="bench" tabindex="-1">
+<div><span id="number" class="tag"></span><h3 id="question"></h3><p id="brief"></p>
+<div class="answers" id="answers"></div></div>
+<div id="scene" class="example"></div>
+</div>
+<p class="notice" id="note" role="status"></p>
+<button type="button" class="primaryAction" id="nextLab" hidden>Next activity →</button>
+<div id="award" hidden tabindex="-1" role="status">
+<svg viewBox="0 0 96 80" aria-hidden="true"><path d="M29 16H12Q12 43 37 40M67 16H84Q84 43 59 40" fill="none" stroke="#fdb63c" stroke-width="6"/><path fill="#ffcb4d" d="M25 9H71Q71 48 52 50V61L66 66V72H30V66L44 61V50Q25 48 25 9Z"/><path fill="#fff4aa" d="M23 6H73V12H23Z"/><path fill="#87521b" d="M48 15L52 23L61 24L54 31L56 40L48 35L40 40L42 31L35 24L44 23Z"/><path fill="#f48032" d="M28 70H68V76H28Z"/></svg>
+<span id="badge">You did it! Pause. Think. Verify.</span><small id="tally"></small><span id="rain" aria-hidden="true"></span></div>
+</div>
 </section>
-						
-
-<!--This is where the cyber code will go  --> 
-
-
-<!-- Interactive Cybersecurity Teaching Demos -->
-<section class="post">
-
-  <header class="major">
-    <h2>Interactive Cybersecurity Learning Demos</h2>
-
-    <p>
-      These interactive activities reflect the way I approach teaching technology and cybersecurity concepts: practical, hands-on, and easy to understand. Rather than focusing only on theory, I believe students learn best when they can actively engage with real-world security concepts and see how they apply in modern IT environments.
-      <br><br>
-      The activities below introduce foundational cybersecurity topics including password security, phishing awareness, and multi-factor authentication (MFA) through simple interactive demonstrations designed to make learning more approachable and engaging.
-    </p>
-  </header>
-
-  <hr />
-
-  <!-- Password Strength Checker -->
-  <h3>Password Strength Checker</h3>
-
-  <p>
-    This activity demonstrates how password complexity affects account security. It introduces learners to password best practices including length, uppercase letters, numbers, and stronger authentication habits.
-  </p>
-
-  <input type="password" id="passwordInput" placeholder="Enter a password" />
-
-  <button type="button" onclick="checkPassword()">
-    Check Password
-  </button>
-
-  <div id="passwordResult" class="cyber-result">
-    Enter a password to test its strength.
-  </div>
-
-  <hr />
-
-  <!-- Phishing Email Detector -->
-  <h3>Phishing Email Awareness Demo</h3>
-
-  <p>
-    This activity helps learners identify common phishing indicators such as suspicious sender domains, urgent language, and attempts to collect sensitive information.
-  </p>
-
-  <div class="phishing-box">
-
-    <strong>From:</strong>
-    support-paypal-security@mailverify-login.com
-
-    <br><br>
-
-    <strong>Subject:</strong>
-    Urgent Account Verification Required
-
-    <br><br>
-
-    Dear User,
-
-    <br><br>
-
-    Your account has been temporarily suspended.
-    Click the link below immediately to verify your account credentials.
-
-  </div>
-
-  <br />
-
-  <button type="button" onclick="showPhishing()">
-    Analyze Email
-  </button>
-
-  <div id="phishingResult" class="cyber-result">
-    Click “Analyze Email” to review the warning signs.
-  </div>
-
-  <hr />
-
-  <!-- MFA Demo -->
-  <h3>Multi-Factor Authentication (MFA) Demo</h3>
-
-  <p>
-    This activity demonstrates how multi-factor authentication helps protect accounts even if a password becomes compromised. Learners can experience the basic idea behind verification codes and account protection workflows used in modern cybersecurity environments.
-  </p>
-
-  <button type="button" onclick="generateCode()">
-    Generate Verification Code
-  </button>
-
-  <div id="mfaBox" class="cyber-result dark">
-    Click the button above to generate a secure verification code.
-  </div>
-
-  <br />
-
-  <input type="text" id="userCode" placeholder="Enter verification code" />
-
-  <button type="button" onclick="verifyCode()">
-    Verify Code
-  </button>
-
-  <div id="verifyResult" class="cyber-result">
-    Waiting for verification...
-  </div>
-
+<section class="project" id="habits">
+<span class="tag">What I ask everyone to do</span>
+<h2>Three habits to take home</h2>
+<div class="habitsGrid">
+<details class="habit"><summary><span class="tag">01 / Passwords</span>Let a manager remember them.</summary>
+<p>Give each account a different, long password. A trusted password manager can generate it, save it and fill it in next time. I protect the vault with a unique passphrase and MFA.</p>
+<a class="read" target="_blank" rel="noopener noreferrer" href="https://consumer.ftc.gov/articles/creating-strong-passwords-and-other-ways-protect-your-accounts">Read · FTC password guide</a>
+<a class="read" href="#film1">▶ Watch video 01</a></details>
+<details class="habit"><summary><span class="tag">02 / Phishing</span>Check before you pay.</summary>
+<p>Even if you recognize the name, pause when someone asks for money or a code. Call a number you already trust. For a billing alert, open the official app yourself. At work, report suspicious messages to IT.</p>
+<a class="read" target="_blank" rel="noopener noreferrer" href="https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams">Read · FTC phishing guide</a>
+<a class="read" href="#film2">▶ Watch video 02</a></details>
+<details class="habit"><summary><span class="tag">03 / MFA</span>Only approve your own login.</summary>
+<p>Enable multifactor authentication wherever it’s offered, starting with email, banking and work. It adds a check beyond your password. Deny prompts you didn’t initiate, even if they keep coming.</p>
+<a class="read" target="_blank" rel="noopener noreferrer" href="https://consumer.ftc.gov/articles/use-two-factor-authentication-protect-your-accounts">Read · FTC two-factor guide</a>
+<a class="read" href="#film3">▶ Watch video 03</a></details>
+</div>
+<div id="authapps"><h3>Get the real authenticator app</h3>
+<p>Check the publisher, not just the icon. Look for Microsoft Corporation or Google LLC. Then open each account’s security settings and follow its setup steps. Installing the app alone doesn’t turn on MFA.</p>
+<p>Google Authenticator generates codes. Microsoft Authenticator also supports approval prompts for compatible accounts. For work, use the app your organization requires.</p>
+<a href="https://support.microsoft.com/en-us/authenticator/download-microsoft-authenticator" target="_blank" rel="noopener noreferrer">Microsoft · iPhone &amp; Android ↗</a>
+<a href="https://play.google.com/store/apps/details?id=com.google.android.apps.authenticator2&amp;hl=en-US" target="_blank" rel="noopener noreferrer">Google · Android ↗</a>
+<a href="https://apps.apple.com/us/app/google-authenticator/id388497605" target="_blank" rel="noopener noreferrer">Google · iPhone ↗</a></div>
 </section>
-
-<!-- JavaScript -->
+<section id="video-resources" class="project"><span class="tag">Watch &amp; learn / CISA</span><h2>Cybersecurity videos</h2><p>Choose a video to watch here, or open it on YouTube.</p><div class="films"><figure id="film1"><iframe loading="lazy" title="CISA: Passwords &amp; password managers" src="https://www.youtube-nocookie.com/embed/et14hZiNXYY?playsinline=1&amp;rel=0" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><figcaption><span class="tag">Video 01</span>Passwords &amp; password managers<a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=et14hZiNXYY">Open on YouTube ↗</a></figcaption></figure><figure id="film2"><iframe loading="lazy" title="CISA: Recognize and report phishing" src="https://www.youtube-nocookie.com/embed/JlQovysQBn0?playsinline=1&amp;rel=0" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><figcaption><span class="tag">Video 02</span>Recognize and report phishing<a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=JlQovysQBn0">Open on YouTube ↗</a></figcaption></figure><figure id="film3"><iframe loading="lazy" title="CISA: Turn on multifactor authentication" src="https://www.youtube-nocookie.com/embed/rRuebZ7mds8?playsinline=1&amp;rel=0" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><figcaption><span class="tag">Video 03</span>Turn on multifactor authentication<a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=rRuebZ7mds8">Open on YouTube ↗</a></figcaption></figure></div></section>
+<section class="project" id="teaching">
+<span class="tag">My classroom / 2020 to present</span>
+<h2>How I teach cybersecurity</h2>
+<div class="pair"><img class="teachPic" loading="lazy" src="images/teachpython.png" alt="Teaching programming with Python">
+<div><p>I started teaching K–6 students in 2020 with Code.org and beginner Python activities. At Salt Lake Community College, I built a 39-week IT and cybersecurity program. Today I teach in Weber State University’s School of Computing and develop course materials in English and Spanish.</p>
+<p>In my labs, students work in pairs, test an idea and explain what they found. With Wireshark, for example, I ask them to show which packets support their conclusion. With a suspicious email, I ask them to point to the words that made them pause.</p></div></div>
+<p>My courses cover computer basics, Linux, networking, wireless security and protocol analysis. I’ve also taught material aligned with CompTIA A+, Network+ and Security+.</p>
+<a href="career.html">Explore my experience →</a>
+</section>
 <script>
-
-  /* Password Checker */
-  function checkPassword() {
-
-    const password =
-      document.getElementById("passwordInput").value;
-
-    const result =
-      document.getElementById("passwordResult");
-
-    if (password.length === 0) {
-
-      result.innerHTML =
-        "Please enter a password first.";
-
-      return;
-    }
-
-    if (password.length < 8) {
-
-      result.innerHTML =
-        "❌ <strong>Weak Password</strong><br><br>" +
-        "Reason: Password is too short.";
-
-    }
-    else if (
-      !/[A-Z]/.test(password) ||
-      !/[0-9]/.test(password)
-    ) {
-
-      result.innerHTML =
-        "⚠️ <strong>Moderate Password</strong><br><br>" +
-        "Suggestion: Add uppercase letters and numbers.";
-
-    }
-    else {
-
-      result.innerHTML =
-        "✅ <strong>Strong Password</strong><br><br>" +
-        "This password uses better complexity and security practices.";
-    }
-  }
-
-  /* Phishing Detector */
-  function showPhishing() {
-
-    document.getElementById("phishingResult").innerHTML =
-
-      "⚠️ <strong>Suspicious Indicators Detected:</strong><br><br>" +
-
-      "• Unusual sender domain<br>" +
-      "• Urgent language designed to pressure the user<br>" +
-      "• Requests account credential verification<br>" +
-      "• Possible spoofed branding attempt<br><br>" +
-
-      "<strong>Conclusion:</strong> This email should be treated as a likely phishing attempt.";
-  }
-
-  /* MFA Demo */
-  let currentCode = "";
-
-  function generateCode() {
-
-    currentCode =
-      Math.floor(100000 + Math.random() * 900000).toString();
-
-    document.getElementById("mfaBox").innerHTML =
-
-      "<strong>Generated MFA Code:</strong><br><br>" +
-      currentCode;
-
-    document.getElementById("verifyResult").innerHTML =
-      "Enter the verification code above.";
-  }
-
-  function verifyCode() {
-
-    const userInput =
-      document.getElementById("userCode").value;
-
-    if (
-      userInput === currentCode &&
-      currentCode !== ""
-    ) {
-
-      document.getElementById("verifyResult").innerHTML =
-
-        "✅ <strong>Verification Successful</strong><br><br>" +
-        "The MFA code matched successfully.";
-
-    } else {
-
-      document.getElementById("verifyResult").innerHTML =
-
-        "❌ <strong>Verification Failed</strong><br><br>" +
-        "Incorrect verification code entered.";
-    }
-  }
-
+(()=>{
+const $=id=>document.getElementById(id), tabs=Array.from(document.querySelectorAll('.labnav button'));
+const scene=$('scene'),answers=$('answers'),next=$('nextLab');
+let active,done,round;
+function note(msg='',style=''){
+ $('note').className='notice '+style;$('note').textContent=msg;
+}
+function button(parent,text,fn){
+ const b=document.createElement('button');b.type='button';b.textContent=text;b.onclick=()=>fn(b);parent.append(b);return b;
+}
+function wrong(b,msg){b.classList.add('wrong');note('✕ Try again. '+msg,'wrong')}
+function progress(){
+ tabs.forEach((b,i)=>{b.setAttribute('aria-pressed',String(i===active));b.classList.toggle('solved',done.has(i));b.setAttribute('aria-label',b.textContent+(done.has(i)?', completed':''))});
+ $('progressText').textContent=done.size+' / 3 activities complete';
+}
+function celebrate(title,all=false){
+ const a=$('award');a.hidden=true;
+ $('badge').textContent=title;
+ $('tally').textContent=all?'3 / 3 complete · You did it!':active===1?'4 / 4 texts sorted':'Unexpected sign-in denied';
+ a.className=all?'perfect':'';
+ $('rain').innerHTML=Array.from({length:42},(_,j)=>'<i style="left:'+((j*37)%100)+'%;background:'+['#ffcc60','#85ffe3','#caafff','#fff'][j%4]+';animation-delay:'+((j*7)%16)/12+'s"></i>').join('');
+ void a.offsetWidth;a.hidden=false;
+}
+function finish(msg){
+ done.add(active);progress();note('✓ '+msg,'good');
+ if(active!==0)document.querySelectorAll('#workbench button').forEach(b=>{b.classList.remove('wrong');b.disabled=true});
+ const all=done.size===3;
+ if(active!==0||all)celebrate(['All three activities complete!','You spotted the scams!','Great call! You blocked the sign-in.'][active],all);
+ next.textContent=all?'Play again ↻':'Next activity →';next.hidden=false;
+ if(active!==0){next.focus({preventScroll:true});$('award').scrollIntoView({block:'nearest'})}
+}
+function intro(title,brief){$('question').textContent=title;$('brief').textContent=brief}
+const words=Array.from(new Set(('acorn amber anchor apple apron arch arrow ash atlas autumn badge bag bamboo banana barn basil basket beach bear bell berry birch bird blaze blue boat book boot bottle bowl box breeze brick bridge brook brush bubble cabin cactus cake camel camp candle canyon cape carrot castle cedar chalk cherry chest cloud clover coast cocoa coffee comet coral crane creek crown crystal cube cup daisy dance dawn deer delta desert dew diamond dolphin door dove dream drum dune eagle earth echo elm ember emerald engine falcon feather fern field fire fish flame flower flute foam forest fox frost fruit garden gate gem ghost ginger glass globe gold grape grass green guitar harbor hat hawk hazel hill honey horse house ice island ivy jacket jade jazz jelly jewel kite kiwi lake lamp leaf lemon light lily lime lion lotus maple marble meadow melon mint mist moon moss mountain mouse music navy nest night north oak ocean olive orange orchid otter owl palm panda paper park peach pear pebble pencil piano pine pink planet plum pond pool poppy porch prism pulse purple quartz rabbit rain raven reed reef river rock rose ruby sail sand seed shadow shell shore silver sky slate snow soap solar spark spring star stone storm sun swift table tea tiger toast torch tower trail tree tulip turtle valley violet wave west wheel willow wind wing winter wolf wood yellow zebra almond alpaca ant aqua art axe balloon barley bat beam bee blanket bolt bread butter cable camera candy canyon cat cello chair cheese chili cinnamon clock coat cookie cotton crow dancer disk dog dragon duck dust dusk east elk fairy farm fig finch flag flash flood fog giant goat grape harp heart heron ink iron key koala ladder laser lava lighthouse mango metal mirror noodle peach pepper pickle pillow plum pocket polar pond pony pumpkin puzzle quilt radar radio ribbon robot rocket saddle seal shark sheep shoe silk smile snail song south spoon square squirrel steel sugar summer sunset tent tide train trumpet van velvet vine whale window yard yogurt').split(' ')));
+function pick(pool){
+ const n=new Uint32Array(1),max=4294967296-4294967296%pool.length;
+ do{crypto.getRandomValues(n)}while(n[0]>=max);
+ return pool[n[0]%pool.length];
+}
+function generate(mode,len,numbers,symbols){
+ if(mode===2)return Array.from({length:len},()=>pick('0123456789')).join('');
+ if(mode===1)return Array.from({length:len},()=>pick(words)).join('-');
+ const sets=['ABCDEFGHIJKLMNOPQRSTUVWXYZ','abcdefghijklmnopqrstuvwxyz'];
+ if(numbers)sets.push('0123456789');
+ if(symbols)sets.push('!@#$%^&*()-_=+[]{}:,.?~');
+ const pool=sets.join('');
+ let value;
+ do{value=Array.from({length:len},()=>pick(pool)).join('')}
+ while(!sets.every(set=>Array.from(value).some(c=>set.includes(c))));
+ return value;
+}
+function vault(){
+ intro('Make it yours','Choose a type and adjust the slider. Use a different password for each account. The generator runs on your device and doesn’t save or send the result.');
+ answers.innerHTML='<p id="modeTip"></p><p><strong>Where to save it:</strong> Use a trusted password manager or your organization’s approved vault. Copying places the result on your clipboard.</p>';
+ scene.innerHTML=`<span class="tag">Free generator</span>
+ <div id="types" role="group" aria-label="Password type"><button type="button">Random</button><button type="button">Memorable</button><button type="button">PIN</button></div>
+ <div class="lengthLine"><label for="pwLength" id="unit"></label><output for="pwLength" id="amount"></output></div>
+ <input id="pwLength" type="range" min="16" max="64" value="20">
+ <div id="toggles"><button type="button" role="switch" aria-checked="true" id="digits">Numbers</button><button type="button" role="switch" aria-checked="true" id="marks">Symbols</button></div>
+ <span id="generatedLabel"></span><code id="pwValue" tabindex="0" aria-labelledby="generatedLabel"></code>
+ <div class="genBtns"><button type="button" id="copyPw">Copy</button><button type="button" id="makePw">Refresh</button><button type="button" id="clearPw">Clear</button></div><span role="status" id="copyMsg"></span>`;
+ const modes=Array.from($('types').children),slider=$('pwLength'),out=$('pwValue'),copy=$('copyPw'),clear=$('clearPw'),msg=$('copyMsg');
+ const config=[
+ [16,64,20,'Characters','password','Random is my default for a password manager. Keep both switches on unless the site limits what you can use.'],
+ [8,12,9,'Words','passphrase','Memorable uses unrelated words joined by hyphens. Picture them in a story to help you remember the sequence.'],
+ [4,12,6,'Digits','PIN','Use a PIN only where a numeric code is required. Choose the longest length the device accepts. Never reuse a banking PIN.']];
+ let mode=0,numbers=true,symbols=true;
+ function wipe(){out.textContent='Cleared';copy.disabled=clear.disabled=true;msg.textContent=''}
+ function mark(){
+ if(!done.has(0))finish('You generated a new '+config[mode][4]+'. Save it before switching activities.');
+ }
+ function make(user=true){
+ wipe();const len=Number(slider.value);config[mode][2]=len;$('amount').textContent=len;
+ try{out.textContent=generate(mode,len,numbers,symbols)}
+ catch{msg.textContent='Secure generation unavailable. Use your password manager instead.';return}
+ copy.disabled=clear.disabled=false;
+ if(user)mark();
+ }
+ function choose(i,user=true){
+ mode=i;const [min,max,value,unit,name,tip]=config[i];
+ modes.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));
+ $('unit').textContent=unit;$('generatedLabel').textContent='Generated '+name;
+ $('modeTip').textContent=tip;$('toggles').hidden=i!==0;
+ slider.min=min;slider.max=max;slider.value=value;make(user);
+ }
+ modes.forEach((b,i)=>b.onclick=()=>choose(i));
+ slider.oninput=()=>make();$('makePw').onclick=()=>make();
+ $('digits').onclick=()=>{numbers=!numbers;$('digits').setAttribute('aria-checked',String(numbers));make()};
+ $('marks').onclick=()=>{symbols=!symbols;$('marks').setAttribute('aria-checked',String(symbols));make()};
+ clear.onclick=()=>{wipe();note('Cleared from the page. Your clipboard is separate.')};
+ copy.onclick=async()=>{
+ const value=out.textContent;
+ try{await navigator.clipboard.writeText(value);if(value!==out.textContent)return;msg.textContent='Copied. Save it in your password manager.'}
+ catch{if(value!==out.textContent)return;const range=document.createRange();range.selectNodeContents(out);const sel=window.getSelection();sel.removeAllRanges();sel.addRange(range);msg.textContent='Selected. Use your device’s Copy command.'}
+ mark();
+ };
+ choose(0,false);
+ if(done.has(0)){next.hidden=false;next.textContent=done.size===3?'Play again ↻':'Next activity →';if(done.size===3)celebrate('All three activities complete!',true)}
+}
+const texts=[
+ ['Unknown number','Hey, how are you?',1,'A greeting alone doesn’t prove fraud. If you don’t recognize the number, you can leave it unanswered. You don’t owe a stranger a reply.'],
+ ['Unknown number','Your Netflix membership has been canceled. Click here to fix your payment now.',2,'Don’t follow the text link. Check your subscription in the Netflix app or go directly to its website.'],
+ ['Unknown number','Your millionaire cousin left you an inheritance. Click here to claim your share.',2,'An unexpected windfall and a claim link are warning signs. Don’t send money or personal details. Report the text as junk.'],
+ ['Maya · Saved contact','Still meeting for lunch at noon at our usual spot?',0,'You already made these plans. A routine reply is reasonable. A familiar name alone wouldn’t make a request for money or a code safe.']
+];
+function mail(){
+ const [from,body,key,why]=texts[round];
+ intro('Would you reply?',round===3?'You and Maya planned lunch yesterday. Does this fit what you expected?':'Read the practice text. Decide whether to reply, pause or treat it as likely phishing.');
+ scene.innerHTML='<span class="tag">Messages · '+(round+1)+' / 4</span><h3>'+from+'</h3><p class="bubble">'+body+'</p><small>Practice text · No live links</small>';
+ ['Expected message · Reply','Unclear · Pause and verify','Likely scam · Don’t click'].forEach((label,i)=>button(answers,label,b=>{
+ if(i!==key){wrong(b,round===0?'You don’t know this person, but they haven’t asked for anything yet.':round===3?'Look at the plans you already made. Is there a new request for money, a code or a link?':'Notice what the sender wants you to click. You can check independently without using the message.');return}
+ if(round===3){finish(why);return}
+ Array.from(answers.children).forEach(x=>x.disabled=true);
+ b.classList.remove('wrong');b.classList.add('good');
+ note('✓ '+why,'good');
+ if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches)b.animate?.([{transform:'scale(1)'},{transform:'scale(1.04)'},{transform:'scale(1)'}],{duration:380});
+ const advance=button(answers,'Next text →',()=>{round++;show(1,true)});
+ advance.className='primaryAction';advance.focus({preventScroll:true});
+ $('note').scrollIntoView({block:'nearest'});
+ }));
+}
+function phone(){
+ intro('It’s 9 p.m. Do you approve?','You’re relaxing on the couch. You haven’t tried to sign in, but your phone buzzes with a multifactor authentication (MFA) request.');
+ scene.className='example phone';
+ scene.innerHTML='<span class="tag">Practice authenticator</span><svg viewBox="0 0 60 66" aria-hidden="true"><path fill="#86ffe322" stroke="#86ffe3" stroke-width="3" d="M30 3L55 12V30Q55 49 30 63Q5 49 5 30V12Z"/><path d="M20 29V23a10 10 0 0 1 20 0v6M18 29h24v17H18Z" fill="none" stroke="#86ffe3" stroke-width="3"/></svg><h3>Approve sign-in?</h3><p style="text-align:center">Unknown device · 9:00 PM</p>';
+ answers.innerHTML='<a href="#authapps">Find the official authenticator apps ↓</a>';
+ button(scene,'Approve',b=>wrong(b,'You didn’t start this login. Approving could let someone else in.'));
+ button(scene,'Deny',()=>finish('You denied an unexpected request. Check recent activity through the official app, change the password and tell IT if this is a work account.'));
+}
+function show(i,focus=false){
+ active=i;$('workbench').dataset.activity=String(i);progress();note();next.hidden=true;$('award').hidden=true;
+ scene.className='example';scene.replaceChildren();answers.replaceChildren();$('number').textContent='Practice / 0'+(i+1);
+ if(i!==0 && done.has(i)){
+ intro(['Unique passwords','Independent verification','Multifactor authentication'][i],'Challenge complete. Choose another activity or start over.');
+ scene.textContent=['Use a manager to generate and save a different password for every account.','Verify requests using a trusted number, especially when money is involved.','Deny unexpected prompts and never share verification codes.'][i];
+ next.hidden=false;next.textContent=done.size===3?'Play again ↻':'Next activity →';celebrate(i===1?'You spotted the scams!':'Unexpected sign-in blocked!',done.size===3);
+ }else [vault,mail,phone][i]();
+ if(focus){$('workbench').focus({preventScroll:true});$('workbench').scrollIntoView({block:'nearest'})}
+}
+function reset(focus){done=new Set();round=0;$('rain').replaceChildren();show(0,focus)}
+tabs.forEach((b,i)=>b.onclick=()=>show(i,true));
+next.onclick=()=>done.size===3?reset(true):show([1,2].map(n=>(active+n)%3).find(i=>!done.has(i)),true);
+$('again').onclick=()=>reset(true);
+$('interactive').hidden=false;reset(false);
+})();
 </script>
-
-
-						
-
-<!-- Chatbase Chat Bubble Embed -->
-<script>
-(function(){if(!window.chatbase||window.chatbase("getState")!=="initialized"){window.chatbase=(...arguments)=>{if(!window.chatbase.q){window.chatbase.q=[]}window.chatbase.q.push(arguments)};window.chatbase=new Proxy(window.chatbase,{get(target,prop){if(prop==="q"){return target.q}return(...args)=>target(prop,...args)}})}const onLoad=function(){const script=document.createElement("script");script.src="https://www.chatbase.co/embed.min.js";script.id="iMbCDAlvqlZg0IMqmuEpO";script.domain="www.chatbase.co";document.body.appendChild(script)};if(document.readyState==="complete"){onLoad()}else{window.addEventListener("load",onLoad)}})();
-</script>
-
-</body>							
-
-
-<!-- pagination -->
 <footer>
-
-  <div class="pagination">
+  <div class="pagination" role="navigation" aria-label="Portfolio pages">
 
     <a href="index.html" class="page">1</a>
 
     <a href="Aboutme.html" class="page">2</a>
 
-    <span class="page active">3</span>
+    <span class="page active" aria-current="page">3</span>
 
     <a href="career.html" class="page">4</a>
 
@@ -387,27 +1388,12 @@
     <a href="manager.html" class="page">7</a>
 
   </div>
-
 </footer>
 
 </div>						
 
-	<!-- Footer -->
-	<footer id="footer">
-		
-		<!--<section>
-			<iframe src="https://docs.google.com/forms/d/e/1FAIpQLSevOb3cIJNxduXE9-MzLzr_JZX-icOoTrLjtWJutdI7TGEevw/viewform?embedded=true" width="640" height="645" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
-			
-		</section> -->
-
-
-
-<!-- This is where the banner is going to be placed at --> 
-
-
-
-
-  <section class="tech-ticker-wrap">
+				<!-- Footer -->
+					<footer id="footer"><section class="tech-ticker-wrap">
     <h3>Tools I’ve Worked With</h3>
 
     <div class="tech-ticker" aria-label="Technology ticker">
@@ -433,22 +1419,21 @@
 
       </div>
     </div>
-  </section>
-
-				
-		
-		<section class="split contact">
+  </section><section class="split contact">
 			<section class="alt">
 			  <h3>Lives In</h3>
 			  <p>Salt Lake City, Utah<br /></p>
 			</section>
 			<section>
-  <h3>Email</h3>
-  <p>
-<a href="mailto:techwitherika@gmail.com?subject=Website%20Inquiry%20-%20Tech%20with%20Erika&body=Hi%20Erika,%0D%0A%0D%0AMy%20name%20is:%0D%0AReason%20for%20reaching%20out:%0D%0AHow%20to%20reach%20me:%0D%0A">
+ <h3>Email</h3>
+<p>
+  <a href="mailto:techwitherika@gmail.com?subject=Website%20Inquiry%20-%20Tech%20with%20Erika&body=Hi%20Erika,%0D%0A%0D%0AMy%20name%20is:%0D%0AReason%20for%20reaching%20out:%0D%0AHow%20to%20reach%20me:%0D%0A">
 Email me
 </a>
-  </p>
+
+
+</p>
+
 </section>
 
 			<section>
@@ -456,21 +1441,19 @@ Email me
 			  <ul class="icons alt">
 				<li><a href="https://www.linkedin.com/in/erika801/" class="icon brands fa-linkedin"><span class="label">Linkedin</span></a></li>
 				<!-- <li><a href="https://github.com/dez8" class="icon brands fa-github"><span class="label">GitHub</span></a></li> -->
-				<li><a href="https://www.instagram.com/start_securing/" class="icon brands fa-instagram" target="_blank" rel="noopener noreferrer"><span class="label">Instagram</span></a></li>
+				  <li><a href="https://www.instagram.com/start_securing/" class="icon brands fa-instagram" target="_blank" rel="noopener noreferrer"><span class="label">Instagram</span></a></li>
 			  </ul>
-			</section>
-		  </section>
-		  
-		</section>
-	</footer>
 
-<!-- Copyright -->
-	<div id="copyright">
-		<ul><li>&copy; Hernandez</li><li>Portfolio Site </li></ul>
-	</div>
+			</section></section></footer>
 
-</div>
+				<!-- Copyright -->
+					<div id="copyright">
+						<ul><li>&copy; Hernandez</li><li>Portfolio Site  </li></ul>
+					</div>
 
+				</div>
+	
+	
 		<!-- Scripts -->
 			<script src="assets/js/jquery.min.js"></script>
 			<script src="assets/js/jquery.scrollex.min.js"></script>
@@ -480,12 +1463,6 @@ Email me
 			<script src="assets/js/util.js"></script>
 			<script src="assets/js/main.js"></script>
 
+		
 	</body>
 </html>
-
-
-
-
-
-
-
