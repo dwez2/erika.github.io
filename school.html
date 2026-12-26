@@ -1,80 +1,1149 @@
 <!DOCTYPE HTML>
 <!--
-	the about section 
+	Massively by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
 -->
 <html lang="en">
 	<head>
 		<title>Academic Work | Erika Hernandez</title>
-		<!-- This is for the image on the title bar -->
+<meta name="description" content="How my cybersecurity education and IT experience inform each other. Explore my doctoral risk assessment, build an AI impact assessment and read my lab reports.">
+<!-- This is for the image on the title bar -->
 		<link rel="icon" href="images/letterHnew.png" type="images/">
 		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<style id="standalone">
+:where(body){margin:0;background:#121925;font:16px system-ui}
+:where(#main,#footer,#nav,#header,#copyright){max-width:1120px;margin:auto}
+:where(#main,#footer){background:white}
+:where(#nav,#header,#copyright){color:white;background:#18243a;text-align:center;padding:1rem}
+:where(#nav,#header,#footer) a{color:inherit}
+:where(#nav,#footer,#copyright) ul{display:flex;flex-wrap:wrap;gap:1rem;justify-content:center;padding:0;list-style:none}
+:where(#footer){text-align:center;padding:1rem}
+:where(.tech-ticker__track){display:flex;overflow:hidden;gap:1rem}
+:where(.tech-pill img){max-width:32px}
+:where(.tech-pill){min-width:100px}
+:where(#main footer){text-align:center;padding:1rem}
+:where(.professional-actions a){text-decoration:none}
+</style><link rel="stylesheet" href="assets/css/main.css" onload="document.getElementById('standalone')?.remove()" />
 		<link rel="stylesheet" href="assets/css/ticker.css?v=1" />
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-	<script>
-(function () {
-  var root = document.documentElement;
-  try {
-    var saved = localStorage.getItem('portfolio-theme');
-    if (saved === 'light' || saved === 'dark') root.dataset.academicTheme = saved;
-  } catch (_) {}
-  if (!root.dataset.academicTheme) {
-    root.dataset.academicTheme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+	<style id="twe-visual-updates">
+  .twe-tv-name {
+    position: relative; display: inline-block; isolation: isolate;
+    margin-top: 1.55rem; max-width: 100%; overflow-wrap: anywhere;
+    text-shadow: none;
   }
-})();
-</script>
-<style>
-.academic-toolbar { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:.75rem; margin-bottom:2rem; }
-#academic-theme-toggle[hidden] { display:none; }
-.academic-case { scroll-margin-top:1.5rem; padding:clamp(1rem,3vw,2rem); border:1px solid #809ab4; border-top:4px solid #347bb6; border-radius:.75rem; }
-.academic-kicker { font-weight:700; margin-bottom:.5rem; }
-.academic-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr)); gap:1rem; margin-bottom:1.5rem; }
-.academic-grid section { border:1px solid #809ab4; border-radius:.5rem; padding:1rem; }
-.academic-grid p { margin-bottom:0; }
-[data-academic-theme="dark"] { color-scheme:dark; }
-[data-academic-theme="light"] { color-scheme:light; }
-[data-academic-theme="dark"] #main, [data-academic-theme="dark"] #footer { background:#111b2a; color:#e4edf7; }
-[data-academic-theme="dark"] #main :is(h1,h2,h3,strong,.date,header p), [data-academic-theme="dark"] #footer :is(h3,p) { color:#e4edf7; }
-[data-academic-theme="dark"] :is(#main,#footer) a { color:#a6dcff; }
-[data-academic-theme="dark"] #main :is(button,.button) { color:#e4edf7 !important; box-shadow:inset 0 0 0 2px #809ab4; }
-[data-academic-theme="dark"] .academic-case { background:#19283c; }
-[data-academic-theme="dark"] #main .date::before, [data-academic-theme="dark"] #main .date::after { border-color:#809ab4; }
-:focus-visible { outline:3px solid #429ad8; outline-offset:4px; }
+  .twe-crt-title {
+  	position: relative;
+  	display: inline-block;
+  	isolation: isolate;
+  	animation: twe-title-signal-flicker 5.8s steps(1, end) infinite;
+  }
 
-.degree-track { margin:0 0 1rem; font:700 .85rem/1.5 system-ui,sans-serif !important; letter-spacing:.08em; text-transform:uppercase; }
-.degree-track span { padding:0 .3em; }
-#main .academic-toolbar a, #main #academic-theme-toggle, #main .cyber-buttons button, #main .post a.button, #main .pagination .page {
-  display:inline-flex; justify-content:center; align-items:center; border:1px solid #56748c; border-radius:.65rem;
-  padding:.55rem 1rem; min-height:2.65rem; height:auto; line-height:1.3; box-shadow:none; margin:0;
-  background:#edf5fc; color:#17334d !important; font-weight:700;
-}
-#main .pagination { display:flex; flex-wrap:wrap; gap:.35rem; justify-content:center; }
-#main .pagination .page { min-width:2.65rem; padding:.45rem; }
-#main .cyber-buttons { display:flex; flex-wrap:wrap; gap:.55rem; margin-bottom:.65rem; }
-[data-academic-theme="dark"] #main :is(.academic-toolbar a,#academic-theme-toggle,.cyber-buttons button,.post a.button,.pagination .page) { color:#dceeff !important; background:#172c41; }
-#main :is(.academic-toolbar a,#academic-theme-toggle,.cyber-buttons button,.post a.button,.pagination a.page):hover,
-#main .pagination .page.active { color:#fff !important; background:#225e8c; border-color:#71b9ec; }
-[data-academic-theme="dark"] #footer .tech-pill { color:#182a3c; background:#f2f7fc; }
-.telnet-feature { padding:clamp(1rem,3vw,2rem); border-radius:1rem; background:#eaf4f0; border:1px solid #45836e; }
-[data-academic-theme="dark"] .telnet-feature { background:#0d221f; }
-.video-status { text-align:center; font:700 .85rem/1.5 monospace; letter-spacing:.1em; text-transform:uppercase; }
-.telnet-frame { position:relative; max-width:59rem; margin-inline:auto; padding:5px; border:1px solid #58bd94; border-radius:.75rem; background:#070c0b; box-shadow:0 0 18px #41ac7760; }
-.telnet-frame::before,.telnet-frame::after { content:""; pointer-events:none; position:absolute; width:1rem; height:1rem; border:2px solid #77ffc4; z-index:1; }
-.telnet-frame::before { top:.65rem; left:.65rem; border-right:0; border-bottom:0; }
-.telnet-frame::after { bottom:.65rem; right:.65rem; border-left:0; border-top:0; }
-.telnet-frame video { display:block; width:100%; height:auto; border-radius:.45rem; }
+  .twe-crt-title::before,
+  .twe-crt-title::after {
+  	content: attr(data-text) / "";
+  	position: absolute;
+  	inset: 0;
+  	z-index: 1;
+  	opacity: 0;
+  	pointer-events: none;
+  }
+
+  .twe-crt-title::before {
+  	color: #70ff9d;
+  	text-shadow: none;
+  	animation: twe-title-static-left 5.8s steps(1, end) infinite;
+  }
+
+  .twe-crt-title::after {
+  	color: #8fffee;
+  	text-shadow: none;
+  	animation: twe-title-static-right 5.8s steps(1, end) infinite;
+  }
+
+  @keyframes twe-title-signal-flicker {
+  	0%, 86%, 88%, 91%, 94%, 100% {
+  		opacity: 1;
+  		filter: none;
+  		transform: translate(0);
+  	}
+  	87% {
+  		opacity: 0.72;
+  		filter: contrast(1.45) brightness(1.25);
+  		transform: translateX(1px);
+  	}
+  	89% {
+  		opacity: 0.92;
+  		filter: contrast(1.2);
+  		transform: translateX(-1px);
+  	}
+  	92% {
+  		opacity: 0.78;
+  		filter: brightness(1.38);
+  		transform: translate(1px, -1px);
+  	}
+  }
+
+  @keyframes twe-title-static-left {
+  	0%, 86%, 94%, 100% {
+  		opacity: 0;
+  		transform: translate(0);
+  		clip-path: inset(0 0 100% 0);
+  	}
+  	87% {
+  		opacity: 0.78;
+  		transform: translate(-4px, 1px);
+  		clip-path: inset(8% 0 66% 0);
+  	}
+  	89% {
+  		opacity: 0.55;
+  		transform: translate(3px, -1px);
+  		clip-path: inset(45% 0 34% 0);
+  	}
+  	92% {
+  		opacity: 0.72;
+  		transform: translate(-2px, 1px);
+  		clip-path: inset(72% 0 12% 0);
+  	}
+  }
+
+  @keyframes twe-title-static-right {
+  	0%, 86%, 94%, 100% {
+  		opacity: 0;
+  		transform: translate(0);
+  		clip-path: inset(100% 0 0 0);
+  	}
+  	88% {
+  		opacity: 0.68;
+  		transform: translate(4px, -1px);
+  		clip-path: inset(24% 0 57% 0);
+  	}
+  	90% {
+  		opacity: 0.5;
+  		transform: translate(-3px, 1px);
+  		clip-path: inset(58% 0 19% 0);
+  	}
+  	93% {
+  		opacity: 0.64;
+  		transform: translate(2px);
+  		clip-path: inset(4% 0 78% 0);
+  	}
+  }
+  #main > .twe-theme-bar {
+    display: flex; align-items: center; justify-content: flex-end; gap: .75rem;
+    flex-wrap: wrap; padding: .7rem clamp(.8rem, 3vw, 2rem); border-top: 0;
+    background: #f3f5f8; border-bottom: 1px solid #dce0e6; color: #212931;
+  }
+  #main .twe-theme-bar[hidden] { display: none; }
+  .twe-theme-label { font: 700 .76rem/1.4 system-ui, sans-serif; letter-spacing: .08em; text-transform: uppercase; }
+  .twe-theme-options {
+    display: inline-flex; padding: .23rem; gap: .2rem; border-radius: 999px;
+    background: #e7ebf2; border: 1px solid #d3dbe7;
+    box-shadow: inset 0 1px 3px #34486416;
+  }
+  #main .twe-theme-options button {
+    display: inline-flex; align-items: center; justify-content: center; gap: .35rem;
+    font: 700 .78rem/1.2 system-ui, sans-serif; text-transform: none;
+    letter-spacing: .01em; min-height: 44px; height: auto; padding: .45rem .76rem;
+    border: 1px solid transparent; border-radius: 999px; box-shadow: none;
+    background: transparent; color: #344358 !important; cursor: pointer;
+    transition: background .18s, box-shadow .18s, transform .18s;
+  }
+  .twe-theme-options svg {
+    width: 1rem; height: 1rem; fill: none; stroke: currentColor;
+    stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round;
+  }
+  #main .twe-theme-options button[aria-pressed="true"] {
+    background: #fff; border-color: #d6dfeb; color: #182537 !important;
+    box-shadow: 0 2px 5px #233a5726;
+  }
+  #main .twe-theme-options button:hover {
+    transform: translateY(-1px); background: #f6faff;
+    box-shadow: 0 3px 8px #233a5730;
+  }
+  #main a:focus-visible, #main button:focus-visible { outline: 3px solid #627bff; outline-offset: 4px; }
+  #main[data-twe-theme="gaming"] {
+    color-scheme: dark; color: #e6edf9;
+    background: radial-gradient(ellipse at 95% 0, #231739, transparent 42rem),
+      radial-gradient(ellipse at 0 34rem, #102f37, transparent 42rem), #0a101c;
+    box-shadow: 0 0 32px #7650e04d; border: 1px solid #665ba3;
+  }
+  #main[data-twe-theme="gaming"] > * { border-color: #354467; }
+  #main[data-twe-theme="gaming"] > .twe-theme-bar { background: #11192b; color: #e6edf9; border-bottom-color: #354467; }
+  #main[data-twe-theme="gaming"] .twe-theme-options { background: #0a1222; border-color: #354467; }
+  #main[data-twe-theme="gaming"] .twe-theme-options button { color: #c2cee4 !important; }
+  #main[data-twe-theme="gaming"] .twe-theme-options button:hover { background: #23314b; }
+  #main[data-twe-theme="gaming"] .twe-theme-options button[aria-pressed="true"] {
+    color: #a8ffec !important; border-color: #4abcae;
+    background: linear-gradient(135deg, #164237, #282047);
+    box-shadow: 0 0 12px #68f9dd33;
+  }
+  #main[data-twe-theme="gaming"] :is(h1,h2,h3,h4,h5,h6,strong,.date) { color: #f0eeff; }
+  #main[data-twe-theme="gaming"] header.major > .date::before,
+  #main[data-twe-theme="gaming"] header.major > .date::after { border-color: #4a5b7d; }
+  #main[data-twe-theme="gaming"] a { color: #91f8e5; border-bottom-color: #6c968e; }
+  #main[data-twe-theme="gaming"] a:hover { color: #d9bcff !important; }
+  #main[data-twe-theme="gaming"] :is(.soc-card,.cyber-console) { color: #e6edf9; background: #121d32; border: 1px solid #485984; }
+  #main[data-twe-theme="gaming"] .status { color: #91f8e5; }
+  #main[data-twe-theme="gaming"] .status.warning { color: #ffd28d; }
+  #main[data-twe-theme="gaming"] button:not([data-theme-choice]):not(.project button) { color: #91f8e5 !important; box-shadow: inset 0 0 0 2px #528f99; }
+  #main footer .pagination {
+    display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem; width: auto;
+  }
+  #main footer .pagination .page {
+    display: inline-flex; align-items: center; justify-content: center;
+    min-width: 44px; min-height: 44px; height: auto; line-height: 1;
+    margin: 0; padding: .5rem; border: 1px solid #ccd6e4;
+    border-radius: .55rem; background: #f5f8fc; color: #26354a !important;
+    transition: background .18s, border-color .18s, box-shadow .18s;
+  }
+  #main footer .pagination a.page:hover { background: #e7effb; border-color: #758eb6; color: #162e54 !important; }
+  #main footer .pagination .page.active { background: #24334a; color: #fff !important; border-color: #24334a; }
+  #main[data-twe-theme="gaming"] footer .pagination .page { background: #172238; color: #dfeaff !important; border-color: #4b6186; }
+  #main[data-twe-theme="gaming"] footer .pagination a.page:hover { background: #20334e; color: #b0fff0 !important; border-color: #73daca; box-shadow: 0 0 12px #73daca33; }
+  #main[data-twe-theme="gaming"] footer .pagination .page.active { background: #82ffe0; color: #0a101c !important; border-color: #82ffe0; }
+  @media (prefers-reduced-motion: reduce) {
+    .twe-crt-title, .twe-crt-title::before, .twe-crt-title::after { animation: none; }
+    .twe-crt-title::before, .twe-crt-title::after { display: none; }
+    #main .twe-theme-options button, #main footer .pagination .page { transition: none; }
+    #main .twe-theme-options button:hover { transform: none; }
+  }
+
+  #main .twe-profile > p { max-width: 48rem; margin: 0 auto 1.4rem; text-align: left; }
+  #main .twe-profile .actions { clear: both; flex-wrap: wrap; gap: .65rem; }
+  #main .twe-media { padding: clamp(1.15rem, 4vw, 3rem); }
+  .twe-media-grid { display:grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap:clamp(1.1rem, 3vw, 2.5rem); align-items:center; background:#f2f6fa; border:1px solid #ccd7e3; border-top:4px solid #267a85; border-radius:.7rem; padding:clamp(1.1rem, 3vw, 2.3rem); }
+  .twe-media-copy h2 { margin:0 0 .6rem; font-size:clamp(1.45rem, 3vw, 2.25rem); line-height:1.15; }
+  #main .twe-media-copy p { text-align:left; margin:0 0 .95rem; }
+  .twe-media-label, .twe-media-meta { font: 700 .77rem/1.5 "Source Sans Pro", sans-serif; }
+  .twe-media-label { color:#196471; letter-spacing:.14em; text-transform:uppercase; }
+  .twe-media-meta { color:#47566a; }
+  .twe-media-frame { overflow:hidden; border-radius:.5rem; background:#0c1422; aspect-ratio:16 / 9; }
+  .twe-media-frame iframe { display:block; width:100%; height:100%; border:0; }
+  #main[data-twe-theme="gaming"] .twe-media-grid { background:#152039; border-color:#485984; border-top-color:#82ffe0; }
+  #main[data-twe-theme="gaming"] .twe-media-label { color:#82ffe0; }
+  #main[data-twe-theme="gaming"] .twe-media-meta { color:#c2cee4; }
+  #main[data-twe-theme="gaming"] :is(.twe-profile, .twe-media) a.button {
+    color: #eafffa !important;
+    background-color: #182b40;
+    box-shadow: inset 0 0 0 2px #82ffe0;
+  }
+  #main[data-twe-theme="gaming"] :is(.twe-profile, .twe-media) a.button:is(:hover, :focus-visible) {
+    color: #0b1928 !important;
+    background-color: #82ffe0;
+  }
+  #main[data-twe-theme="gaming"] :is(.twe-profile, .twe-media) a.button:focus-visible {
+    outline: 2px solid #eafffa;
+    outline-offset: 3px;
+  }
+  @media (max-width: 760px) { .twe-media-grid { grid-template-columns:1fr; } }
 </style>
-</head>
+<style>
+  #professional-hero {
+    position: relative;
+    min-height: 92vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    padding: 7rem 2rem 5rem;
+    background:
+      radial-gradient(circle at 20% 20%, rgba(75, 38, 130, 0.28), transparent 35%),
+      radial-gradient(circle at 80% 70%, rgba(44, 255, 114, 0.07), transparent 32%),
+      linear-gradient(135deg, #080a0f 0%, #10131a 48%, #090b10 100%);
+    color: #fff;
+  }
+
+  #portfolio-matrix {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0.17;
+    z-index: 0;
+    pointer-events: none;
+  }
+
+  #professional-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(255,255,255,0.025) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,0.025) 1px, transparent 1px);
+    background-size: 50px 50px;
+    -webkit-mask-image: linear-gradient(to bottom, rgba(0,0,0,0.8), transparent);
+    mask-image: linear-gradient(to bottom, rgba(0,0,0,0.8), transparent);
+    pointer-events: none;
+  }
+
+  #professional-hero::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: -5px;
+    width: 100%;
+    height: 2px;
+    background: linear-gradient(
+      90deg,
+      transparent,
+      rgba(44,255,114,0.15),
+      rgba(112,255,157,0.9),
+      rgba(44,255,114,0.15),
+      transparent
+    );
+    box-shadow:
+      0 0 8px rgba(44,255,114,0.5),
+      0 0 20px rgba(44,255,114,0.2);
+    animation: portfolioScan 8s linear infinite;
+    pointer-events: none;
+  }
+
+  @keyframes portfolioScan {
+    0% { top: 0%; opacity: 0; }
+    10% { opacity: 0.7; }
+    90% { opacity: 0.7; }
+    100% { top: 100%; opacity: 0; }
+  }
+
+  .professional-hero-content {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 1100px;
+    text-align: center;
+  }
+
+  .portfolio-status-bar {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.8rem;
+    margin-bottom: 2.5rem;
+    padding: 0.65rem 1.1rem;
+    border: 1px solid rgba(44,255,114,0.3);
+    border-radius: 100px;
+    background: rgba(5,15,10,0.7);
+    box-shadow:
+      inset 0 0 1rem rgba(44,255,114,0.03),
+      0 0 1.2rem rgba(44,255,114,0.07);
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+    font-family: "Courier New", Courier, monospace;
+  }
+
+  .portfolio-status-dot {
+    width: 10px;
+    height: 10px;
+    flex: 0 0 auto;
+    border-radius: 50%;
+    background: #2cff72;
+    box-shadow:
+      0 0 6px #2cff72,
+      0 0 15px rgba(44,255,114,0.8);
+    animation: portfolioPulse 1.8s ease-in-out infinite;
+  }
+
+  @keyframes portfolioPulse {
+    0%, 100% { opacity: 0.55; transform: scale(0.8); }
+    50% { opacity: 1; transform: scale(1.05); }
+  }
+
+  .portfolio-status-text {
+    color: #70ff9d;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.12rem;
+  }
+
+  .portfolio-clock {
+    color: rgba(255,255,255,0.55);
+    font-size: 0.68rem;
+    letter-spacing: 0.04rem;
+    white-space: nowrap;
+  }
+
+  .professional-eyebrow {
+    margin-bottom: 1rem;
+    color: #70ff9d;
+    font-family: "Courier New", Courier, monospace;
+    font-size: 0.75rem;
+    letter-spacing: 0.25rem;
+    text-transform: uppercase;
+  }
+
+  #professional-hero h1 {
+    margin-bottom: 0.5rem;
+    color: #fff;
+    font-size: clamp(3rem, 8vw, 6.3rem);
+    letter-spacing: 0.08rem;
+    line-height: 1;
+    text-shadow: none;
+  }
+
+  .professional-title {
+    margin-bottom: 1.6rem;
+    color: rgba(255,255,255,0.88);
+    font-size: clamp(1rem, 2vw, 1.35rem);
+    font-weight: 600;
+    letter-spacing: 0.06rem;
+  }
+
+  .professional-description {
+    max-width: 760px;
+    margin: 0 auto 2rem;
+    color: rgba(255,255,255,0.72);
+    font-size: 1rem;
+    line-height: 1.9;
+  }
+
+  .professional-terminal {
+    margin-bottom: 2.2rem;
+    color: #70ff9d;
+    font-family: "Courier New", Courier, monospace;
+    font-size: 0.9rem;
+  }
+
+  .terminal-arrow {
+    margin-right: 0.4rem;
+    color: rgba(255,255,255,0.45);
+  }
+
+  .terminal-cursor {
+    display: inline-block;
+    width: 8px;
+    height: 1rem;
+    margin-left: 5px;
+    vertical-align: middle;
+    background: #70ff9d;
+    animation: cursorBlink 1s steps(1) infinite;
+  }
+
+  @keyframes cursorBlink {
+    50% { opacity: 0; }
+  }
+
+  .professional-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 3.5rem;
+  }
+
+  .professional-actions a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 190px;
+    padding: 0.9rem 1.5rem;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.08rem;
+    text-transform: uppercase;
+    transition:
+      transform 0.25s ease,
+      box-shadow 0.25s ease,
+      background 0.25s ease;
+  }
+
+  .hero-primary {
+    border: 1px solid rgba(170, 125, 255, 0.65);
+    background: rgba(75, 38, 130, 0.38);
+    color: #e6d8ff !important;
+    box-shadow:
+      inset 0 0 1rem rgba(140, 90, 220, 0.08),
+      0 0 1rem rgba(75, 38, 130, 0.12);
+  }
+
+  .hero-primary:hover {
+    border-color: #c7a7ff;
+    background: rgba(75, 38, 130, 0.65);
+    color: #ffffff !important;
+    transform: translateY(-3px);
+    box-shadow:
+      0 0 12px rgba(170, 125, 255, 0.32),
+      0 0 30px rgba(75, 38, 130, 0.22);
+  }
+
+  .hero-secure {
+    border: 1px solid rgba(44,255,114,0.55);
+    background: rgba(5,25,14,0.65);
+    color: #70ff9d !important;
+    box-shadow: inset 0 0 1rem rgba(44,255,114,0.04);
+  }
+
+  .hero-secure:hover {
+    border-color: #70ff9d;
+    background: rgba(8,40,22,0.85);
+    transform: translateY(-3px);
+    box-shadow:
+      0 0 12px rgba(44,255,114,0.35),
+      0 0 30px rgba(44,255,114,0.12);
+  }
+
+  .professional-status-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0,1fr));
+    gap: 1rem;
+    margin: 0 auto;
+    max-width: 1000px;
+  }
+
+  .professional-status-card {
+    position: relative;
+    padding: 1.4rem 1rem;
+    overflow: hidden;
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 6px;
+    background: rgba(10,14,20,0.72);
+    box-shadow: 0 1rem 2rem rgba(0,0,0,0.2);
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+    text-align: left;
+    transition:
+      transform 0.25s ease,
+      border-color 0.25s ease,
+      box-shadow 0.25s ease;
+  }
+
+  .professional-status-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(112,255,157,0.42);
+    box-shadow:
+      0 1rem 2.5rem rgba(0,0,0,0.32),
+      0 0 1.2rem rgba(44,255,114,0.07);
+  }
+
+  .status-card-label {
+    display: block;
+    margin-bottom: 0.55rem;
+    color: rgba(255,255,255,0.45);
+    font-family: "Courier New", Courier, monospace;
+    font-size: 0.65rem;
+    letter-spacing: 0.1rem;
+  }
+
+  .status-card-value {
+    display: block;
+    margin-bottom: 0.4rem;
+    color: #fff;
+    font-size: 0.95rem;
+    font-weight: 700;
+  }
+
+  .status-card-state {
+    color: #70ff9d;
+    font-family: "Courier New", Courier, monospace;
+    font-size: 0.7rem;
+  }
+
+  .secure-card {
+    border-color: rgba(75,38,130,0.6);
+  }
+
+  .secure-card .status-card-state {
+    color: #c7a7ff;
+  }
+
+  .hero-scroll {
+    display: inline-block;
+    margin-top: 3rem;
+    color: rgba(255,255,255,0.4) !important;
+    font-family: "Courier New", Courier, monospace;
+    font-size: 0.68rem;
+    letter-spacing: 0.12rem;
+    text-decoration: none;
+    text-transform: uppercase;
+  }
+
+  .hero-scroll:hover {
+    color: #70ff9d !important;
+  }
+
+
+  /* =========================================================
+     AUTOPLAY PROFESSIONAL VIDEO FEED
+  ========================================================= */
+
+  .hero-video-wrap {
+    width: 90%;
+    max-width: 850px;
+    margin: 3.5rem auto 0;
+    text-align: center;
+  }
+
+  .hero-video-status {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.55rem;
+    margin-bottom: 0.9rem;
+    color: rgba(255,255,255,0.65);
+    font-family: "Courier New", Courier, monospace;
+    font-size: 0.68rem;
+    font-weight: 600;
+    letter-spacing: 0.12rem;
+    text-transform: uppercase;
+  }
+
+  .hero-video-live-dot {
+    display: inline-block;
+    width: 9px;
+    height: 9px;
+    flex: 0 0 auto;
+    border-radius: 50%;
+    background: #ff3b3b;
+    box-shadow:
+      0 0 5px rgba(255,59,59,0.9),
+      0 0 12px rgba(255,59,59,0.65);
+    animation: videoLivePulse 1.6s ease-in-out infinite;
+  }
+
+  @keyframes videoLivePulse {
+    0%, 100% {
+      opacity: 0.55;
+      transform: scale(0.8);
+      box-shadow:
+        0 0 4px rgba(255,59,59,0.5),
+        0 0 8px rgba(255,59,59,0.25);
+    }
+    50% {
+      opacity: 1;
+      transform: scale(1.15);
+      box-shadow:
+        0 0 7px rgba(255,59,59,1),
+        0 0 18px rgba(255,59,59,0.75);
+    }
+  }
+
+  .hero-video-frame {
+    position: relative;
+    width: 100%;
+    margin: 0 auto;
+    padding: 5px;
+    overflow: hidden;
+    border: 1px solid rgba(112,255,157,0.38);
+    border-radius: 8px;
+    background:
+      linear-gradient(
+        135deg,
+        rgba(44,255,114,0.08),
+        rgba(75,38,130,0.15)
+      );
+    animation: videoFramePulse 3.5s ease-in-out infinite;
+    transition:
+      transform 0.35s ease,
+      border-color 0.35s ease,
+      box-shadow 0.35s ease;
+  }
+
+  @keyframes videoFramePulse {
+    0%, 100% {
+      border-color: rgba(112,255,157,0.25);
+      box-shadow:
+        0 18px 45px rgba(0,0,0,0.35),
+        0 0 8px rgba(44,255,114,0.08),
+        0 0 18px rgba(44,255,114,0.04);
+    }
+    50% {
+      border-color: rgba(112,255,157,0.52);
+      box-shadow:
+        0 18px 45px rgba(0,0,0,0.38),
+        0 0 12px rgba(44,255,114,0.25),
+        0 0 30px rgba(44,255,114,0.10);
+    }
+  }
+
+  .hero-video-frame:hover {
+    transform: translateY(-5px) scale(1.008);
+    border-color: rgba(112,255,157,0.95);
+    box-shadow:
+      0 25px 60px rgba(0,0,0,0.50),
+      0 0 10px rgba(44,255,114,0.55),
+      0 0 30px rgba(44,255,114,0.28),
+      0 0 60px rgba(44,255,114,0.12),
+      0 0 80px rgba(120,75,190,0.10);
+  }
+
+  .hero-video-frame::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: -4px;
+    width: 100%;
+    height: 2px;
+    opacity: 0;
+    pointer-events: none;
+    z-index: 3;
+    background:
+      linear-gradient(
+        90deg,
+        transparent 0%,
+        rgba(112,255,157,0.15) 20%,
+        #70ff9d 50%,
+        rgba(112,255,157,0.15) 80%,
+        transparent 100%
+      );
+    box-shadow:
+      0 0 8px rgba(112,255,157,0.8),
+      0 0 15px rgba(112,255,157,0.45);
+  }
+
+  .hero-video-frame:hover::after {
+    opacity: 0.9;
+    animation: videoScanner 2.5s linear infinite;
+  }
+
+  @keyframes videoScanner {
+    from { top: 0%; }
+    to { top: 100%; }
+  }
+
+  .hero-video-frame video {
+    position: relative;
+    z-index: 1;
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0 auto;
+    border-radius: 5px;
+    background: #000;
+  }
+
+  .hero-video-corner {
+    position: absolute;
+    z-index: 4;
+    width: 18px;
+    height: 18px;
+    pointer-events: none;
+  }
+
+  .hero-video-corner.top-left {
+    top: 10px;
+    left: 10px;
+    border-top: 2px solid #70ff9d;
+    border-left: 2px solid #70ff9d;
+  }
+
+  .hero-video-corner.top-right {
+    top: 10px;
+    right: 10px;
+    border-top: 2px solid #70ff9d;
+    border-right: 2px solid #70ff9d;
+  }
+
+  .hero-video-corner.bottom-left {
+    bottom: 10px;
+    left: 10px;
+    border-bottom: 2px solid #70ff9d;
+    border-left: 2px solid #70ff9d;
+  }
+
+  .hero-video-corner.bottom-right {
+    bottom: 10px;
+    right: 10px;
+    border-bottom: 2px solid #70ff9d;
+    border-right: 2px solid #70ff9d;
+  }
+
+  .hero-video-wrap + .hero-scroll {
+    display: block;
+    width: fit-content;
+    margin: 2.5rem auto 0;
+    text-align: center;
+  }
+
+  @media screen and (max-width: 900px) {
+    .professional-status-grid {
+      grid-template-columns: repeat(2, minmax(0,1fr));
+    }
+  }
+
+  @media screen and (max-width: 600px) {
+    .hero-video-wrap {
+      width: 100%;
+      max-width: 100%;
+      margin-top: 2.5rem;
+    }
+
+    .hero-video-status {
+      font-size: 0.58rem;
+      letter-spacing: 0.08rem;
+    }
+
+    .hero-video-frame {
+      padding: 3px;
+    }
+
+    .hero-video-frame:hover {
+      transform: none;
+    }
+
+    #professional-hero {
+      min-height: auto;
+      padding: 5rem 1.2rem 4rem;
+    }
+
+    .portfolio-status-bar {
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .professional-status-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .professional-actions {
+      flex-direction: column;
+    }
+
+    .professional-actions a {
+      width: 100%;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    #professional-hero::after,
+    .portfolio-status-dot,
+    .terminal-cursor,
+    .hero-video-live-dot,
+    .hero-video-frame {
+      animation: none;
+    }
+
+    .hero-video-frame:hover {
+      transform: none;
+    }
+
+    .hero-video-frame:hover::after {
+      animation: none;
+    }
+  }
+</style>
+<style>
+#professional-hero{min-height:0;padding:4rem 1rem 3rem;box-sizing:border-box}
+#professional-hero .portfolio-status-bar{margin-bottom:1.4rem}
+#professional-hero .professional-actions{margin-bottom:0}
+#professional-hero h1{margin:0;font-size:clamp(2rem,6vw,5rem)}
+#main{--accent:#4436a3;--panel:#f1f4fc;--edge:#ced7e7;--paper:white;--msg:#e2f7f0;--ink:#18233b}
+#main[data-twe-theme=gaming]{--accent:#8efbe0;--panel:#17243c;--edge:#405478;--paper:#101a30;--msg:#103637;--ink:#edf4ff}
+#main>.project{padding:clamp(1rem,5vw,4rem);color:var(--ink);text-align:left;scroll-margin:8px}
+.project *{box-sizing:border-box}
+#main .project :is(p,h2,h3,figure){text-align:left;margin:0 0 1rem;letter-spacing:normal;text-transform:none;color:inherit}
+#main .project p,.project figcaption{font:400 1.03rem/1.6 system-ui,sans-serif;max-width:74ch}
+#main .project h2{font:800 clamp(1.9rem,4vw,3rem)/1.1 system-ui,sans-serif;letter-spacing:-.04em}
+#main .project h3{font:750 1.35rem/1.25 system-ui,sans-serif}
+.project .tag{font:bold .85rem/1.5 monospace;color:var(--accent);letter-spacing:.09em;text-transform:uppercase;display:block;margin-bottom:.55rem}
+.project a{color:var(--accent)}
+.project .pair,.bench{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1rem,3vw,2.3rem);align-items:center;margin:1.6rem 0}
+.project .pair>* ,.bench>*{min-width:0}
+#main .project button{box-sizing:border-box;display:block;background:var(--paper);color:var(--ink)!important;box-shadow:none;border:1px solid var(--edge);border-radius:9px;height:auto;min-height:46px;white-space:normal;letter-spacing:normal;text-transform:none;font:650 1rem/1.35 system-ui;padding:.72rem 1rem;cursor:pointer}
+#main .project button:hover{border-color:var(--accent)}
+.project .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:1.6rem}
+.cards article,.stats>div,#result{background:var(--panel);border:1px solid var(--edge);border-radius:15px;overflow:hidden}
+.cards article>div,.stats>div,#result{padding:clamp(1rem,2vw,1.6rem);font:1rem/1.55 system-ui}
+#main .project .cards p{margin:0;font-size:1rem}
+#main .project .cards h3{margin-bottom:.5rem}
+#main .project .cards div>a{display:inline-flex;align-items:center;min-height:44px}
+#main .project b{display:block;color:var(--accent);font:800 clamp(2rem,4vw,3.25rem)/1.2 system-ui;letter-spacing:-.045em;margin-bottom:.45rem}
+#main .project .frame,.cards iframe{display:block;width:100%;aspect-ratio:4/3;position:relative;overflow:hidden;background:#101828;border:0}
+#main .project .pair .frame{border-radius:15px}
+#main .project .frame img{display:block;width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+#main .project .fit img{object-fit:contain}
+.frame span{position:absolute;right:.6rem;bottom:.6rem;border-radius:50%;background:#081327df;color:white;font:22px/36px system-ui;text-align:center;width:36px}
+#main .project iframe{aspect-ratio:16/9;height:auto}
+#viewer{background:var(--panel);border:0;padding:.8rem;color:var(--ink);border-radius:14px;width:min(95vw,950px);margin:auto}
+#viewer::backdrop{background:#010615ed}
+#viewer img{display:block;width:100%;height:68vh;height:68dvh;object-fit:contain}
+.controls{display:flex;align-items:center;justify-content:center;gap:.45rem;margin-top:.8rem}
+#main .controls button{padding:.5rem;min-width:44px}
+.project .pair img,.project video{display:block;max-width:100%;width:100%;border-radius:14px;max-height:360px;object-fit:contain}
+#main .project .pair figure{margin:0}
+#main .project .paper{display:inline-flex;align-items:center;min-height:48px;font:700 1rem/1.4 system-ui}
+#main .project .panel{border:1px solid var(--edge);padding:clamp(1rem,2vw,1.6rem);background:var(--panel);border-radius:16px}
+#main .project .panel p:last-child{margin-bottom:0}
+#main .project .pair.top{align-items:start}
+#lab{background:linear-gradient(120deg,var(--paper),var(--panel))}
+
+#main #comparePaths .pair{align-items:stretch}
+#main #comparePaths .approach-line{margin:1.5rem 0 0}
+#main #comparePaths .approach-line h3{font-size:1.08rem}
+@media(max-width:760px){.project .pair{grid-template-columns:minmax(0,1fr);gap:1rem}.portfolio-status-bar{flex-wrap:wrap;justify-content:center}#main .project p{font-size:1rem}#options button{width:100%;min-width:0}}
+@media(max-width:650px){#main .project .cards{grid-template-columns:minmax(0,1fr)}#main .project .stats>div{display:flex;align-items:center;gap:1rem}#main .stats b{min-width:6ch;font-size:1.6rem}#main #options button{font-size:15px;padding:.7rem}}
+@media(prefers-reduced-motion:reduce){#professional-hero *{animation:none!important;transition:none!important}}
+</style>
+<style id="portfolio-mobile">
+/* Portfolio phone and tablet adjustments. Load after the site's other styles. */
+@media screen and (max-width: 1024px) {
+ #professional-hero, #professional-hero *, #main, #main *, #footer, #footer * {box-sizing:border-box}
+ #professional-hero .professional-hero-content, #main .twe-media-copy, #main .soc-card, #main .posts article, #footer>* {min-width:0}
+ #professional-hero .portfolio-status-bar{max-width:100%;flex-wrap:wrap;justify-content:center}
+ #professional-hero .portfolio-clock{white-space:normal;overflow-wrap:anywhere;line-height:1.45}
+ #professional-hero .professional-actions a,#main .actions .button,#main .post button,#main .twe-media .button{white-space:normal;min-width:0;max-width:100%;height:auto;min-height:46px;line-height:1.4;padding:.85rem 1rem;text-align:center}
+ #main :is(img,video,iframe),#professional-hero video{max-width:100%}
+ #main :is(h1,h2,h3,p,a,figcaption,pre,.status),#footer :is(p,a),#professional-hero{overflow-wrap:anywhere}
+ #main pre,#main .cyber-console{max-width:100%;white-space:pre-wrap;overflow-wrap:anywhere}
+ #main .pagination{display:flex;flex-wrap:wrap;gap:5px;justify-content:center;height:auto;max-width:100%}
+ #main footer .pagination .page{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:5px;margin:0;line-height:1}
+ #main button,#main summary,#main .button,#main .pagination a,#professional-hero a{touch-action:manipulation}
+ #main .project button,#main .project summary{min-height:46px}
+ #main .twe-theme-options button{font-size:14px}
+ #main .twe-theme-bar{justify-content:center}
+ #main .project :is(.tag,.row,.bench,.phone,.example,.pair,.genBtns,.films,.labnav){min-width:0;max-width:100%}
+ #main .project .bench,#main .project .pair{grid-template-columns:minmax(0,1fr)}
+ #main #workbench[data-activity="0"] #scene,#main #workbench[data-activity="1"] #scene{grid-row:1}
+ #main #scene #pwLength{width:100%;min-height:46px;margin:.25rem 0;touch-action:pan-y}
+ #main #scene #pwValue{min-width:0;max-width:100%;font-size:17px;line-height:1.55;word-break:break-all;overflow-wrap:anywhere}
+ #main #scene #types button,#main #scene #toggles button,#main #scene .genBtns button{min-height:46px;min-width:0}
+ #main .project .films{grid-template-columns:minmax(0,1fr)}
+ #main .films iframe{height:auto;aspect-ratio:16/9;max-height:none}
+ #main .project :is(.bench,#scene,#workbench,.films figure,.notice,#award,#authapps){scroll-margin-block:4.5rem 1rem}
+ #main .project #cabinet button{min-height:48px}
+ #main .project #choices button{min-height:48px}
+ #footer .tech-ticker-wrap,#footer .tech-ticker{overflow:hidden;max-width:100%}
+ #main .twe-profile .actions{display:flex;flex-wrap:wrap}
+ #main .soc-dashboard{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media screen and (max-width:760px){
+ #professional-hero{padding:3.6rem 1rem 2rem;min-height:0}
+ #professional-hero .portfolio-status-bar{gap:.5rem;padding:.55rem .8rem;margin-bottom:1.25rem}
+ #professional-hero .portfolio-clock{flex-basis:100%;font-size:12px}
+ #professional-hero .professional-eyebrow{font-size:12px;letter-spacing:.1em;line-height:1.6}
+ #professional-hero .twe-tv-name{margin-top:.6rem}
+ #professional-hero h1{font-size:clamp(1.9rem,9vw,3.5rem);line-height:1.12;letter-spacing:.01em}
+ #professional-hero .professional-description,#main .project p,#main .project figcaption,#main .post p,#main .project .habit p{font-size:1rem;font-size:max(16px,1rem);line-height:1.6;text-align:left}
+ #professional-hero .professional-title{margin-bottom:.85rem;line-height:1.45}
+ #professional-hero .professional-actions{gap:.7rem;align-items:stretch;margin-bottom:1rem;flex-direction:column}
+ #professional-hero .professional-actions a{width:100%}
+ #main>.project,#main>.post,#main>.twe-media,#main>footer{padding:1.5rem 1rem}
+ #main>.project .bench,#main .twe-media-grid{padding:.8rem;gap:1rem}
+ #main .project .labnav{display:grid;grid-template-columns:1.25fr 1fr .72fr;gap:.35rem}
+ #main .project .labnav button{padding:.4rem .12rem;font-size:clamp(12px,3.55vw,16px);min-width:0;overflow-wrap:anywhere}
+ #main .project .labnav button.solved:after{display:block}
+ #main #lesson{font-size:clamp(1.4rem,7.7vw,2.9rem)}
+ #main .project .phone{width:100%}
+ #main .project #scene .genBtns{display:grid;grid-template-columns:1fr 1.2fr 1fr}
+ #main #scene .genBtns button{font-size:14px}
+ #main .project #types{grid-template-columns:1fr 1.4fr .65fr}
+ #main #scene #types button{font-size:clamp(12px,3.5vw,16px);padding:.2rem .05rem}
+ #main .project #toggles{gap:0}
+ #main #scene #toggles button{font-size:14px;gap:.35rem}
+ #main .project .habit summary{line-height:1.35}
+ #main .project .habit a,#main #authapps a,#main .films figcaption a{display:block;min-height:44px;margin:0;padding:.65rem 0}
+ #main .project .pair figure{margin:0}
+ #main #compare{touch-action:manipulation}
+ #main .project #stage,#main .project .bench{overflow-wrap:anywhere}
+ #main .soc-dashboard{grid-template-columns:minmax(0,1fr)}
+ #main .twe-profile .image.right,#main .twe-profile .image.left{display:block;float:none;width:100%;max-width:100%;margin:0 0 1rem}
+ #main .twe-profile .actions li{padding:0;width:100%}
+ #main .twe-profile .actions .button{width:100%;display:block}
+ #main .pdfPreview{display:none}
+ #main a[href$=".pdf"]{display:inline-flex;align-items:center;min-height:48px;padding:.7rem 1rem;border:1px solid currentColor;border-radius:8px;line-height:1.4}
+ #main #scanResult{font-size:14px}
+ #main .twe-theme-bar{padding:.7rem .4rem;gap:.5rem}
+ #main #cabinet svg{min-width:0}
+ #main .project #choices button,#main .project .answers button{font-size:16px;line-height:1.4}
+ #main .project .row{gap:.25rem}
+}
+@media screen and (max-width:375px){
+ #main #scene #toggles button{width:100%;justify-content:space-between}
+ #main .project .labnav button{font-size:12px}
+ #main #scene .genBtns button{font-size:13px;padding:.5rem .1rem}
+ #main .twe-theme-label{display:none}
+ #main footer .pagination{display:grid;grid-template-columns:repeat(4,44px);justify-content:center}
+}
+@media (hover:none){
+ #main .habit:is(:hover,:focus-within,[open]),#main .project figure a:hover img,#professional-hero .professional-actions a:hover{transform:none}
+}
+</style>
+<style>
+#main .approach-line{position:relative;padding-left:clamp(1.15rem,2vw,1.7rem);margin-bottom:1.4rem;--ray:#0369c7;--track:#a2c8eb}
+#main[data-twe-theme=gaming] .approach-line{--ray:#67d6ff;--track:#365574}
+.approach-line::before,.approach-line::after{content:"";position:absolute;left:5px;top:0;width:2px;border-radius:4px;pointer-events:none}
+.approach-line::before{height:100%;background:var(--track)}
+#main .approach-line h3{position:relative;margin-bottom:.4rem}
+.approach-line h3::before{content:"";position:absolute;top:.625em;left:calc(6px - clamp(1.15rem,2vw,1.7rem));transform:translate(-50%,-50%);width:8px;height:8px;border-radius:50%;background:var(--ray);box-shadow:0 0 0 3px var(--paper),0 0 10px var(--ray)}
+#main .approach-line p:last-child{margin-bottom:0}
+@media(prefers-reduced-motion:no-preference){
+.approach-line::after{height:20%;width:3px;background:linear-gradient(transparent,var(--ray) 70%,#fff 84%,var(--ray) 90%,transparent);filter:drop-shadow(0 0 3px var(--ray)) drop-shadow(0 0 7px #34bbff);animation:traceSteps 5s linear infinite}
+@keyframes traceSteps{0%{transform:translateY(0);opacity:0}6%,80%{opacity:1}90%,100%{transform:translateY(400%);opacity:0}}}
+#main .money-rule{margin:1.7rem 0 0;padding:clamp(1rem,3vw,2.2rem);border-radius:15px;border:1px solid #aec9ed;border-left:5px solid #2166c7;color:#162954;background:linear-gradient(115deg,#e5f5ff,#f1edff);box-shadow:0 8px 26px #12469d13}
+#main .money-rule .tag{color:#1956aa}
+#main[data-twe-theme=gaming] .money-rule{color:#f3faff;background:linear-gradient(115deg,#103348,#201e40);border-color:#395575;border-left-color:#74dcff}
+#main[data-twe-theme=gaming] .money-rule .tag{color:#83e2ff}
+#main .money-rule h3{font-size:clamp(1.35rem,2.5vw,2rem);letter-spacing:-.03em;margin-bottom:.55rem;text-wrap:balance}
+#main .money-rule p{margin:0}
+</style>
+<style>
+#main #lab [hidden]{display:none!important}
+
+
+#pilot{-webkit-text-size-adjust:100%;text-size-adjust:100%;font:1rem/1.5 system-ui;max-width:760px;margin:1.5rem auto 1rem;border:1px solid var(--edge);border-radius:18px;background:var(--paper);padding:clamp(.9rem,3vw,2rem);box-shadow:0 10px 30px #041b4214;scroll-margin-top:55px}
+#guideTop,.guideActions{display:flex;gap:.6rem;justify-content:space-between;align-items:center;flex-wrap:wrap}
+#guideTop{color:var(--accent);font:bold .95rem/1.5 system-ui}
+#stepBar,#numbers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.5rem;text-align:center;margin:.7rem 0 1.5rem}
+#stepBar span{border-top:6px solid var(--edge);font-weight:650;padding-top:.35rem}
+#stepBar .current{border-color:var(--accent);color:var(--accent)}
+#stepBar .done{border-color:#1cb28c}
+#main #pilot h3{font-size:clamp(1.25rem,3vw,1.65rem);margin-bottom:.6rem}
+#answers{display:grid;gap:.65rem}
+#main #pilot #answers button{width:100%;display:flex;align-items:center;text-align:left;margin:0;gap:.8rem;padding:.85rem;background:var(--panel);border-radius:12px}
+#answers button span:first-child{flex:none;border:1px solid currentColor;border-radius:50%;width:1.8rem;height:1.8rem;display:grid;place-items:center}
+#answers span:last-child{min-width:0;overflow-wrap:anywhere}
+#pilot small{display:block;font:450 .95rem/1.4 system-ui;margin-top:.2rem}
+#main #pilot #answers button:hover{border-color:var(--accent)}
+#main #pilot #answers button.correct,#explain.correct{background:#d8faee;color:#07513a!important;border-color:#12976b}
+#main #pilot #answers button.retry,#explain.retry{background:#ffeaef;color:#86102c!important;border-color:#c82447}
+#explain:not(:empty){margin-top:.8rem;padding:.8rem;border-radius:10px;font:500 1rem/1.45 system-ui}
+#main #pilot .guideActions button{margin:1rem 0 0;min-height:48px}
+#main #pilot :is(#continue,#saveBrief){background:var(--accent);color:var(--paper)!important}
+#main #pilot #continue{margin-left:auto}
+#main #lab .guideFoot{text-align:center;margin:auto;font-size:.94rem}
+#findings{position:relative;overflow:hidden}
+#numbers div{padding:.8rem .25rem;background:var(--panel);border-radius:9px;font-size:1.3rem;font-weight:bold}
+@media(max-width:520px){#main #pilot .guideActions button{width:100%;margin-top:.6rem}#main #pilot #answers button{padding:.75rem .6rem;gap:.55rem}#numbers small{font-size:.82rem}}
+#findings i{position:absolute;top:-16px;height:12px;width:6px;pointer-events:none;animation:fallBrief 1.8s linear}
+@keyframes fallBrief{to{transform:translateY(780px) rotate(620deg)}}
+@media(max-width:490px){#pilot #inputs{grid-template-columns:1fr}#main #pilot .panel{padding:.85rem}#dots{grid-template-columns:repeat(6,1fr)}}
+</style></head>
 	<body class="is-preload">
 
-		<!-- Wrapper -->
-			<div id="wrapper">
 
-				<!-- Header -->
-					<header id="header">
+  <div id="wrapper" class="fade-in">
+
+  
+<!-- =========================================================
+     TECH WITH ERIKA - PROFESSIONAL CYBER HERO
+========================================================== -->
+
+
+
+<section id="professional-hero">
+  <canvas id="portfolio-matrix" aria-hidden="true"></canvas>
+
+  <div class="professional-hero-content">
+
+    <div class="portfolio-status-bar">
+      <span class="portfolio-status-dot" aria-hidden="true"></span>
+      <span class="portfolio-status-text">PORTFOLIO ONLINE</span>
+      <span class="portfolio-clock" id="portfolio-clock">LOCAL TIME LOADING</span>
+    </div>
+
+    <div class="professional-eyebrow">
+      ACADEMIC WORK // CYBERSECURITY
+    </div>
+
+    <h1><span class="twe-tv-name"><span class="twe-crt-title" data-text="Erika Hernandez">Erika Hernandez</span></span></h1>
+
+<div class="professional-title">School is great, but experience is better. <span style="color:#89f9df">Or is it?</span></div>
+<p class="professional-description">I’ve heard that from managers, and it’s stuck with me. After leading IT teams and going back to school for my Ph.D., I’d ask a different question: what can someone do with what they’ve learned?</p>
+<div class="professional-actions"><a class="hero-primary" href="#comparePaths">Compare the two</a><a class="hero-secure" href="#lab">Try the 3-step AI review</a></div>
+</div></section>
+<script>
+  function updatePortfolioClock() {
+    const clock = document.getElementById("portfolio-clock");
+    if (!clock) return;
+
+    const now = new Date();
+
+    const formatter = new Intl.DateTimeFormat("en-US", {
+      weekday: "long",
+      year: "numeric",
+      month: "long",
+      day: "numeric",
+      hour: "numeric",
+      minute: "2-digit",
+      second: "2-digit",
+      timeZoneName: "short",
+      hour12: true
+    });
+
+    clock.textContent = formatter.format(now);
+  }
+
+  updatePortfolioClock();
+  setInterval(updatePortfolioClock, 1000);
+</script>
+
+<script>
+  (function () {
+    const canvas = document.getElementById("portfolio-matrix");
+    const hero = document.getElementById("professional-hero");
+
+    if (!canvas || !hero) return;
+
+    const ctx = canvas.getContext("2d"); if(!ctx) return;
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    let width;
+    let height;
+    let columns;
+    let drops;
+
+    const fontSize = 16;
+    const characters = "01ABCDEF<>[]{}:/\|$#@+-";
+
+    function resizeMatrix() {
+      width = canvas.width = hero.offsetWidth;
+      height = canvas.height = hero.offsetHeight;
+      columns = Math.floor(width / fontSize);
+
+      drops = new Array(columns)
+        .fill(1)
+        .map(function () {
+          return Math.floor(Math.random() * (height / fontSize));
+        });
+    }
+
+    function drawMatrix() {
+      ctx.fillStyle = "rgba(8,10,15,0.075)";
+      ctx.fillRect(0, 0, width, height);
+
+      ctx.fillStyle = "#70ff9d";
+      ctx.font = fontSize + "px Courier New";
+
+      for (let i = 0; i < drops.length; i++) {
+        const character = characters[
+          Math.floor(Math.random() * characters.length)
+        ];
+
+        ctx.fillText(
+          character,
+          i * fontSize,
+          drops[i] * fontSize
+        );
+
+        if (
+          drops[i] * fontSize > height &&
+          Math.random() > 0.975
+        ) {
+          drops[i] = 0;
+        }
+
+        drops[i]++;
+      }
+    }
+
+    resizeMatrix();
+    window.addEventListener("resize", resizeMatrix);
+
+    if (reducedMotion) {
+      drawMatrix();
+    } else {
+      setInterval(()=>{if(!document.hidden && hero.getBoundingClientRect().bottom>0) drawMatrix()},65);
+    }
+  })();
+</script>
+
+<!-- Header -->
+<header id="header">
 						<a href="index.html" class="logo">Academic Work</a>
 					</header>
+
 
 
 <!-- Nav -->
@@ -99,7 +1168,7 @@
     </li>
 
     <li class="active">
-      <a href="school.html">Academic</a>
+      <a aria-current="page" href="school.html">Academic Work</a>
     </li>
 
     <li>
@@ -119,262 +1188,185 @@
          class="icon brands fa-linkedin"
          target="_blank"
          rel="noopener noreferrer">
-
         <span class="label">LinkedIn</span>
       </a>
     </li>
 
   </ul>
 
-</nav>
-				
+</nav>				
 				<!-- Main -->
-					<div id="main">
-
-<!-- Post -->
-<section class="post">
-
-  <div class="academic-toolbar">
-    <a href="#risk-assessment">Jump to the 2026 case study</a>
-    <button type="button" id="academic-theme-toggle" hidden>Dark mode</button>
-  </div>
-  <header class="major">
-
-    <p class="degree-track">Bachelor’s <span aria-hidden="true">·</span> Master’s <span aria-hidden="true">·</span> Ph.D.</p>
-
-    <h2>
-      Applying Cybersecurity Concepts Through Real-World Projects and Hands-On Learning
-    </h2>
-
-    <p>
-      <span class="image left">
-        <img src="images/CIS ControlsImg.png" alt="Cybersecurity and CIS Controls Project" />
-      </span>
-
-      During both undergraduate and graduate studies, Erika Hernandez focused heavily on hands-on cybersecurity, infrastructure, and systems administration projects designed to simulate real-world enterprise environments. These experiences helped bridge the gap between classroom theory and practical IT operations — strengthening skills in cybersecurity, compliance, vulnerability management, networking, and risk assessment.
-
-      <br><br>
-
-      Rather than focusing only on textbook concepts, these projects emphasized practical problem-solving, technical documentation, teamwork, system hardening, and security analysis. Many of the concepts explored in these assignments directly connect to responsibilities Erika later encountered in professional IT and cybersecurity environments.
-
-      <br><br>
-
-      Areas of focus included:
-
-      <br><br>
-
-      • CIS Controls & Security Frameworks
-      <br>
-      • Vulnerability Assessments & Risk Analysis
-      <br>
-      • Network Security & Infrastructure Protection
-      <br>
-      • Linux Administration & Kali Linux
-      <br>
-      • Security Auditing & Compliance Concepts
-      <br>
-      • Team-Based Cybersecurity Competitions
-      <br>
-      • Technical Documentation & Reporting
-      <br>
-      • Incident Response & System Hardening
-
-    </p>
-
-  </header>
-
-  <hr />
-
-  <article id="risk-assessment" class="academic-case">
-    <p class="academic-kicker">Ph.D. Coursework · Fall 2026 · Dakota State University · INFA 713</p>
-    <h2>Personal Security Risk Assessment</h2>
-    <p>I assessed five devices on a small home network and presented the results in an executive memo. I built an asset inventory and network diagram, used the desktop Security Risk Assessment (SRA) Tool to document findings, and separated questions specific to healthcare from risks that applied to the network.</p>
-    <div class="academic-grid">
-      <section>
-        <h3>What the assessment looked at</h3>
-        <p>I evaluated whether existing safeguards could protect stored data and whether backups could support recovery after a disruption.</p>
-      </section>
-      <section>
-        <h3>What I recommended</h3>
-        <p>I recommended backing up more often, testing file restores, evaluating drive encryption, and making security monitoring more reliable.</p>
-      </section>
+					<div id="main" data-twe-theme="light">
+  <div class="twe-theme-bar" role="group" aria-label="Professional profile appearance" hidden>
+    <span class="twe-theme-label">Profile mode</span>
+    <div class="twe-theme-options">
+      <button type="button" data-theme-choice="light" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>Light</button>
+      <button type="button" data-theme-choice="gaming" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/></svg>Dark</button>
     </div>
-    <h3>How the CIS Controls help</h3>
-    <p>A risk assessment helps decide what needs attention first. The <a href="https://www.cisecurity.org/controls">CIS Controls</a> give teams concrete safeguards to work toward. Control 1 connects to the asset inventory, Control 3 to protecting stored data, Control 8 to collecting and reviewing logs, and Control 11 to backing up data and testing recovery. These are examples of how the findings map to safeguards.</p>
-    <h3>Why this matters in practice</h3>
-    <p>Using a small network let me practice the same process I would bring to an organization: identify what needs protection, explain the impact if something goes wrong, and give leadership practical next steps. For example, a successful backup job tells me a copy was made. A restore test tells me whether the team can actually recover what it needs.</p>
-    <p><strong>Instructor feedback:</strong> The assessment was commended for identifying assets and associated risks, categorizing risk appropriately, and presenting a strong executive summary for the customer.</p>
-  </article>
-
-  <hr />
-
-  <p class="academic-kicker">Bachelor’s Coursework</p>
-  <h2>
-    CIS Controls & IT Audit Frameworks
-  </h2>
-
-  <p>
-
-    One major area of study focused on CIS Controls and their role in strengthening organizational cybersecurity and operational security practices. Through coursework and research projects, Erika explored how businesses use security controls to improve risk management, system integrity, access control, and audit readiness.
-
-    <br><br>
-
-    These concepts later became highly relevant in professional environments involving IT controls, compliance reviews, operational security processes, and audit preparation efforts. This experience helped build a stronger understanding of how cybersecurity frameworks support real business operations beyond the classroom.
-
-  </p>
-
-  <p><a class="button" href="images/CIS-%20Controls-%20Site.pdf">View CIS Controls paper</a></p>
-
-  <hr />
-
-  <p class="academic-kicker">Master’s Coursework</p>
-  <h2>
-    Vulnerability Assessment & Security Analysis with Nessus
-  </h2>
-
-  <p>
-
-    As part of a hands-on cybersecurity assignment, Erika performed vulnerability assessments using Nessus within a Kali Linux virtual machine environment. The project involved scanning multiple operating systems and intentionally vulnerable machines to identify security weaknesses, analyze vulnerabilities, and research associated CVEs (Common Vulnerabilities and Exposures).
-
-    <br><br>
-
-    This project strengthened practical experience with:
-
-    <br><br>
-
-    • Vulnerability scanning and reporting
-    <br>
-    • Kali Linux administration
-    <br>
-    • Security analysis and remediation concepts
-    <br>
-    • CVE research and risk identification
-    <br>
-    • Troubleshooting and lab environment configuration
-
-    <br><br>
-
-    The assignment provided valuable exposure to the types of tools and methodologies commonly used within cybersecurity operations and vulnerability management programs.
-
-  </p>
-
-  <p><a class="button" href="images/Finding%20Vulnerability%20Nessus%20Assignment%20Summer-%20Erika%20Hernandez.pdf">View Nessus lab report</a></p>
-
-  <hr />
-
-  <section class="telnet-feature" aria-labelledby="telnet-heading">
-  <p class="academic-kicker">Networking Throwback</p>
-  <h2 id="telnet-heading">Star Wars in a Telnet Terminal</h2>
-  <p>This 27-second clip shows a scene recreated with text characters and sent over Telnet. Telnet was also used for remote terminal access, typically over TCP port 23. It sends session traffic in plain text, which is why administrators generally use SSH (Secure Shell), typically on TCP port 22, for encrypted remote access. An open port tells you a service is listening; knowing what the service is and why it’s there helps you decide whether to keep it available.</p>
-  <p class="video-status" id="telnet-status">Terminal recording · Ready to play</p>
-  <div class="video-container telnet-frame">
-    <video id="telnet-video" controls preload="metadata" playsinline aria-label="Star Wars ASCII animation recorded in a Telnet terminal">
-      <source src="images/tech.mp4" type="video/mp4" />
-    </video>
   </div>
-  </section>
+  <script>
+    (() => {
+      const profile = document.getElementById("main");
+      const bar = profile.querySelector(".twe-theme-bar");
+      const buttons = bar.querySelectorAll("[data-theme-choice]");
+      const key = "twe-professional-profile-theme";
+      function applyTheme(theme) {
+        profile.dataset.tweTheme = theme;
+        buttons.forEach(button => button.setAttribute("aria-pressed", String(button.dataset.themeChoice === theme)));
+      }
+      let saved;
+      try { saved = localStorage.getItem(key); } catch {}
+      applyTheme(saved === "gaming" ? "gaming" : "light");
+      buttons.forEach(button => button.addEventListener("click", () => {
+        const theme = button.dataset.themeChoice;
+        applyTheme(theme);
+        try { localStorage.setItem(key, theme); } catch {}
+      }));
+      bar.hidden = false;
+    })();
+  </script>
 
-  <hr />
 
-  <h2>
-    Cybersecurity Competition & Team Defense Operations
-  </h2>
-
-  <p>
-    <span class="image left">
-      <img src="images/club.jpg" alt="Cybersecurity competition and teamwork" />
-    </span>
-
-    While serving as Cybersecurity Club President, Erika participated in a team-based cybersecurity competition focused on defending enterprise infrastructure in a simulated attack environment. Teams were responsible for securing servers, desktops, services, and network infrastructure while responding to real-time security threats and operational challenges.
-
-    <br><br>
-
-    The competition emphasized collaboration, rapid problem-solving, system hardening, patch management, and defensive security operations under pressure. With limited preparation time and incomplete information about the environment, participants had to quickly assess risks, secure systems, and maintain operational stability as a team.
-
-    <br><br>
-
-    This experience reinforced the importance of communication, adaptability, and teamwork within cybersecurity operations while providing practical exposure to real-world defensive security concepts.
-
-  </p>
-
+<section class="project" id="comparePaths"><span class="tag">01 / Work experience vs. education</span>
+<h2>What each one taught me</h2>
+<p>During a data breach at work, people are counting on my team to contain the damage and bring systems back online safely. I’m coordinating the response, keeping people informed and making decisions while the clock is ticking.</p>
+<p>In school, I can study breaches across different organizations, including incidents making headlines right now. I can compare how teams responded, read the research and try out tools in a lab without the pressure of getting a company back online.</p>
+<p>That’s what I bring back to work. When I recommend a new safeguard, I can explain where other organizations ran into trouble, what I tested and how I’d check whether it works for our team.</p>
+<div class="pair top">
+<div class="panel"><span class="tag">On the job</span><h3>Making decisions in real time</h3>
+<div class="approach-line">
+<h3>Adapt to the environment</h3><p>Every site has its own mix of infrastructure, vendors and people. A fix that worked at one location might interrupt service at another.</p>
+<h3>Work within a budget</h3><p>I have to weigh costs, deadlines and staff time. A cheaper tool can cost more if the team spends hours working around it.</p>
+<h3>Earn trust over time</h3><p>Working with the same manager and team over time means living with my decisions. I get to see whether the change still works six months later.</p>
+</div></div>
+<div class="panel"><span class="tag">In school</span><h3>Turning research into recommendations</h3>
+<div class="approach-line">
+<h3>Test a theory</h3><p>In my Ph.D. program, I compare past breaches with emerging threats. I look at what went wrong, test whether the same weakness could affect our systems and explain to senior executives what we could lose, what I’d change and why.</p>
+<h3>Apply laws, regulations and guidance</h3><p>I study privacy laws like California’s <a href="https://oag.ca.gov/privacy/ccpa">CCPA</a> and the EU’s <a href="https://www.consilium.europa.eu/en/policies/data-protection-regulation/">GDPR</a>. I also explore how voluntary guidance like <a href="https://www.nist.gov/itl/ai-risk-management-framework">NIST’s AI framework</a> can help me turn requirements and internal policies into day-to-day practices.</p>
+<h3>Adapt to a new audience</h3><p>Every 16 weeks, I take on new subjects, learning objectives and instructors. I read, write, present and defend my ideas to classmates and professors who challenge me in different ways.</p>
+</div></div></div>
+<aside class="money-rule"><span class="tag">From research to the executive team</span><h3>What would I ask leadership to approve?</h3>
+<p>Imagine we’re considering an AI tool to flag suspicious sign-ins. Before asking for funding, I’d run a small test. How many real threats did it catch? How many employees would it have locked out by mistake? Could we get the same benefit while sharing less data?</p>
+<p>School gives me practice designing that test. Experience helps me explain what the results mean for our people, our budget and the decision in front of us.</p></aside></section>
+<section class="project" id="risk-assessment"><span class="tag">02 / Dakota State University · INFA 713 · Fall 2026</span>
+<h2>Could I recover my own files?</h2>
+<p>For my doctoral coursework, I assessed five devices on a home network. I inventoried the devices, mapped the network and used the Security Risk Assessment tool to document risks. I had to decide which healthcare questions applied to my setup and explain why I set the others aside.</p>
+<div class="pair top"><div class="panel"><h3>What I recommended</h3><p>Back up files more frequently, test restores, evaluate drive encryption and improve security monitoring. I connected those priorities to the <a href="https://www.cisecurity.org/controls">CIS Controls</a> for inventory, data protection, logging and recovery.</p></div>
+<div class="panel"><h3>What I had to defend</h3><p>I wrote an executive memo explaining which risks mattered most and what to do first. My instructor highlighted the asset inventory, the way I categorized risks and the clarity of the executive summary.</p></div></div>
+</section><section class="project" id="lab">
+<span class="tag">03 / Guided AI impact assessment</span>
+<h2>Would you approve this AI pilot?</h2>
+<p>Imagine you lead an IT team. You’re testing an AI tool that spots unusual sign-ins. Your job is to protect employees’ privacy and stay within budget.</p>
+<div id="pilot">
+<div id="guideTop" tabindex="-1"><span id="stepLabel"></span><span id="tally"></span></div>
+<div id="stepBar" aria-hidden="true"><span>Data</span><span>Vendor</span><span>Review</span></div>
+<div id="lesson">
+<h3 id="prompt"></h3><p id="hint"></p>
+<div id="answers" role="group" aria-labelledby="prompt" aria-describedby="hint"></div>
+<div id="explain" role="status" aria-atomic="true"></div>
+<div class="guideActions"><button id="back">← Back</button><button id="continue" hidden></button></div>
+</div>
+<div id="findings" hidden>
+<h3>🏆 You completed all three steps!</h3>
+<p>You limited the data, stayed $40 under the monthly budget and kept a person in charge of account lockouts.</p>
+<span class="tag">Simulated test day</span>
+<div id="numbers"><div>9 of 10<small>Threats detected</small></div><div>1<small>Threat missed</small></div><div>3<small>False alarms</small></div></div>
+<p id="impact">The analyst cleared all three false alarms, so three employees kept access. The missed threat shows why the team still needs its existing monitoring.</p>
+<span class="tag">Your recommendation to leadership</span>
+<p id="decision">Approve a 30-day trial of the Private plan for $460. Review false alarms, missed threats and staff workload each week before expanding.</p>
+<div class="guideActions"><button id="saveBrief">Download my brief (.txt)</button><button id="restart">Try again</button></div>
+</div>
+<noscript>Turn on JavaScript to start the guided exercise.</noscript>
+</div>
+<p class="guideFoot">This exercise uses fictional data. No information is sent to an AI service.</p>
 </section>
-
-						
+<script>
+(()=>{
+const el=id=>document.getElementById(id);
+const steps=[
+ {title:'What should the AI see?',hint:'Start here: choose one option. The tool needs to compare sign-ins for the same account. It doesn’t need to know the employee’s name.',next:'Next: choose a plan →',choices:[
+ ['Names, emails and sign-in history','Jordan Lee · jordan@example.org · 8:10 a.m., 8:25 a.m.','The name and email identify the employee. Look for a way to group sign-ins without sharing those details.'],
+ ['A random account ID and sign-in history','Account A17 · 8:10 a.m., 8:25 a.m.','The tool can compare activity for A17. Only your team keeps the list that links IDs to people.',true],
+ ['One company-wide total','250 sign-ins today','A total protects identities, but the tool can’t tell which sign-ins belong to the same account.']]},
+ {title:'Which plan fits the company’s rules?',hint:'Spend no more than $500 a month. The vendor must delete data within 7 days and can’t use it to train its AI.',next:'Next: review alerts →',choices:[
+ ['Starter · $220/month','Keeps data for 30 days and uses it for training.','It fits the budget, but breaks both privacy rules. Compare how long the other plans keep the data.'],
+ ['Dedicated · $690/month','Stores no data and does not train on it.','This one protects privacy but costs $190 more than your monthly limit.'],
+ ['Private · $460/month','Deletes data after 7 days and does not train on it.','This plan meets both privacy rules and leaves $40 in the monthly budget.',true]]},
+ {title:'Who should decide to lock an account?',hint:'The AI flags a sign-in from a new city. The employee might be traveling. Company policy requires a person to check before locking anyone out.',next:'See my test results →',choices:[
+ ['Send the alert to a security analyst','A person checks the evidence before acting.','An analyst can verify the sign-in and decide whether the account needs protection.',true],
+ ['Let the AI lock the account immediately','A person reviews the lockout later.','A false alarm could interrupt someone’s work. The review needs to happen before the lockout.'],
+ ['Ignore alerts from new cities','No one checks the sign-in.','Travel is one possible explanation. Ignoring the alert could also let a real threat go unchecked.']]}
+];
+let step=0;
+const picked=[];
+function choose(i){
+ const item=steps[step].choices[i],ok=!!item[3];
+ picked[step]=i;
+ [...el('answers').children].forEach((b,n)=>{
+ b.setAttribute('aria-pressed',n===i);
+ b.className=n===i?(ok?'correct':'retry'):'';
+ b.firstChild.textContent=n===i?(ok?'✓':'×'):String.fromCharCode(65+n)
+ });
+ el('stepBar').children[step].classList.toggle('done',ok);
+ el('tally').textContent=(step+Number(ok))+' of 3 complete';
+ el('explain').className=ok?'correct':'retry';
+ el('explain').textContent=(ok?'Correct! ':'Try another option. ')+item[2];
+ el('continue').hidden=!ok;
+}
+function show(n,focus=true){
+ step=n;const final=n===3;
+ el('guideTop').setAttribute('aria-label',final?'Review complete':'Step '+(n+1)+': '+steps[n].title);
+ el('stepLabel').textContent=final?'Pilot review complete':'Step '+(n+1)+' of 3';
+ el('tally').textContent=n+' of 3 complete';
+ [...el('stepBar').children].forEach((b,k)=>b.className=k<n?'done':k===n?'current':'');
+ el('lesson').hidden=final;el('findings').hidden=!final;
+ if(final){
+ if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+ for(let j=0;j<58;j++){const bit=document.createElement('i');bit.style.cssText='left:'+Math.random()*98+'%;background:'+['#82ffe0','#ffca65','#bb97ff'][j%3]+';animation-delay:'+Math.random()*.7+'s';bit.onanimationend=()=>bit.remove();el('findings').append(bit)}
+ }
+ }else{
+ const s=steps[n];el('prompt').textContent=s.title;el('hint').textContent=s.hint;
+ el('explain').textContent='';el('continue').hidden=true;el('continue').textContent=s.next;el('back').hidden=n===0;
+ el('answers').replaceChildren(...s.choices.map(([title,example],i)=>{
+ const b=document.createElement('button'),mark=document.createElement('span'),copy=document.createElement('span'),detail=document.createElement('small');
+ b.type='button';b.setAttribute('aria-pressed','false');mark.textContent=String.fromCharCode(65+i);mark.setAttribute('aria-hidden','true');
+ copy.textContent=title;detail.textContent=example;copy.append(detail);b.append(mark,copy);b.onclick=()=>{choose(i);(el('continue').hidden?el('explain'):el('continue')).scrollIntoView({block:'nearest'})};return b
+ }));
+ if(picked[n]!==undefined)choose(picked[n]);
+ }
+ if(focus){el('guideTop').focus({preventScroll:true});el('pilot').scrollIntoView({block:'start'})}
+}
+el('back').onclick=()=>show(step-1);
+el('continue').onclick=()=>{if(steps[step].choices[picked[step]]?.[3])show(step+1)};
+el('restart').onclick=()=>{picked.length=0;el('findings').querySelectorAll('i').forEach(i=>i.remove());show(0)};
+el('saveBrief').onclick=()=>{
+ const brief=['AI SIGN-IN REVIEW | FICTIONAL EXERCISE',el('decision').textContent,...steps.map((s,i)=>s.title+'\n'+s.choices[picked[i]].slice(0,2).join(' — ')),'Simulated day: 9 of 10 threats detected, 1 missed, 3 false alarms.',el('impact').textContent].join('\n\n');
+ const a=document.createElement('a');a.download='AI-pilot-brief.txt';a.href=URL.createObjectURL(new Blob([brief],{type:'text/plain;charset=utf-8'}));document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),10000)
+};
+show(0,false)
+})();
+</script>
+<section class="project"><span class="tag">04 / AI governance in practice</span><h2>What does the law change?</h2>
+<p>When I study a regulation, I ask who it covers, what information it protects and what the team has to do when something goes wrong. At work, I’d turn those answers into a response plan with named owners and deadlines.</p>
+<div class="pair top"><div class="panel"><h3>Legal duties</h3><p>In the U.S., HIPAA’s Breach Notification Rule requires covered entities and business associates to give notice after a breach of unsecured protected health information. A spike in failed logins alone doesn’t establish that. The privacy team needs evidence about what was accessed, by whom and what was done to limit harm.</p><a class="paper" href="https://www.hhs.gov/hipaa/for-professionals/breach-notification/index.html">HHS · Breach Notification Rule ↗</a></div>
+<div class="panel"><h3>How an organization adapts</h3><p>NIST’s AI Risk Management Framework is voluntary guidance. I’d use its four functions to assign accountability, map where data goes, measure mistakes and manage the risks we find. A change in the model, its permissions or the information it handles would trigger another review.</p><a class="paper" href="https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf">NIST · AI Risk Management Framework ↗</a></div></div>
+<p>For the technical team: <a href="https://genai.owasp.org/llmrisk/llm022025-sensitive-information-disclosure/">OWASP on sensitive information in AI systems</a> and <a href="https://cheatsheetseries.owasp.org/cheatsheets/Bot_Management_and_Anti-Automation_Cheat_Sheet">defending against automated traffic</a>.</p></section>
+<section class="project"><span class="tag">05 / Selected coursework</span><h2>Projects, papers and teamwork</h2>
+<div class="pair"><img loading="lazy" src="images/CIS%20ControlsImg.png" alt="CIS Controls coursework"><div><h3>CIS Controls and IT audits</h3><p>Studying controls gave me a way to ask for evidence during an audit. If a policy says access is reviewed, who checked it, when and what changed?</p>
+<a class="paper" href="images/CIS-%20Controls-%20Site.pdf">Read my CIS Controls paper ↗</a></div></div>
+<div class="pair"><div><h3>Making sense of a Nessus report</h3><p>In a Kali Linux lab, I compared findings across test systems and researched the associated vulnerability records. I had to explain the risk in my own words and decide which findings needed attention first.</p>
+<a class="paper" href="images/Finding%20Vulnerability%20Nessus%20Assignment%20Summer-%20Erika%20Hernandez.pdf">Read my Nessus lab report ↗</a></div><div><h3 id="telnet-heading">Star Wars in a Telnet terminal</h3><video id="telnet-video" controls preload="metadata" playsinline aria-label="Star Wars rendered in text over Telnet"><source src="images/tech.mp4" type="video/mp4"></video><p>In this 27-second clip, text characters create a moving scene. It’s a memorable way to see what a terminal can display.</p></div></div>
+<div class="pair"><img loading="lazy" src="images/club.jpg" alt="Cybersecurity competition team"><div><h3>Leading under pressure</h3><p>As Cybersecurity Club president, I competed on a team defending a simulated enterprise network. We had limited time to understand an unfamiliar system. Agreeing on who would protect each service mattered as much as knowing how to patch it.</p></div></div></section>
+<section class="project"><span class="tag">06 / Further reading</span><h2>Why reflection matters</h2>
+<div class="pair top"><div class="panel"><span class="tag">Harvard Business School</span><h3>Reflecting on Work Improves Job Performance</h3><p>In a workplace training study, people who spent part of their practice time reflecting performed better on the final assessment than those who kept practicing.</p><a class="paper" href="https://www.library.hbs.edu/working-knowledge/reflecting-on-work-improves-job-performance">Read the research summary ↗</a></div>
+<div class="panel"><span class="tag">National Academies</span><h3>Graduate STEM Education for the 21st Century</h3><p>This report describes what graduate students should learn, including how to conduct independent research and explain their findings to different audiences.</p><a class="paper" href="https://nap.nationalacademies.org/resource/25038/Graduate%20STEM%20Education-ReportHighlights.pdf">Read the report highlights (PDF) ↗</a></div></div></section>
 <!-- Chatbase Chat Bubble Embed -->
 <script>
 (function(){if(!window.chatbase||window.chatbase("getState")!=="initialized"){window.chatbase=(...arguments)=>{if(!window.chatbase.q){window.chatbase.q=[]}window.chatbase.q.push(arguments)};window.chatbase=new Proxy(window.chatbase,{get(target,prop){if(prop==="q"){return target.q}return(...args)=>target(prop,...args)}})}const onLoad=function(){const script=document.createElement("script");script.src="https://www.chatbase.co/embed.min.js";script.id="iMbCDAlvqlZg0IMqmuEpO";script.domain="www.chatbase.co";document.body.appendChild(script)};if(document.readyState==="complete"){onLoad()}else{window.addEventListener("load",onLoad)}})();
 </script>
 
-
-
-
-
-	<!-- This is what replaced the roll the dice thing --> 					
-<section class="cyber-demo">
-  <h2>Interactive Cybersecurity Mini-Lab</h2>
-
-  <p>
-    This small demo shows how IT and cybersecurity teams review logs to identify normal activity,
-    failed login attempts, suspicious behavior, and possible security alerts.
-  </p>
-
-  <div class="cyber-buttons">
-    <button type="button" onclick="showLog('normal')">Normal Activity</button>
-    <button type="button" onclick="showLog('failed')">Failed Login</button>
-    <button type="button" onclick="showLog('suspicious')">Suspicious IP</button>
-    <button type="button" onclick="showLog('malware')">Malware Alert</button>
-  </div>
-
-  <div class="cyber-output" id="logOutput">
-    <strong>Select a log event above to review it.</strong>
-  </div>
-</section>
-
-<script>
-  function showLog(type) {
-    const output = document.getElementById("logOutput");
-
-    if (type === "normal") {
-      output.innerHTML = `
-        <strong>Status: Normal Activity</strong><br><br>
-        Log: User successfully logged in from a trusted device.<br><br>
-        <strong>What this means:</strong> This activity appears normal. No immediate action is needed.
-      `;
-    }
-
-    if (type === "failed") {
-      output.innerHTML = `
-        <strong>Status: Failed Login Attempt</strong><br><br>
-        Log: Multiple failed login attempts detected for the same user account.<br><br>
-        <strong>What this means:</strong> This could be a forgotten password, but repeated failures may indicate brute-force activity.
-      `;
-    }
-
-    if (type === "suspicious") {
-      output.innerHTML = `
-        <strong>Status: Suspicious IP Activity</strong><br><br>
-        Log: Login attempt detected from an unusual location or unknown IP address.<br><br>
-        <strong>What this means:</strong> This should be reviewed to confirm whether the activity is legitimate or unauthorized.
-      `;
-    }
-
-    if (type === "malware") {
-      output.innerHTML = `
-        <strong>Status: Possible Malware Alert</strong><br><br>
-        Log: Endpoint protection detected suspicious file behavior on a workstation.<br><br>
-        <strong>What this means:</strong> The system should be isolated, investigated, and scanned before returning to normal use.
-      `;
-    }
-  }
-</script>
-			
-							</section>
-
-		
-			<!-- Pagination -->
 <footer>
-
-  <div class="pagination">
+  <div class="pagination" role="navigation" aria-label="Portfolio pages">
 
     <a href="index.html" class="page">1</a>
 
@@ -391,27 +1383,12 @@
     <a href="manager.html" class="page">7</a>
 
   </div>
-
 </footer>
 
-</div>
+</div>						
 
-
-	<!-- Footer -->
-	<footer id="footer">
-		<!--<section>
-			<iframe src="https://docs.google.com/forms/d/e/1FAIpQLSevOb3cIJNxduXE9-MzLzr_JZX-icOoTrLjtWJutdI7TGEevw/viewform?embedded=true" width="640" height="645" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
-	</section> -->
-	
-		
-		
-
-<!-- This is where the banner is going to be placed at --> 
-
-
-
-
-  <section class="tech-ticker-wrap">
+				<!-- Footer -->
+					<footer id="footer"><section class="tech-ticker-wrap">
     <h3>Tools I’ve Worked With</h3>
 
     <div class="tech-ticker" aria-label="Technology ticker">
@@ -437,22 +1414,21 @@
 
       </div>
     </div>
-  </section>
-
-		
-		
-		<section class="split contact">
+  </section><section class="split contact">
 			<section class="alt">
 			  <h3>Lives In</h3>
 			  <p>Salt Lake City, Utah<br /></p>
 			</section>
 			<section>
-  <h3>Email</h3>
-  <p>
-<a href="mailto:techwitherika@gmail.com?subject=Website%20Inquiry%20-%20Tech%20with%20Erika&body=Hi%20Erika,%0D%0A%0D%0AMy%20name%20is:%0D%0AReason%20for%20reaching%20out:%0D%0AHow%20to%20reach%20me:%0D%0A">
+ <h3>Email</h3>
+<p>
+  <a href="mailto:techwitherika@gmail.com?subject=Website%20Inquiry%20-%20Tech%20with%20Erika&body=Hi%20Erika,%0D%0A%0D%0AMy%20name%20is:%0D%0AReason%20for%20reaching%20out:%0D%0AHow%20to%20reach%20me:%0D%0A">
 Email me
 </a>
-  </p>
+
+
+</p>
+
 </section>
 
 			<section>
@@ -460,21 +1436,19 @@ Email me
 			  <ul class="icons alt">
 				<li><a href="https://www.linkedin.com/in/erika801/" class="icon brands fa-linkedin"><span class="label">Linkedin</span></a></li>
 				<!-- <li><a href="https://github.com/dez8" class="icon brands fa-github"><span class="label">GitHub</span></a></li> -->
-				 <li><a href="https://www.instagram.com/start_securing/" class="icon brands fa-instagram" target="_blank" rel="noopener noreferrer"><span class="label">Instagram</span></a></li>
+				  <li><a href="https://www.instagram.com/start_securing/" class="icon brands fa-instagram" target="_blank" rel="noopener noreferrer"><span class="label">Instagram</span></a></li>
 			  </ul>
-			</section>
-		  </section>
-		  
-		</section>
-	</footer>
 
-<!-- Copyright -->
-	<div id="copyright">
-		<ul><li>&copy; Hernandez</li><li>Portfolio Site </li></ul>
-	</div>
+			</section></section></footer>
 
-</div>
+				<!-- Copyright -->
+					<div id="copyright">
+						<ul><li>&copy; Hernandez</li><li>Portfolio Site  </li></ul>
+					</div>
 
+				</div>
+	
+	
 		<!-- Scripts -->
 			<script src="assets/js/jquery.min.js"></script>
 			<script src="assets/js/jquery.scrollex.min.js"></script>
@@ -484,31 +1458,6 @@ Email me
 			<script src="assets/js/util.js"></script>
 			<script src="assets/js/main.js"></script>
 
-	<script>
-(function () {
-  var root = document.documentElement;
-  var toggle = document.getElementById('academic-theme-toggle');
-  function sync() {
-    toggle.textContent = root.dataset.academicTheme === 'dark' ? '☀ Light mode' : '☾ Dark mode';
-  }
-  var video = document.getElementById('telnet-video');
-  var status = document.getElementById('telnet-status');
-  video.addEventListener('playing', function () { status.textContent = 'Terminal recording · Playing'; });
-  video.addEventListener('pause', function () { status.textContent = video.ended ? 'Terminal recording · Complete' : 'Terminal recording · Paused'; });
-  video.addEventListener('ended', function () { status.textContent = 'Terminal recording · Complete'; });
-  toggle.hidden = false;
-  sync();
-  toggle.addEventListener('click', function () {
-    root.dataset.academicTheme = root.dataset.academicTheme === 'dark' ? 'light' : 'dark';
-    try { localStorage.setItem('portfolio-theme', root.dataset.academicTheme); } catch (_) {}
-    sync();
-  });
-})();
-</script>
-</body>
+		
+	</body>
 </html>
-
-
-
-
-
