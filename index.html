@@ -11,7 +11,23 @@
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
 		<link rel="stylesheet" href="assets/css/main.css" />
-		<link rel="stylesheet" href="assets/css/ticker.css?v=1" />
+		<style id="toolMotion">
+#footer #toolsBand{--paper:#eff5fb;--chip:white;--ink:#163653;--edge:#c6d9e6;--accent:#05695f;background:var(--paper);color:var(--ink);box-sizing:border-box;min-width:0;max-width:100%;padding:22px 0 26px;overflow:hidden;align-self:stretch}
+#main[data-twe-theme=gaming] ~ #footer #toolsBand{--paper:#101c30;--chip:#182943;--ink:#f0f6ff;--edge:#395778;--accent:#90ffe2}
+#toolsBand .toolHeading{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;padding:0 6% 15px}
+#footer #toolsBand h3{margin:0;color:var(--ink);font:750 18px/1.25 system-ui;letter-spacing:-.02em;text-transform:none}
+#footer #toolsBand button{font:650 14px/1.2 system-ui;text-transform:none;letter-spacing:0;min-height:44px;height:auto;padding:10px 14px;margin:0;color:var(--accent)!important;border:1px solid var(--edge);background:var(--chip);box-shadow:none;border-radius:30px;cursor:pointer;touch-action:manipulation}
+#toolsBand button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+#toolsBand .toolWindow{width:100%;overflow:hidden;container-type:inline-size}
+#toolsBand .toolSet{display:flex;gap:12px;align-items:center;justify-content:center;flex-wrap:wrap;padding:0 10px}
+#toolsBand .toolChip{display:inline-flex;align-items:center;gap:8px;flex:none;border:1px solid var(--edge);border-radius:30px;padding:6px 14px 6px 7px;white-space:nowrap;font:650 15px/1.2 system-ui;background:var(--chip);color:var(--ink)}
+#toolsBand img{object-fit:contain;padding:4px;border-radius:50%;background:#fff;width:34px;height:34px;box-sizing:border-box}
+#toolsBand .toolSet[aria-hidden]{display:none}
+#toolsBand.running .toolRail{display:flex;width:max-content;max-width:none;animation:toolsPass 34s linear infinite;will-change:transform}
+#toolsBand.running .toolSet{display:flex;flex:none;flex-wrap:nowrap;justify-content:space-around;padding:0 6px;min-width:100vw;min-width:100cqw;box-sizing:border-box}
+@keyframes toolsPass{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
+@media(max-width:736px){#footer #toolsBand{width:100%;padding:16px 0 20px}#footer #toolsBand h3{font-size:16px}#toolsBand .toolHeading{padding:0 12px 12px}#toolsBand.running .toolRail{animation-duration:29s}}
+</style>
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
 	<style id="twe-visual-updates">
   .twe-tv-name {
@@ -253,7 +269,7 @@
  #main .project :is(.bench,#scene,#workbench,.films figure,.notice,#award,#authapps){scroll-margin-block:4.5rem 1rem}
  #main .project #cabinet button{min-height:48px}
  #main .project #choices button{min-height:48px}
- #footer .tech-ticker-wrap,#footer .tech-ticker{overflow:hidden;max-width:100%}
+
  #main .twe-profile .actions{display:flex;flex-wrap:wrap}
  #main .soc-dashboard{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
@@ -1552,38 +1568,35 @@ addEventListener('afterprint',()=>document.body.classList.remove('brief-print'))
 
 
 
-  <section class="tech-ticker-wrap">
-    <h3>Tools I’ve Worked With</h3>
-
-    <div class="tech-ticker" aria-label="Technology ticker">
-      <div class="tech-ticker__track">
-
-        <!-- Set A -->
-        <div class="tech-pill"><span class="logo-box"><img src="images/atlassian-logo.png" alt="Atlassian"></span><span>Atlassian</span></div>
-        <div class="tech-pill"><span class="logo-box"><img src="images/nagios.png" alt="Nagios"></span><span>Nagios</span></div>
-        <div class="tech-pill"><span class="logo-box"><img src="images/Pi-hole-vortex2.png" alt="Pi-hole"></span><span>Pi-hole</span></div>
-        <div class="tech-pill"><span class="logo-box"><img src="images/Bitdefender.png" alt="Bitdefender"></span><span>Bitdefender</span></div>
-        <div class="tech-pill"><span class="logo-box"><img src="images/NinjaOne-Logo.png" alt="NinjaOne"></span><span>NinjaOne</span></div>
-        <div class="tech-pill"><span class="logo-box"><img src="images/connectwise.png" alt="ConnectWise"></span><span>ConnectWise</span></div>
-        <div class="tech-pill"><span class="logo-box"><img src="images/github-logo.png" alt="GitHub"></span><span>GitHub</span></div>
-
-        <!-- Set B (duplicate for smooth looping) -->
-        <div class="tech-pill"><span class="logo-box"><img src="images/atlassian-logo.png" alt="Atlassian"></span><span>Atlassian</span></div>
-        <div class="tech-pill"><span class="logo-box"><img src="images/nagios.png" alt="Nagios"></span><span>Nagios</span></div>
-        <div class="tech-pill"><span class="logo-box"><img src="images/Pi-hole-vortex2.png" alt="Pi-hole"></span><span>Pi-hole</span></div>
-        <div class="tech-pill"><span class="logo-box"><img src="images/Bitdefender.png" alt="Bitdefender"></span><span>Bitdefender</span></div>
-        <div class="tech-pill"><span class="logo-box"><img src="images/NinjaOne-Logo.png" alt="NinjaOne"></span><span>NinjaOne</span></div>
-        <div class="tech-pill"><span class="logo-box"><img src="images/connectwise.png" alt="ConnectWise"></span><span>ConnectWise</span></div>
-        <div class="tech-pill"><span class="logo-box"><img src="images/github-logo.png" alt="GitHub"></span><span>GitHub</span></div>
-
-      </div>
-    </div>
-  </section>
-
-
-						
-		</section> 
-		<section class="split contact">
+  <section id="toolsBand" aria-labelledby="toolsTitle">
+<div class="toolHeading"><h3 id="toolsTitle">Tools I’ve Worked With</h3><button hidden type="button" aria-controls="toolsList" id="toolsSwitch">Show all</button></div>
+<div class="toolWindow"><div class="toolRail"><div id="toolsList" class="toolSet" role="list">
+<span class="toolChip" role="listitem"><img src="images/atlassian-logo.png" alt="" width="34" height="34">Atlassian</span>
+<span class="toolChip" role="listitem"><img src="images/nagios.png" alt="" width="34" height="34">Nagios</span>
+<span class="toolChip" role="listitem"><img src="images/Pi-hole-vortex2.png" alt="" width="34" height="34">Pi-hole</span>
+<span class="toolChip" role="listitem"><img src="images/Bitdefender.png" alt="" width="34" height="34">Bitdefender</span>
+<span class="toolChip" role="listitem"><img src="images/NinjaOne-Logo.png" alt="" width="34" height="34">NinjaOne</span>
+<span class="toolChip" role="listitem"><img src="images/connectwise.png" alt="" width="34" height="34">ConnectWise</span>
+<span class="toolChip" role="listitem"><img src="images/github-logo.png" alt="" width="34" height="34">GitHub</span>
+</div></div></div></section>
+<script>
+(()=>{
+ const band=document.getElementById('toolsBand'),list=document.getElementById('toolsList'),button=document.getElementById('toolsSwitch');
+ const copy=list.cloneNode(true);
+ copy.removeAttribute('id');copy.setAttribute('aria-hidden','true');list.after(copy);
+ const motion=matchMedia('(prefers-reduced-motion: reduce)');
+ function run(active){
+   band.classList.toggle('running',active);
+   button.textContent=active?'Show all':'Play';
+   button.setAttribute('aria-expanded',String(!active));
+ }
+ button.hidden=false;
+ button.onclick=()=>run(!band.classList.contains('running'));
+ run(!motion.matches);
+ if(motion.addEventListener)motion.addEventListener('change',()=>run(!motion.matches));
+})();
+</script>
+<section class="split contact">
 			<section class="alt">
 			  <h3>Lives In</h3>
 			  <p>Salt Lake City, Utah<br /></p>
