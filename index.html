@@ -1320,563 +1320,137 @@
 						
 
 
-<!----------------------------- Interactive Executive Risk, AI Governance & Research Lab ---------------- -->
-
-<style id="twe-governance-lab-styles">
-  #main .twe-lab-section {
-    --lab-accent: #2c6fe8;
-    --lab-accent-soft: rgba(44, 111, 232, 0.14);
-    --lab-surface: #f4f7fb;
-    --lab-card: #ffffff;
-    --lab-border: #d4dde9;
-    --lab-text: #182334;
-    --lab-muted: #52627a;
-    --lab-ok: #0e8a6b;
-    --lab-warn: #b4690e;
-    --lab-console-bg: #0a111f;
-    --lab-console-fg: #c9f7e8;
-    padding: clamp(1.5rem, 3.5vw, 2.75rem);
-  }
-  #main[data-twe-theme="gaming"] .twe-lab-section {
-    --lab-accent: #82ffe0;
-    --lab-accent-soft: rgba(130, 255, 224, 0.14);
-    --lab-surface: #10192d;
-    --lab-card: #16223b;
-    --lab-border: #3a4f78;
-    --lab-text: #eaf1ff;
-    --lab-muted: #a9bbd9;
-    --lab-ok: #70ff9d;
-    --lab-warn: #ffd28d;
-    --lab-console-bg: #070c16;
-    --lab-console-fg: #9effe6;
-  }
-  #main .twe-lab-section .twe-lab-shell {
-    background: var(--lab-surface);
-    border: 1px solid var(--lab-border);
-    border-top: 4px solid var(--lab-accent);
-    border-radius: 14px;
-    padding: clamp(1rem, 2.5vw, 1.75rem);
-    color: var(--lab-text);
-  }
-  #main .twe-lab-section .twe-lens-bar {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.75rem;
-    align-items: center;
-    justify-content: space-between;
-    margin-bottom: 1.15rem;
-  }
-  #main .twe-lab-section .twe-lens-tabs {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.5rem;
-  }
-  #main .twe-lab-section button {
-    appearance: none;
-    -webkit-appearance: none;
-    font-family: "Source Sans Pro", system-ui, -apple-system, sans-serif;
-    text-transform: none !important;
-    letter-spacing: 0.01em !important;
-    box-shadow: none !important;
-    height: auto !important;
-    line-height: 1.35 !important;
-    margin: 0 !important;
-    cursor: pointer;
-    transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease;
-  }
-  #main .twe-lab-section .twe-lens-btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    min-height: 40px;
-    padding: 0.45rem 1rem;
-    border-radius: 999px;
-    border: 1px solid var(--lab-border) !important;
-    background: var(--lab-card) !important;
-    color: var(--lab-text) !important;
-    font-size: 0.85rem !important;
-    font-weight: 700 !important;
-  }
-  #main .twe-lab-section .twe-lens-btn[aria-pressed="true"] {
-    background: var(--lab-accent) !important;
-    border-color: var(--lab-accent) !important;
-    color: #08111d !important;
-  }
-  #main .twe-lab-section .twe-sim-badge {
-    font-family: "Courier New", Courier, monospace;
-    font-size: 0.76rem;
-    color: var(--lab-muted);
-  }
-  #main .twe-lab-section .twe-kpi-strip {
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 0.75rem;
-    margin-bottom: 1.25rem;
-  }
-  #main .twe-lab-section .twe-kpi-tile {
-    background: var(--lab-card);
-    border: 1px solid var(--lab-border);
-    border-radius: 10px;
-    padding: 0.85rem 1rem;
-    text-align: left;
-  }
-  #main .twe-lab-section .twe-kpi-label {
-    display: block;
-    font-family: "Courier New", Courier, monospace;
-    font-size: 0.68rem;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--lab-muted);
-    margin-bottom: 0.25rem;
-  }
-  #main .twe-lab-section .twe-kpi-val {
-    display: block;
-    font-size: 1.15rem;
-    font-weight: 700;
-    color: var(--lab-text);
-    margin-bottom: 0.2rem;
-  }
-  #main .twe-lab-section .twe-kpi-sub {
-    display: block;
-    font-size: 0.78rem;
-    font-weight: 600;
-    color: var(--lab-ok);
-  }
-  #main .twe-lab-section .twe-kpi-sub.warn {
-    color: var(--lab-warn);
-  }
-  #main .twe-lab-section .twe-lab-grid {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
-    gap: 1rem;
-    align-items: stretch;
-  }
-  #main .twe-lab-section .twe-panel-box {
-    display: flex;
-    flex-direction: column;
-    background: var(--lab-card);
-    border: 1px solid var(--lab-border);
-    border-radius: 12px;
-    padding: 1.1rem 1.2rem;
-    text-align: left;
-  }
-  #main .twe-lab-section .twe-panel-box h3 {
-    margin: 0 0 0.35rem;
-    font-size: 1rem;
-    letter-spacing: 0.02em;
-    text-transform: uppercase;
-  }
-  #main .twe-lab-section .twe-panel-lead {
-    margin: 0 0 0.8rem;
-    font-size: 0.9rem;
-    line-height: 1.45;
-    color: var(--lab-muted);
-  }
-  #main .twe-lab-section .twe-node-map {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 0.6rem;
-    margin-bottom: 0.85rem;
-  }
-  #main .twe-lab-section .twe-node-btn {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    justify-content: center;
-    min-height: 68px;
-    padding: 0.7rem 0.85rem;
-    border-radius: 10px;
-    border: 1px solid var(--lab-border) !important;
-    background: var(--lab-surface) !important;
-    color: var(--lab-text) !important;
-    font-size: 0.92rem !important;
-    font-weight: 700 !important;
-    text-align: left;
-  }
-  #main .twe-lab-section .twe-node-btn[aria-pressed="true"] {
-    background: var(--lab-accent-soft) !important;
-    border-color: var(--lab-accent) !important;
-  }
-  #main .twe-lab-section .twe-node-tag {
-    font-family: "Courier New", Courier, monospace;
-    font-size: 0.68rem;
-    color: var(--lab-accent);
-    margin-bottom: 0.2rem;
-    text-transform: uppercase;
-  }
-  #main .twe-lab-section .twe-inspector {
-    margin-top: auto;
-    padding: 0.85rem 1rem;
-    border-radius: 10px;
-    background: var(--lab-surface);
-    border-left: 3px solid var(--lab-accent);
-    font-size: 0.9rem;
-    line-height: 1.55;
-    color: var(--lab-text);
-  }
-  #main .twe-lab-section .twe-sim-choices {
-    display: flex;
-    flex-direction: column;
-    gap: 0.45rem;
-    margin-bottom: 0.85rem;
-  }
-  #main .twe-lab-section .twe-sim-btn {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 0.75rem;
-    width: 100%;
-    min-height: 44px;
-    padding: 0.6rem 0.85rem;
-    border-radius: 9px;
-    border: 1px solid var(--lab-border) !important;
-    background: var(--lab-surface) !important;
-    color: var(--lab-text) !important;
-    font-size: 0.88rem !important;
-    font-weight: 600 !important;
-    text-align: left;
-  }
-  #main .twe-lab-section .twe-sim-btn[aria-pressed="true"] {
-    background: var(--lab-accent-soft) !important;
-    border-color: var(--lab-accent) !important;
-  }
-  #main .twe-lab-section .twe-sim-tag {
-    flex: 0 0 auto;
-    font-family: "Courier New", Courier, monospace;
-    font-size: 0.72rem;
-    padding: 0.18rem 0.5rem;
-    border-radius: 999px;
-    background: var(--lab-card);
-    border: 1px solid var(--lab-border);
-    color: var(--lab-accent);
-  }
-  #main .twe-lab-section .twe-controls-row {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 0.55rem;
-    margin-bottom: 0.75rem;
-  }
-  #main .twe-lab-section .twe-action-btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    min-height: 40px;
-    padding: 0.45rem 0.9rem;
-    border-radius: 8px;
-    border: 1px solid var(--lab-accent) !important;
-    background: transparent !important;
-    color: var(--lab-accent) !important;
-    font-size: 0.8rem !important;
-    font-weight: 700 !important;
-  }
-  #main .twe-lab-section .twe-action-btn:hover {
-    background: var(--lab-accent-soft) !important;
-  }
-  #main .twe-lab-section .twe-copy-status {
-    font-size: 0.8rem;
-    color: var(--lab-muted);
-  }
-  #main .twe-lab-section .twe-brief-out {
-    margin: 0;
-    padding: 0.8rem 0.95rem;
-    border-radius: 10px;
-    background: var(--lab-console-bg);
-    color: var(--lab-console-fg);
-    font-family: "Courier New", Courier, monospace;
-    font-size: 0.8rem;
-    line-height: 1.5;
-    white-space: pre-wrap;
-    overflow-wrap: anywhere;
-    min-height: 108px;
-  }
-  @media (max-width: 900px) {
-    #main .twe-lab-section .twe-kpi-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    #main .twe-lab-section .twe-lab-grid { grid-template-columns: 1fr; }
-  }
-  @media (max-width: 560px) {
-    #main .twe-lab-section .twe-kpi-strip,
-    #main .twe-lab-section .twe-node-map { grid-template-columns: 1fr; }
-    #main .twe-lab-section .twe-sim-btn { flex-direction: column; align-items: flex-start; }
-  }
+<style>
+#main #governance-lab{--ink:#102942;--sub:#425772;--edge:#c3d4e1;--tone:#00695f;--wash:#e0f6f0;--sheet:white;clear:both;box-sizing:border-box;padding:clamp(20px,4vw,62px);background:linear-gradient(120deg,#edf9f8,#f1f3ff);color:var(--ink);font:16px/1.55 system-ui,sans-serif;text-align:left;scroll-margin-top:75px}
+#main[data-twe-theme=gaming] #governance-lab{--ink:#f2f5ff;--tone:#90ffe2;--sub:#c2d1e4;--edge:#405775;--wash:#153c41;--sheet:#111f35;background:linear-gradient(115deg,#091d29,#13152f)}
+#governance-lab *{box-sizing:border-box;min-width:0}
+#main #governance-lab :is(h2,h3,h4,p){color:inherit;font-family:inherit;letter-spacing:normal;text-transform:none;text-align:left;margin:0 0 14px;line-height:1.5}
+#main #governance-lab h2{font-size:clamp(30px,4.1vw,56px);letter-spacing:-.05em;line-height:1.1;margin-top:12px}
+#main #governance-lab h3{font-size:clamp(23px,2.3vw,31px);letter-spacing:-.035em;line-height:1.18;margin-top:10px}
+#main #governance-lab h4{font-size:21px;line-height:1.24;margin-top:10px}
+#governance-lab .eyeline{font:700 12px/1.5 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.095em;color:var(--tone)}
+#governance-lab .lead{max-width:73ch;color:var(--sub)}
+#governance-lab .options{display:flex;gap:7px;flex-wrap:wrap}
+#main #governance-lab button{box-sizing:border-box;white-space:normal;height:auto;min-height:46px;padding:11px 14px;background:transparent;border:1px solid var(--edge);border-radius:10px;font:650 15px/1.3 system-ui;letter-spacing:0;text-transform:none;color:var(--ink)!important;box-shadow:none!important;cursor:pointer;margin:0;transition:background .2s}
+#main #governance-lab button:hover{background:var(--wash);border-color:var(--tone)}
+#main #governance-lab button:focus-visible{outline:3px solid var(--tone);outline-offset:3px}
+#main #governance-lab button[aria-pressed=true]{background:var(--ink);color:var(--sheet)!important;border-color:var(--ink)}
+#governance-lab .options button{flex:1}
+#governance-lab .board{display:grid;grid-template-columns:1fr 1.22fr;gap:clamp(20px,3vw,46px);margin:23px 0 18px;align-items:center}
+#governance-lab .sheet{padding:clamp(16px,2.4vw,32px);background:var(--sheet);border:1px solid var(--edge);border-radius:17px;box-shadow:0 12px 35px #1024500e;position:relative;overflow:hidden}
+#governance-lab .sheet:before{content:"";position:absolute;inset:0 0 auto;height:4px;background:linear-gradient(90deg,#17d4b1,#458ced,#a275ee)}
+#main #governance-lab .sheet button{padding:9px 5px;font-size:14px}
+#main #governance-lab .sheet button[aria-pressed=true]{background:var(--wash);color:var(--tone)!important;border-color:var(--tone)}
+#governance-lab .note{border-top:1px solid var(--edge);margin-top:19px;padding-top:17px}
+#governance-lab .measure{background:var(--wash);padding:14px 17px;border-radius:10px;font-size:15px}
+#governance-lab .measure span{display:block;margin-bottom:5px}
+#governance-lab .proof{border-left:3px solid var(--tone);padding-left:15px;color:var(--sub);font-size:15px}
+#governance-lab .proof a{color:var(--tone);font-weight:700}
+#governance-lab .send{display:flex;gap:10px;align-items:center;flex-wrap:wrap;border-top:1px solid var(--edge);padding-top:16px}
+#governance-lab .send span{font-size:14px;flex:1 1 235px;color:var(--sub)}
+#governance-lab .printall{display:none}
+@media(max-width:880px){#governance-lab .board{grid-template-columns:1fr}}
+@media(max-width:600px){#governance-lab #topics{flex-direction:column}#main #governance-lab #topics button{text-align:left}#main #governance-lab .sheet button{font-size:13px;padding:8px 2px}#main #governance-lab .send button{flex:1}#governance-lab .options{gap:5px}}
+@media print{
+body.brief-print :is(div,main,section,article):has(#governance-lab){display:block!important;position:static!important;height:auto!important;width:100%!important;padding:0!important;margin:0!important;opacity:1!important;transform:none!important}
+body.brief-print :not(#governance-lab *):not(#governance-lab):not(:has(#governance-lab)){display:none!important}
+body.brief-print *:before,body.brief-print *:after{display:none!important}
+body.brief-print #main #governance-lab{padding:0!important;background:white!important;--ink:#102942;--tone:#00695f;--sub:#425772;--edge:#bbc;--wash:#eef5fa;font-size:10pt;border:0}
+body.brief-print #governance-lab :is(.sheet,.send,.options,.lead){display:none!important}
+body.brief-print #governance-lab :is(.board,.printall){display:block;margin:10px 0}
+body.brief-print #main #governance-lab h2{font-size:21pt}
+body.brief-print #main #governance-lab h3{font-size:15pt}
+body.brief-print #main #governance-lab h4{font-size:12pt;margin:3px 0}
+body.brief-print #main #governance-lab p{margin-bottom:6px}
+body.brief-print #governance-lab .note{padding-top:6px;margin-top:6px}
+body.brief-print #governance-lab :is(.proof,.measure){font-size:10pt;padding:4px 10px}
+}
 </style>
-
-<section class="post twe-lab-section" id="governance-lab" aria-labelledby="gov-lab-heading">
-
-  <header class="major">
-    <h2 id="gov-lab-heading">Executive Risk, AI Governance &amp; Research Sandbox</h2>
-    <p>
-      Interactive decision model for leadership, AI governance, and Ph.D. cyber defense (management) reviewers.
-      Switch lenses, inspect control trade-offs, and export a structured interview brief.
-    </p>
-  </header>
-
-  <div class="twe-lab-shell">
-
-    <div class="twe-lens-bar">
-      <div class="twe-lens-tabs" role="group" aria-label="Select governance lens">
-        <button type="button" class="twe-lens-btn" data-lens="soc" aria-pressed="true">SOC &amp; Ops</button>
-        <button type="button" class="twe-lens-btn" data-lens="ai" aria-pressed="false">AI Governance</button>
-        <button type="button" class="twe-lens-btn" data-lens="phd" aria-pressed="false">Ph.D. Cyber Defense</button>
-      </div>
-      <span class="twe-sim-badge" id="twe-lens-caption">Simulated model · Multi-site IT &amp; controls framing</span>
-    </div>
-
-    <div class="twe-kpi-strip" id="twe-kpi-strip" aria-live="polite"></div>
-
-    <div class="twe-lab-grid">
-
-      <div class="twe-panel-box">
-        <h3>Control &amp; Telemetry Map</h3>
-        <p class="twe-panel-lead">Select a node to inspect how operational signals map to policy, staffing, and auditability.</p>
-        <div class="twe-node-map" id="twe-node-map" role="group" aria-label="Control nodes"></div>
-        <div class="twe-inspector" id="twe-node-inspector" aria-live="polite"></div>
-      </div>
-
-      <div class="twe-panel-box">
-        <h3>Governance Triage &amp; Brief</h3>
-        <p class="twe-panel-lead" id="twe-scenario-prompt"></p>
-        <div class="twe-sim-choices" id="twe-sim-choices" role="group" aria-label="Triage options"></div>
-        <div class="twe-controls-row">
-          <button type="button" class="twe-action-btn" id="twe-run-audit-btn">Simulate Audit</button>
-          <button type="button" class="twe-action-btn" id="twe-copy-brief-btn">Copy Brief</button>
-          <span class="twe-copy-status" id="twe-copy-status" aria-live="polite"></span>
-        </div>
-        <pre class="twe-brief-out" id="twe-brief-out" aria-live="polite"></pre>
-      </div>
-
-    </div>
-
-  </div>
-
+<section id="governance-lab" class="post" aria-labelledby="gov-lab-heading">
+<span class="eyeline">Erika Hernandez &nbsp; / &nbsp; Leadership in practice</span>
+<h2 id="gov-lab-heading">One decision. Three audiences.</h2>
+<p class="lead">A board member needs to know what’s at stake. A technician needs a plan. An employee needs to know what to do next. Pick a case, then switch audiences to see how I’d explain the same decision.</p>
+<div id="topics" class="options" role="group" aria-label="Choose a case">
+<button type="button">01 &nbsp; Phishing awareness</button><button type="button">02 &nbsp; AI &amp; privacy</button><button type="button">03 &nbsp; IT rollout</button>
+</div>
+<div class="board">
+<div id="contextCase" aria-live="polite"></div>
+<div class="sheet">
+<div id="audiences" class="options" role="group" aria-label="Choose who receives the message">
+<button type="button">Executives</button><button type="button">IT team</button><button type="button">Employees</button>
+</div>
+<div id="letterCase" aria-live="polite"></div>
+</div></div>
+<div class="printall"></div>
+<div class="send"><span id="caseStatus" role="status">Sample scenarios and messages. Experience is labeled separately.</span><button type="button" id="shareCase">Copy case link</button><button type="button" id="printCase">Print full brief</button></div>
 </section>
-
 <script>
-(() => {
-  const lenses = {
-    soc: {
-      caption: "Simulated model · Multi-site IT & controls framing",
-      kpis: [
-        { label: "Endpoint Scope", val: "400+ Devices", sub: "Phased EDR & MDM", warn: false },
-        { label: "Audit Posture", val: "SOX / ITGC", sub: "Evidence-mapped", warn: false },
-        { label: "Triage Queue", val: "3 Scenarios", sub: "Auth & phishing drills", warn: true },
-        { label: "Outage Comms", val: "Bilingual", sub: "Stakeholder playbooks", warn: false }
-      ],
-      nodes: [
-        { tag: "IAM / AUTH", title: "Identity & MFA Gate", detail: "Correlates impossible-travel alerts with clinic schedules before revoking access so care teams aren't locked out blindly." },
-        { tag: "ENDPOINT", title: "Patch & EDR Ring", detail: "Uses staged rollout rings and rollback criteria so security updates protect endpoints without halting daily operations." },
-        { tag: "AUDIT TRAIL", title: "Controls & Exceptions", detail: "Links Jira escalations, approval owners, and compensating controls so internal audits stay verifiable." },
-        { tag: "COMMS", title: "Executive Escalation", detail: "Separates containment actions from status updates—keeping leadership and front-line staff aligned." }
-      ],
-      prompt: "Anomalous MFA prompts spike across two regional clinics at 08:15 MT. First move?",
-      options: [
-        { label: "Targeted session revoke + clinic lead briefing", posture: "Balanced", brief: "LENS: SOC & OPS (SIMULATED)\nMOVE: Conditional session revoke + clinic lead update.\nTRADE-OFF: Contains risk while protecting front-desk throughput.\nARTIFACT: Ticketed exception + ITGC verification log." },
-        { label: "Tenant-wide lockdown before checking logs", posture: "Hard Stop", brief: "LENS: SOC & OPS (SIMULATED)\nMOVE: Tenant-wide MFA reset.\nTRADE-OFF: Fast containment, high operational disruption.\nARTIFACT: VP waiver + restoration SLA tracker." },
-        { label: "Observe-only for 2 hours to gather baseline", posture: "Delayed", brief: "LENS: SOC & OPS (SIMULATED)\nMOVE: Extended telemetry watch.\nTRADE-OFF: Minimal disruption, higher dwell-time exposure.\nARTIFACT: Time-boxed 30m check-in with SOC lead." }
-      ],
-      auditLines: [
-        "[SIM] Checking staged EDR ring health...",
-        "[SIM] Matching change tickets to privileged deltas...",
-        "[SIM] Verifying escalation & exception owners...",
-        "[SIM] Posture: READY FOR EXECUTIVE REVIEW"
-      ]
-    },
-    ai: {
-      caption: "Simulated model · AI governance, intake & risk-tier framing",
-      kpis: [
-        { label: "Intake Model", val: "Risk-Tiered", sub: "Use-case gating", warn: false },
-        { label: "Data Guard", val: "PII / PHI", sub: "Egress boundaries", warn: false },
-        { label: "Shadow AI", val: "Tracked", sub: "Discovery-first", warn: true },
-        { label: "Oversight", val: "Human-in-Loop", sub: "Sign-off thresholds", warn: false }
-      ],
-      nodes: [
-        { tag: "DISCOVERY", title: "Shadow-AI Registry", detail: "Inventories unapproved copilots and extensions first so policy reflects actual workflows rather than assumptions." },
-        { tag: "DATA SCOPE", title: "Boundary Controls", detail: "Prevents regulated records from entering external prompts until retention, residency, and DLP rules are clear." },
-        { tag: "ASSURANCE", title: "Eval & Drift Gates", detail: "Requires repeatable test cases, failure modes, and fallback paths before scaling agentic automation." },
-        { tag: "ACCOUNTABILITY", title: "Policy Ownership", detail: "Assigns named business, security, and legal owners—avoiding 'committee-only' AI governance." }
-      ],
-      prompt: "Staff connect an unvetted AI summarizer to ticket exports. First move?",
-      options: [
-        { label: "Block egress, run impact check, route to sanctioned pilot", posture: "Governed", brief: "LENS: AI GOVERNANCE (SIMULATED)\nMOVE: Quarantine export path + open structured intake.\nTRADE-OFF: Stops data leakage while preserving a safe path forward.\nARTIFACT: Data-flow note + risk-tier sign-off." },
-        { label: "Publish a blanket AI ban with no alternative", posture: "Rigid", brief: "LENS: AI GOVERNANCE (SIMULATED)\nMOVE: Broad prohibition memo.\nTRADE-OFF: Clear stance, high risk of unmanaged workarounds.\nARTIFACT: Unmonitored shadow-usage gap." },
-        { label: "Approve immediately if vendor signs terms", posture: "Fast", brief: "LENS: AI GOVERNANCE (SIMULATED)\nMOVE: Conditional pilot approval.\nTRADE-OFF: Speeds adoption, increases review debt.\nARTIFACT: Time-bound post-launch audit." }
-      ],
-      auditLines: [
-        "[SIM] Auditing external inference egress rules...",
-        "[SIM] Checking redaction & retention constraints...",
-        "[SIM] Confirming accountable executive owner...",
-        "[SIM] Posture: CONDITIONAL — AWAITING SIGN-OFF"
-      ]
-    },
-    phd: {
-      caption: "Simulated model · Cyber defense (management) research framing",
-      kpis: [
-        { label: "Specialization", val: "Management", sub: "Cyber Defense Ph.D.", warn: false },
-        { label: "Evidence Base", val: "Artifacts", sub: "Logs + lab traces", warn: false },
-        { label: "Teaching Lens", val: "Weber State", sub: "Applied diagnostics", warn: false },
-        { label: "Core Tension", val: "Alert Load", sub: "Speed vs. rigor", warn: true }
-      ],
-      nodes: [
-        { tag: "DESIGN", title: "Problem Framing", detail: "Separates organizational incentives and workflow bottlenecks from purely technical tooling gaps." },
-        { tag: "EVIDENCE", title: "Trace Verification", detail: "Anchors managerial claims in reproducible lab artifacts (such as packet/log inspection) rather than hype." },
-        { tag: "HUMAN FACTORS", title: "Decision Fatigue", detail: "Examines how escalation thresholds and cognitive load affect accuracy during high-volume events." },
-        { tag: "TRANSLATION", title: "Board & Lab Briefs", detail: "Bridges academic rigor and practical execution for committees, CISOs, and internship teams." }
-      ],
-      prompt: "Scoping a Ph.D. internship study on AI-assisted triage. First move?",
-      options: [
-        { label: "Define baseline metrics & ethics guardrails before testing", posture: "Rigorous", brief: "LENS: PH.D. CYBER DEFENSE (SIMULATED)\nMOVE: Lock evaluation criteria + data-handling scope.\nTRADE-OFF: Slower launch, defensible findings.\nARTIFACT: Study protocol + comparable baseline." },
-        { label: "Auto-close low alerts in prod and compare tickets", posture: "Empirical", brief: "LENS: PH.D. CYBER DEFENSE (SIMULATED)\nMOVE: Bounded shadow/A-B comparison.\nTRADE-OFF: Rich signal, requires strict rollback controls.\nARTIFACT: False-negative review log." },
-        { label: "Run interviews only without log checks", posture: "Qualitative", brief: "LENS: PH.D. CYBER DEFENSE (SIMULATED)\nMOVE: Analyst workflow interviews.\nTRADE-OFF: Strong context, needs telemetry triangulation.\nARTIFACT: Thematic friction map." }
-      ],
-      auditLines: [
-        "[SIM] Validating evaluation metrics & scope...",
-        "[SIM] Checking PII/trace anonymization rules...",
-        "[SIM] Mapping findings to managerial decisions...",
-        "[SIM] Posture: SCOPED FOR COMMITTEE REVIEW"
-      ]
-    }
-  };
-
-  let activeLens = "soc";
-  let activeNode = 0;
-  let activeOption = 0;
-  let auditTimer = null;
-
-  const captionEl = document.getElementById("twe-lens-caption");
-  const kpiStrip = document.getElementById("twe-kpi-strip");
-  const nodeMap = document.getElementById("twe-node-map");
-  const inspector = document.getElementById("twe-node-inspector");
-  const promptEl = document.getElementById("twe-scenario-prompt");
-  const choicesEl = document.getElementById("twe-sim-choices");
-  const briefOut = document.getElementById("twe-brief-out");
-  const copyStatus = document.getElementById("twe-copy-status");
-
-  function render() {
-    const data = lenses[activeLens];
-    captionEl.textContent = data.caption;
-
-    document.querySelectorAll("#governance-lab .twe-lens-btn").forEach((btn) => {
-      btn.setAttribute("aria-pressed", String(btn.dataset.lens === activeLens));
-    });
-
-    kpiStrip.replaceChildren(...data.kpis.map((k) => {
-      const tile = document.createElement("div");
-      tile.className = "twe-kpi-tile";
-      const lbl = document.createElement("span");
-      lbl.className = "twe-kpi-label";
-      lbl.textContent = k.label;
-      const val = document.createElement("span");
-      val.className = "twe-kpi-val";
-      val.textContent = k.val;
-      const sub = document.createElement("span");
-      sub.className = "twe-kpi-sub" + (k.warn ? " warn" : "");
-      sub.textContent = k.sub;
-      tile.append(lbl, val, sub);
-      return tile;
-    }));
-
-    nodeMap.replaceChildren(...data.nodes.map((n, idx) => {
-      const btn = document.createElement("button");
-      btn.type = "button";
-      btn.className = "twe-node-btn";
-      btn.setAttribute("aria-pressed", String(idx === activeNode));
-      const tag = document.createElement("span");
-      tag.className = "twe-node-tag";
-      tag.textContent = n.tag;
-      const title = document.createElement("span");
-      title.textContent = n.title;
-      btn.append(tag, title);
-      btn.addEventListener("click", () => {
-        activeNode = idx;
-        renderNodes();
-      });
-      return btn;
-    }));
-    renderNodes();
-
-    promptEl.textContent = data.prompt;
-    choicesEl.replaceChildren(...data.options.map((opt, idx) => {
-      const btn = document.createElement("button");
-      btn.type = "button";
-      btn.className = "twe-sim-btn";
-      btn.setAttribute("aria-pressed", String(idx === activeOption));
-      const label = document.createElement("span");
-      label.textContent = opt.label;
-      const tag = document.createElement("span");
-      tag.className = "twe-sim-tag";
-      tag.textContent = opt.posture;
-      btn.append(label, tag);
-      btn.addEventListener("click", () => {
-        activeOption = idx;
-        renderChoices();
-        renderBrief();
-      });
-      return btn;
-    }));
-    renderChoices();
-    renderBrief();
-  }
-
-  function renderNodes() {
-    const data = lenses[activeLens];
-    [...nodeMap.children].forEach((b, i) => b.setAttribute("aria-pressed", String(i === activeNode)));
-    const n = data.nodes[activeNode];
-    inspector.textContent = `${n.title} (${n.tag}): ${n.detail}`;
-  }
-
-  function renderChoices() {
-    [...choicesEl.children].forEach((b, i) => b.setAttribute("aria-pressed", String(i === activeOption)));
-  }
-
-  function renderBrief() {
-    briefOut.textContent = lenses[activeLens].options[activeOption].brief;
-  }
-
-  document.querySelectorAll("#governance-lab .twe-lens-btn").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      if (auditTimer) clearInterval(auditTimer);
-      activeLens = btn.dataset.lens;
-      activeNode = 0;
-      activeOption = 0;
-      copyStatus.textContent = "";
-      render();
-    });
-  });
-
-  document.getElementById("twe-run-audit-btn").addEventListener("click", () => {
-    if (auditTimer) clearInterval(auditTimer);
-    const data = lenses[activeLens];
-    const lines = data.auditLines;
-    const brief = data.options[activeOption].brief;
-    let i = 0;
-    briefOut.textContent = "";
-    auditTimer = setInterval(() => {
-      if (i < lines.length) {
-        briefOut.textContent += (i ? "\n" : "") + lines[i];
-        i++;
-      } else {
-        clearInterval(auditTimer);
-        briefOut.textContent += `\n---\n${brief}`;
-      }
-    }, 280);
-  });
-
-  document.getElementById("twe-copy-brief-btn").addEventListener("click", async () => {
-    const text = briefOut.textContent || "";
-    try {
-      await navigator.clipboard.writeText(text);
-      copyStatus.textContent = "Copied.";
-    } catch {
-      copyStatus.textContent = "Select text to copy.";
-    }
-  });
-
-  render();
+(()=>{
+const lab=document.getElementById('governance-lab'), q=s=>lab.querySelector(s);
+const cases=[
+['phishing','Everyone finished training. Would anyone report the next suspicious email?',
+'In this example, staff completed the annual course, but a suspicious payroll email went unreported for hours. I’d spend the next staff meeting practicing one action: reporting a message, even after clicking.',
+'I built campaigns that brought in 1,000+ CRM opt-ins and now teach cybersecurity. I use the same question in both settings: what do I want someone to do after they see this?',
+'programming.html','Try my phishing exercise',
+'Compare two similar simulations. Track the share of recipients who report and the time to the first report. A faster report from one person can hide low participation.',
+[
+['Give every team five minutes to practice','I’m asking managers for five minutes at the next team meeting. We’ll show staff how to flag a suspicious payroll message and what happens after they report it. In 30 days, I’ll bring back reporting rates and response times so we can decide where coaching is needed.'],
+['Test the reporting process first','Send a harmless test message to a small group. Check that reports reach the security queue, name the analyst who will acknowledge them, and time the handoff. If reports sit unread, fix the queue before we ask more people to use it.'],
+['Already clicked? We still want to hear from you.','If an email asks you to change your direct deposit, pause. Open the payroll portal the way you usually do. Use Report Phishing in your inbox. If you already entered information, call the service desk right away. Tell us what happened so we can help.']
+]],
+['ai','Can support staff use AI to write faster replies?',
+'Support tickets can include names, account details and private conversations. I’d approve a small test with fictional tickets and a human reviewer. Live tickets stay out until privacy and security teams review the data flow.',
+'I led an AI Co-Op, taught colleagues how to evaluate AI tools and studied data privacy in my doctoral program.',
+'school.html','Explore my AI and privacy work',
+'Compare total minutes per correct reply, including edits, with and without AI. Review errors separately. Faster drafts alone would not justify a rollout.',
+[
+['Approve a pilot, not access to live tickets','Give two support specialists two weeks to test the tool on fictional cases. We’ll compare accuracy and total handling time with our existing process. Before any expansion, I’ll bring back the results and a privacy review covering data access, retention and vendor use.'],
+['Keep the test environment separate','Leave live ticket integrations off. Use the same set of fictional cases for both workflows and rotate who uses the tool. Have a reviewer score accuracy without seeing which drafts used AI. Stop the test if real customer data appears.'],
+['Practice with the sample tickets only','Use the examples in your training folder. Leave real names, screenshots and ticket text out of the tool. Check each draft against the help guide and mark anything you had to correct. These are practice replies, so don’t send them to customers.']
+]],
+['rollout','Would you keep deploying if one site lost access?',
+'In this scenario, a workstation update blocks check-in at one location. I’d pause the next wave, assign one person to coordinate recovery and another to update site leads. I’d resume only after staff verify that check-in works.',
+'I led IT and security across 60+ healthcare locations and rolled out endpoint tools to 400+ devices. The interruption here is hypothetical.',
+'career.html','See my IT operations experience',
+'Check both deployment coverage and successful check-ins. Track interruptions by location so an overall success rate cannot hide a site that still needs help.',
+[
+['Pause the rollout and protect check-in','One pilot site cannot complete check-in. I’m holding the remaining deployments while IT restores service. We’ll retest the affected workflow with the site lead before restarting. I’ll update you in 30 minutes, even if we’re still investigating.'],
+['Assign recovery and communications owners','Freeze scheduled deployments. The endpoint lead will use the approved rollback plan on the affected workstation. The service desk lead will log affected sites and send updates. Record the site lead’s test result and confirm endpoint protection is active before resuming.'],
+['Having trouble checking someone in?','Please use the approved downtime procedure and call the service desk with your site and workstation number. Keep patient details out of chat. Your site lead will share the next update in 30 minutes and confirm when normal check-in can resume.']
+]]
+];
+const groups=['topics','audiences'].map(id=>Array.from(q('#'+id).children)),names=['executives','it','employees'],formats=['Executive brief','Team action plan','Staff message'];
+let c=0,a=0;
+const make=(m,i)=>'<div class="note"><span class="eyeline">'+formats[i]+'</span><h4>'+m[0]+'</h4><p>'+m[1]+'</p></div>';
+const anchor=()=>'#governance-lab/'+cases[c][0]+'/'+names[a];
+function show(){
+ const [,title,decision,proof,url,label,measure,letters]=cases[c];
+ groups.forEach((g,k)=>g.forEach((b,i)=>b.setAttribute('aria-pressed',i===[c,a][k])));
+ q('#contextCase').innerHTML='<span class="eyeline">Sample case 0'+(c+1)+' / My decision</span><h3>'+title+'</h3><p>'+decision+'</p><div class="proof"><span class="eyeline">My experience</span><br>'+proof+' <a href="'+url+'">'+label+' →</a></div>';
+ const metric='<div class="measure"><span class="eyeline">How I’d measure success</span>'+measure+'</div>';
+ q('#letterCase').innerHTML=make(letters[a],a)+metric;
+ q('.printall').innerHTML=letters.map(make).join('')+metric;
+ q('#caseStatus').textContent='Sample scenarios and messages. Experience is labeled separately.';
+}
+groups.forEach((g,k)=>g.forEach((b,i)=>b.onclick=()=>{
+ if(k)a=i;else c=i;show();
+ try{history.replaceState(null,'',anchor())}catch{}
+}));
+function loadCase(){
+ const [id,topic,audience]=location.hash.split('/');
+ if(id!=='#governance-lab'||!topic)return;
+ c=Math.max(0,cases.findIndex(row=>row[0]===topic));a=Math.max(0,names.indexOf(audience));show();lab.scrollIntoView();
+}
+show();addEventListener('hashchange',loadCase);addEventListener('load',loadCase);
+q('#shareCase').onclick=async()=>{
+ const url=(/^https?:$/.test(location.protocol)?location.href.split('#')[0]:'https://techwitherika.com/index.html')+anchor();
+ try{await navigator.clipboard.writeText(url);q('#caseStatus').textContent='Link copied for this case and audience.'}
+ catch{window.prompt('Copy the link to this case:',url)}
+};
+q('#printCase').onclick=()=>{document.body.classList.add('brief-print');window.print()};
+addEventListener('afterprint',()=>document.body.classList.remove('brief-print'));
 })();
 </script>
-						
-						
-						
 <!------------ This section is about the resume and references------------------------------->	
 						
 <h2>
@@ -2062,4 +1636,3 @@ Email me
 		
 	</body>
 </html>
-```[cite: 4]
