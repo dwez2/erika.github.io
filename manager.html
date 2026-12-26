@@ -1,28 +1,1161 @@
-```html
 <!DOCTYPE HTML>
 <!--
-	the about section 
+	Massively by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
 -->
-<html>
+<html lang="en">
 	<head>
-		<title>Hernandez</title>
-		<!-- This is for the image on the title bar -->
+		<title>My CliftonStrengths | Erika Hernandez</title>
+<meta name="description" content="Explore Erika Hernandez’s five leading CliftonStrengths and compare approaches to real decisions in IT, security and teaching.">
+<!-- This is for the image on the title bar -->
 		<link rel="icon" href="images/letterHnew.png" type="images/">
 		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<style id="standalone">
+:where(body){margin:0;background:#121925;font:16px system-ui}
+:where(#main,#footer,#nav,#header,#copyright){max-width:1120px;margin:auto}
+:where(#main,#footer){background:white}
+:where(#nav,#header,#copyright){color:white;background:#18243a;text-align:center;padding:1rem}
+:where(#nav,#header,#footer) a{color:inherit}
+:where(#nav,#footer,#copyright) ul{display:flex;flex-wrap:wrap;gap:1rem;justify-content:center;padding:0;list-style:none}
+:where(#footer){text-align:center;padding:1rem}
+:where(.tech-ticker__track){display:flex;overflow:hidden;gap:1rem}
+:where(.tech-pill img){max-width:32px}
+:where(.tech-pill){min-width:100px}
+:where(#main footer){text-align:center;padding:1rem}
+:where(.professional-actions a){text-decoration:none}
+</style><link rel="stylesheet" href="assets/css/main.css" onload="document.getElementById('standalone')?.remove()" />
 		<link rel="stylesheet" href="assets/css/ticker.css?v=1" />
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-	</head>
+	<style id="twe-visual-updates">
+  .twe-tv-name {
+    position: relative; display: inline-block; isolation: isolate;
+    margin-top: 1.55rem; max-width: 100%; overflow-wrap: anywhere;
+    text-shadow: none;
+  }
+  .twe-crt-title {
+  	position: relative;
+  	display: inline-block;
+  	isolation: isolate;
+  	animation: twe-title-signal-flicker 5.8s steps(1, end) infinite;
+  }
+
+  .twe-crt-title::before,
+  .twe-crt-title::after {
+  	content: attr(data-text) / "";
+  	position: absolute;
+  	inset: 0;
+  	z-index: 1;
+  	opacity: 0;
+  	pointer-events: none;
+  }
+
+  .twe-crt-title::before {
+  	color: #70ff9d;
+  	text-shadow: none;
+  	animation: twe-title-static-left 5.8s steps(1, end) infinite;
+  }
+
+  .twe-crt-title::after {
+  	color: #8fffee;
+  	text-shadow: none;
+  	animation: twe-title-static-right 5.8s steps(1, end) infinite;
+  }
+
+  @keyframes twe-title-signal-flicker {
+  	0%, 86%, 88%, 91%, 94%, 100% {
+  		opacity: 1;
+  		filter: none;
+  		transform: translate(0);
+  	}
+  	87% {
+  		opacity: 0.72;
+  		filter: contrast(1.45) brightness(1.25);
+  		transform: translateX(1px);
+  	}
+  	89% {
+  		opacity: 0.92;
+  		filter: contrast(1.2);
+  		transform: translateX(-1px);
+  	}
+  	92% {
+  		opacity: 0.78;
+  		filter: brightness(1.38);
+  		transform: translate(1px, -1px);
+  	}
+  }
+
+  @keyframes twe-title-static-left {
+  	0%, 86%, 94%, 100% {
+  		opacity: 0;
+  		transform: translate(0);
+  		clip-path: inset(0 0 100% 0);
+  	}
+  	87% {
+  		opacity: 0.78;
+  		transform: translate(-4px, 1px);
+  		clip-path: inset(8% 0 66% 0);
+  	}
+  	89% {
+  		opacity: 0.55;
+  		transform: translate(3px, -1px);
+  		clip-path: inset(45% 0 34% 0);
+  	}
+  	92% {
+  		opacity: 0.72;
+  		transform: translate(-2px, 1px);
+  		clip-path: inset(72% 0 12% 0);
+  	}
+  }
+
+  @keyframes twe-title-static-right {
+  	0%, 86%, 94%, 100% {
+  		opacity: 0;
+  		transform: translate(0);
+  		clip-path: inset(100% 0 0 0);
+  	}
+  	88% {
+  		opacity: 0.68;
+  		transform: translate(4px, -1px);
+  		clip-path: inset(24% 0 57% 0);
+  	}
+  	90% {
+  		opacity: 0.5;
+  		transform: translate(-3px, 1px);
+  		clip-path: inset(58% 0 19% 0);
+  	}
+  	93% {
+  		opacity: 0.64;
+  		transform: translate(2px);
+  		clip-path: inset(4% 0 78% 0);
+  	}
+  }
+  #main > .twe-theme-bar {
+    display: flex; align-items: center; justify-content: flex-end; gap: .75rem;
+    flex-wrap: wrap; padding: .7rem clamp(.8rem, 3vw, 2rem); border-top: 0;
+    background: #f3f5f8; border-bottom: 1px solid #dce0e6; color: #212931;
+  }
+  #main .twe-theme-bar[hidden] { display: none; }
+  .twe-theme-label { font: 700 .76rem/1.4 system-ui, sans-serif; letter-spacing: .08em; text-transform: uppercase; }
+  .twe-theme-options {
+    display: inline-flex; padding: .23rem; gap: .2rem; border-radius: 999px;
+    background: #e7ebf2; border: 1px solid #d3dbe7;
+    box-shadow: inset 0 1px 3px #34486416;
+  }
+  #main .twe-theme-options button {
+    display: inline-flex; align-items: center; justify-content: center; gap: .35rem;
+    font: 700 .78rem/1.2 system-ui, sans-serif; text-transform: none;
+    letter-spacing: .01em; min-height: 44px; height: auto; padding: .45rem .76rem;
+    border: 1px solid transparent; border-radius: 999px; box-shadow: none;
+    background: transparent; color: #344358 !important; cursor: pointer;
+    transition: background .18s, box-shadow .18s, transform .18s;
+  }
+  .twe-theme-options svg {
+    width: 1rem; height: 1rem; fill: none; stroke: currentColor;
+    stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round;
+  }
+  #main .twe-theme-options button[aria-pressed="true"] {
+    background: #fff; border-color: #d6dfeb; color: #182537 !important;
+    box-shadow: 0 2px 5px #233a5726;
+  }
+  #main .twe-theme-options button:hover {
+    transform: translateY(-1px); background: #f6faff;
+    box-shadow: 0 3px 8px #233a5730;
+  }
+  #main a:focus-visible, #main button:focus-visible { outline: 3px solid #627bff; outline-offset: 4px; }
+  #main[data-twe-theme="gaming"] {
+    color-scheme: dark; color: #e6edf9;
+    background: radial-gradient(ellipse at 95% 0, #231739, transparent 42rem),
+      radial-gradient(ellipse at 0 34rem, #102f37, transparent 42rem), #0a101c;
+    box-shadow: 0 0 32px #7650e04d; border: 1px solid #665ba3;
+  }
+  #main[data-twe-theme="gaming"] > * { border-color: #354467; }
+  #main[data-twe-theme="gaming"] > .twe-theme-bar { background: #11192b; color: #e6edf9; border-bottom-color: #354467; }
+  #main[data-twe-theme="gaming"] .twe-theme-options { background: #0a1222; border-color: #354467; }
+  #main[data-twe-theme="gaming"] .twe-theme-options button { color: #c2cee4 !important; }
+  #main[data-twe-theme="gaming"] .twe-theme-options button:hover { background: #23314b; }
+  #main[data-twe-theme="gaming"] .twe-theme-options button[aria-pressed="true"] {
+    color: #a8ffec !important; border-color: #4abcae;
+    background: linear-gradient(135deg, #164237, #282047);
+    box-shadow: 0 0 12px #68f9dd33;
+  }
+  #main[data-twe-theme="gaming"] :is(h1,h2,h3,h4,h5,h6,strong,.date) { color: #f0eeff; }
+  #main[data-twe-theme="gaming"] header.major > .date::before,
+  #main[data-twe-theme="gaming"] header.major > .date::after { border-color: #4a5b7d; }
+  #main[data-twe-theme="gaming"] a { color: #91f8e5; border-bottom-color: #6c968e; }
+  #main[data-twe-theme="gaming"] a:hover { color: #d9bcff !important; }
+  #main[data-twe-theme="gaming"] :is(.soc-card,.cyber-console) { color: #e6edf9; background: #121d32; border: 1px solid #485984; }
+  #main[data-twe-theme="gaming"] .status { color: #91f8e5; }
+  #main[data-twe-theme="gaming"] .status.warning { color: #ffd28d; }
+  #main[data-twe-theme="gaming"] button:not([data-theme-choice]):not(.project button) { color: #91f8e5 !important; box-shadow: inset 0 0 0 2px #528f99; }
+  #main footer .pagination {
+    display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem; width: auto;
+  }
+  #main footer .pagination .page {
+    display: inline-flex; align-items: center; justify-content: center;
+    min-width: 44px; min-height: 44px; height: auto; line-height: 1;
+    margin: 0; padding: .5rem; border: 1px solid #ccd6e4;
+    border-radius: .55rem; background: #f5f8fc; color: #26354a !important;
+    transition: background .18s, border-color .18s, box-shadow .18s;
+  }
+  #main footer .pagination a.page:hover { background: #e7effb; border-color: #758eb6; color: #162e54 !important; }
+  #main footer .pagination .page.active { background: #24334a; color: #fff !important; border-color: #24334a; }
+  #main[data-twe-theme="gaming"] footer .pagination .page { background: #172238; color: #dfeaff !important; border-color: #4b6186; }
+  #main[data-twe-theme="gaming"] footer .pagination a.page:hover { background: #20334e; color: #b0fff0 !important; border-color: #73daca; box-shadow: 0 0 12px #73daca33; }
+  #main[data-twe-theme="gaming"] footer .pagination .page.active { background: #82ffe0; color: #0a101c !important; border-color: #82ffe0; }
+  @media (prefers-reduced-motion: reduce) {
+    .twe-crt-title, .twe-crt-title::before, .twe-crt-title::after { animation: none; }
+    .twe-crt-title::before, .twe-crt-title::after { display: none; }
+    #main .twe-theme-options button, #main footer .pagination .page { transition: none; }
+    #main .twe-theme-options button:hover { transform: none; }
+  }
+
+  #main .twe-profile > p { max-width: 48rem; margin: 0 auto 1.4rem; text-align: left; }
+  #main .twe-profile .actions { clear: both; flex-wrap: wrap; gap: .65rem; }
+  #main .twe-media { padding: clamp(1.15rem, 4vw, 3rem); }
+  .twe-media-grid { display:grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap:clamp(1.1rem, 3vw, 2.5rem); align-items:center; background:#f2f6fa; border:1px solid #ccd7e3; border-top:4px solid #267a85; border-radius:.7rem; padding:clamp(1.1rem, 3vw, 2.3rem); }
+  .twe-media-copy h2 { margin:0 0 .6rem; font-size:clamp(1.45rem, 3vw, 2.25rem); line-height:1.15; }
+  #main .twe-media-copy p { text-align:left; margin:0 0 .95rem; }
+  .twe-media-label, .twe-media-meta { font: 700 .77rem/1.5 "Source Sans Pro", sans-serif; }
+  .twe-media-label { color:#196471; letter-spacing:.14em; text-transform:uppercase; }
+  .twe-media-meta { color:#47566a; }
+  .twe-media-frame { overflow:hidden; border-radius:.5rem; background:#0c1422; aspect-ratio:16 / 9; }
+  .twe-media-frame iframe { display:block; width:100%; height:100%; border:0; }
+  #main[data-twe-theme="gaming"] .twe-media-grid { background:#152039; border-color:#485984; border-top-color:#82ffe0; }
+  #main[data-twe-theme="gaming"] .twe-media-label { color:#82ffe0; }
+  #main[data-twe-theme="gaming"] .twe-media-meta { color:#c2cee4; }
+  #main[data-twe-theme="gaming"] :is(.twe-profile, .twe-media) a.button {
+    color: #eafffa !important;
+    background-color: #182b40;
+    box-shadow: inset 0 0 0 2px #82ffe0;
+  }
+  #main[data-twe-theme="gaming"] :is(.twe-profile, .twe-media) a.button:is(:hover, :focus-visible) {
+    color: #0b1928 !important;
+    background-color: #82ffe0;
+  }
+  #main[data-twe-theme="gaming"] :is(.twe-profile, .twe-media) a.button:focus-visible {
+    outline: 2px solid #eafffa;
+    outline-offset: 3px;
+  }
+  @media (max-width: 760px) { .twe-media-grid { grid-template-columns:1fr; } }
+</style>
+<style>
+  #professional-hero {
+    position: relative;
+    min-height: 92vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    padding: 7rem 2rem 5rem;
+    background:
+      radial-gradient(circle at 20% 20%, rgba(75, 38, 130, 0.28), transparent 35%),
+      radial-gradient(circle at 80% 70%, rgba(44, 255, 114, 0.07), transparent 32%),
+      linear-gradient(135deg, #080a0f 0%, #10131a 48%, #090b10 100%);
+    color: #fff;
+  }
+
+  #portfolio-matrix {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0.17;
+    z-index: 0;
+    pointer-events: none;
+  }
+
+  #professional-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(255,255,255,0.025) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,0.025) 1px, transparent 1px);
+    background-size: 50px 50px;
+    -webkit-mask-image: linear-gradient(to bottom, rgba(0,0,0,0.8), transparent);
+    mask-image: linear-gradient(to bottom, rgba(0,0,0,0.8), transparent);
+    pointer-events: none;
+  }
+
+  #professional-hero::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: -5px;
+    width: 100%;
+    height: 2px;
+    background: linear-gradient(
+      90deg,
+      transparent,
+      rgba(44,255,114,0.15),
+      rgba(112,255,157,0.9),
+      rgba(44,255,114,0.15),
+      transparent
+    );
+    box-shadow:
+      0 0 8px rgba(44,255,114,0.5),
+      0 0 20px rgba(44,255,114,0.2);
+    animation: portfolioScan 8s linear infinite;
+    pointer-events: none;
+  }
+
+  @keyframes portfolioScan {
+    0% { top: 0%; opacity: 0; }
+    10% { opacity: 0.7; }
+    90% { opacity: 0.7; }
+    100% { top: 100%; opacity: 0; }
+  }
+
+  .professional-hero-content {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 1100px;
+    text-align: center;
+  }
+
+  .portfolio-status-bar {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.8rem;
+    margin-bottom: 2.5rem;
+    padding: 0.65rem 1.1rem;
+    border: 1px solid rgba(44,255,114,0.3);
+    border-radius: 100px;
+    background: rgba(5,15,10,0.7);
+    box-shadow:
+      inset 0 0 1rem rgba(44,255,114,0.03),
+      0 0 1.2rem rgba(44,255,114,0.07);
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+    font-family: "Courier New", Courier, monospace;
+  }
+
+  .portfolio-status-dot {
+    width: 10px;
+    height: 10px;
+    flex: 0 0 auto;
+    border-radius: 50%;
+    background: #2cff72;
+    box-shadow:
+      0 0 6px #2cff72,
+      0 0 15px rgba(44,255,114,0.8);
+    animation: portfolioPulse 1.8s ease-in-out infinite;
+  }
+
+  @keyframes portfolioPulse {
+    0%, 100% { opacity: 0.55; transform: scale(0.8); }
+    50% { opacity: 1; transform: scale(1.05); }
+  }
+
+  .portfolio-status-text {
+    color: #70ff9d;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.12rem;
+  }
+
+  .portfolio-clock {
+    color: rgba(255,255,255,0.55);
+    font-size: 0.68rem;
+    letter-spacing: 0.04rem;
+    white-space: nowrap;
+  }
+
+  .professional-eyebrow {
+    margin-bottom: 1rem;
+    color: #70ff9d;
+    font-family: "Courier New", Courier, monospace;
+    font-size: 0.75rem;
+    letter-spacing: 0.25rem;
+    text-transform: uppercase;
+  }
+
+  #professional-hero h1 {
+    margin-bottom: 0.5rem;
+    color: #fff;
+    font-size: clamp(3rem, 8vw, 6.3rem);
+    letter-spacing: 0.08rem;
+    line-height: 1;
+    text-shadow: none;
+  }
+
+  .professional-title {
+    margin-bottom: 1.6rem;
+    color: rgba(255,255,255,0.88);
+    font-size: clamp(1rem, 2vw, 1.35rem);
+    font-weight: 600;
+    letter-spacing: 0.06rem;
+  }
+
+  .professional-description {
+    max-width: 760px;
+    margin: 0 auto 2rem;
+    color: rgba(255,255,255,0.72);
+    font-size: 1rem;
+    line-height: 1.9;
+  }
+
+  .professional-terminal {
+    margin-bottom: 2.2rem;
+    color: #70ff9d;
+    font-family: "Courier New", Courier, monospace;
+    font-size: 0.9rem;
+  }
+
+  .terminal-arrow {
+    margin-right: 0.4rem;
+    color: rgba(255,255,255,0.45);
+  }
+
+  .terminal-cursor {
+    display: inline-block;
+    width: 8px;
+    height: 1rem;
+    margin-left: 5px;
+    vertical-align: middle;
+    background: #70ff9d;
+    animation: cursorBlink 1s steps(1) infinite;
+  }
+
+  @keyframes cursorBlink {
+    50% { opacity: 0; }
+  }
+
+  .professional-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 3.5rem;
+  }
+
+  .professional-actions a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 190px;
+    padding: 0.9rem 1.5rem;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.08rem;
+    text-transform: uppercase;
+    transition:
+      transform 0.25s ease,
+      box-shadow 0.25s ease,
+      background 0.25s ease;
+  }
+
+  .hero-primary {
+    border: 1px solid rgba(170, 125, 255, 0.65);
+    background: rgba(75, 38, 130, 0.38);
+    color: #e6d8ff !important;
+    box-shadow:
+      inset 0 0 1rem rgba(140, 90, 220, 0.08),
+      0 0 1rem rgba(75, 38, 130, 0.12);
+  }
+
+  .hero-primary:hover {
+    border-color: #c7a7ff;
+    background: rgba(75, 38, 130, 0.65);
+    color: #ffffff !important;
+    transform: translateY(-3px);
+    box-shadow:
+      0 0 12px rgba(170, 125, 255, 0.32),
+      0 0 30px rgba(75, 38, 130, 0.22);
+  }
+
+  .hero-secure {
+    border: 1px solid rgba(44,255,114,0.55);
+    background: rgba(5,25,14,0.65);
+    color: #70ff9d !important;
+    box-shadow: inset 0 0 1rem rgba(44,255,114,0.04);
+  }
+
+  .hero-secure:hover {
+    border-color: #70ff9d;
+    background: rgba(8,40,22,0.85);
+    transform: translateY(-3px);
+    box-shadow:
+      0 0 12px rgba(44,255,114,0.35),
+      0 0 30px rgba(44,255,114,0.12);
+  }
+
+  .professional-status-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0,1fr));
+    gap: 1rem;
+    margin: 0 auto;
+    max-width: 1000px;
+  }
+
+  .professional-status-card {
+    position: relative;
+    padding: 1.4rem 1rem;
+    overflow: hidden;
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 6px;
+    background: rgba(10,14,20,0.72);
+    box-shadow: 0 1rem 2rem rgba(0,0,0,0.2);
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+    text-align: left;
+    transition:
+      transform 0.25s ease,
+      border-color 0.25s ease,
+      box-shadow 0.25s ease;
+  }
+
+  .professional-status-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(112,255,157,0.42);
+    box-shadow:
+      0 1rem 2.5rem rgba(0,0,0,0.32),
+      0 0 1.2rem rgba(44,255,114,0.07);
+  }
+
+  .status-card-label {
+    display: block;
+    margin-bottom: 0.55rem;
+    color: rgba(255,255,255,0.45);
+    font-family: "Courier New", Courier, monospace;
+    font-size: 0.65rem;
+    letter-spacing: 0.1rem;
+  }
+
+  .status-card-value {
+    display: block;
+    margin-bottom: 0.4rem;
+    color: #fff;
+    font-size: 0.95rem;
+    font-weight: 700;
+  }
+
+  .status-card-state {
+    color: #70ff9d;
+    font-family: "Courier New", Courier, monospace;
+    font-size: 0.7rem;
+  }
+
+  .secure-card {
+    border-color: rgba(75,38,130,0.6);
+  }
+
+  .secure-card .status-card-state {
+    color: #c7a7ff;
+  }
+
+  .hero-scroll {
+    display: inline-block;
+    margin-top: 3rem;
+    color: rgba(255,255,255,0.4) !important;
+    font-family: "Courier New", Courier, monospace;
+    font-size: 0.68rem;
+    letter-spacing: 0.12rem;
+    text-decoration: none;
+    text-transform: uppercase;
+  }
+
+  .hero-scroll:hover {
+    color: #70ff9d !important;
+  }
+
+
+  /* =========================================================
+     AUTOPLAY PROFESSIONAL VIDEO FEED
+  ========================================================= */
+
+  .hero-video-wrap {
+    width: 90%;
+    max-width: 850px;
+    margin: 3.5rem auto 0;
+    text-align: center;
+  }
+
+  .hero-video-status {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.55rem;
+    margin-bottom: 0.9rem;
+    color: rgba(255,255,255,0.65);
+    font-family: "Courier New", Courier, monospace;
+    font-size: 0.68rem;
+    font-weight: 600;
+    letter-spacing: 0.12rem;
+    text-transform: uppercase;
+  }
+
+  .hero-video-live-dot {
+    display: inline-block;
+    width: 9px;
+    height: 9px;
+    flex: 0 0 auto;
+    border-radius: 50%;
+    background: #ff3b3b;
+    box-shadow:
+      0 0 5px rgba(255,59,59,0.9),
+      0 0 12px rgba(255,59,59,0.65);
+    animation: videoLivePulse 1.6s ease-in-out infinite;
+  }
+
+  @keyframes videoLivePulse {
+    0%, 100% {
+      opacity: 0.55;
+      transform: scale(0.8);
+      box-shadow:
+        0 0 4px rgba(255,59,59,0.5),
+        0 0 8px rgba(255,59,59,0.25);
+    }
+    50% {
+      opacity: 1;
+      transform: scale(1.15);
+      box-shadow:
+        0 0 7px rgba(255,59,59,1),
+        0 0 18px rgba(255,59,59,0.75);
+    }
+  }
+
+  .hero-video-frame {
+    position: relative;
+    width: 100%;
+    margin: 0 auto;
+    padding: 5px;
+    overflow: hidden;
+    border: 1px solid rgba(112,255,157,0.38);
+    border-radius: 8px;
+    background:
+      linear-gradient(
+        135deg,
+        rgba(44,255,114,0.08),
+        rgba(75,38,130,0.15)
+      );
+    animation: videoFramePulse 3.5s ease-in-out infinite;
+    transition:
+      transform 0.35s ease,
+      border-color 0.35s ease,
+      box-shadow 0.35s ease;
+  }
+
+  @keyframes videoFramePulse {
+    0%, 100% {
+      border-color: rgba(112,255,157,0.25);
+      box-shadow:
+        0 18px 45px rgba(0,0,0,0.35),
+        0 0 8px rgba(44,255,114,0.08),
+        0 0 18px rgba(44,255,114,0.04);
+    }
+    50% {
+      border-color: rgba(112,255,157,0.52);
+      box-shadow:
+        0 18px 45px rgba(0,0,0,0.38),
+        0 0 12px rgba(44,255,114,0.25),
+        0 0 30px rgba(44,255,114,0.10);
+    }
+  }
+
+  .hero-video-frame:hover {
+    transform: translateY(-5px) scale(1.008);
+    border-color: rgba(112,255,157,0.95);
+    box-shadow:
+      0 25px 60px rgba(0,0,0,0.50),
+      0 0 10px rgba(44,255,114,0.55),
+      0 0 30px rgba(44,255,114,0.28),
+      0 0 60px rgba(44,255,114,0.12),
+      0 0 80px rgba(120,75,190,0.10);
+  }
+
+  .hero-video-frame::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: -4px;
+    width: 100%;
+    height: 2px;
+    opacity: 0;
+    pointer-events: none;
+    z-index: 3;
+    background:
+      linear-gradient(
+        90deg,
+        transparent 0%,
+        rgba(112,255,157,0.15) 20%,
+        #70ff9d 50%,
+        rgba(112,255,157,0.15) 80%,
+        transparent 100%
+      );
+    box-shadow:
+      0 0 8px rgba(112,255,157,0.8),
+      0 0 15px rgba(112,255,157,0.45);
+  }
+
+  .hero-video-frame:hover::after {
+    opacity: 0.9;
+    animation: videoScanner 2.5s linear infinite;
+  }
+
+  @keyframes videoScanner {
+    from { top: 0%; }
+    to { top: 100%; }
+  }
+
+  .hero-video-frame video {
+    position: relative;
+    z-index: 1;
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0 auto;
+    border-radius: 5px;
+    background: #000;
+  }
+
+  .hero-video-corner {
+    position: absolute;
+    z-index: 4;
+    width: 18px;
+    height: 18px;
+    pointer-events: none;
+  }
+
+  .hero-video-corner.top-left {
+    top: 10px;
+    left: 10px;
+    border-top: 2px solid #70ff9d;
+    border-left: 2px solid #70ff9d;
+  }
+
+  .hero-video-corner.top-right {
+    top: 10px;
+    right: 10px;
+    border-top: 2px solid #70ff9d;
+    border-right: 2px solid #70ff9d;
+  }
+
+  .hero-video-corner.bottom-left {
+    bottom: 10px;
+    left: 10px;
+    border-bottom: 2px solid #70ff9d;
+    border-left: 2px solid #70ff9d;
+  }
+
+  .hero-video-corner.bottom-right {
+    bottom: 10px;
+    right: 10px;
+    border-bottom: 2px solid #70ff9d;
+    border-right: 2px solid #70ff9d;
+  }
+
+  .hero-video-wrap + .hero-scroll {
+    display: block;
+    width: fit-content;
+    margin: 2.5rem auto 0;
+    text-align: center;
+  }
+
+  @media screen and (max-width: 900px) {
+    .professional-status-grid {
+      grid-template-columns: repeat(2, minmax(0,1fr));
+    }
+  }
+
+  @media screen and (max-width: 600px) {
+    .hero-video-wrap {
+      width: 100%;
+      max-width: 100%;
+      margin-top: 2.5rem;
+    }
+
+    .hero-video-status {
+      font-size: 0.58rem;
+      letter-spacing: 0.08rem;
+    }
+
+    .hero-video-frame {
+      padding: 3px;
+    }
+
+    .hero-video-frame:hover {
+      transform: none;
+    }
+
+    #professional-hero {
+      min-height: auto;
+      padding: 5rem 1.2rem 4rem;
+    }
+
+    .portfolio-status-bar {
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .professional-status-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .professional-actions {
+      flex-direction: column;
+    }
+
+    .professional-actions a {
+      width: 100%;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    #professional-hero::after,
+    .portfolio-status-dot,
+    .terminal-cursor,
+    .hero-video-live-dot,
+    .hero-video-frame {
+      animation: none;
+    }
+
+    .hero-video-frame:hover {
+      transform: none;
+    }
+
+    .hero-video-frame:hover::after {
+      animation: none;
+    }
+  }
+</style>
+<style>
+#professional-hero{min-height:0;padding:4rem 1rem 3rem;box-sizing:border-box}
+#professional-hero .portfolio-status-bar{margin-bottom:1.4rem}
+#professional-hero .professional-actions{margin-bottom:0}
+#professional-hero h1{margin:0;font-size:clamp(2rem,6vw,5rem)}
+#main{--accent:#4436a3;--panel:#f1f4fc;--edge:#ced7e7;--paper:white;--msg:#e2f7f0;--ink:#18233b}
+#main[data-twe-theme=gaming]{--accent:#8efbe0;--panel:#17243c;--edge:#405478;--paper:#101a30;--msg:#103637;--ink:#edf4ff}
+#main>.project{padding:clamp(1rem,5vw,4rem);color:var(--ink);text-align:left;scroll-margin:8px}
+.project *{box-sizing:border-box}
+#main .project :is(p,h2,h3,figure){text-align:left;margin:0 0 1rem;letter-spacing:normal;text-transform:none;color:inherit}
+#main .project p,.project figcaption{font:400 1.03rem/1.6 system-ui,sans-serif;max-width:74ch}
+#main .project h2{font:800 clamp(1.9rem,4vw,3rem)/1.1 system-ui,sans-serif;letter-spacing:-.04em}
+#main .project h3{font:750 1.35rem/1.25 system-ui,sans-serif}
+.project .tag{font:bold .85rem/1.5 monospace;color:var(--accent);letter-spacing:.09em;text-transform:uppercase;display:block;margin-bottom:.55rem}
+.project a{color:var(--accent)}
+.project .pair,.bench{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1rem,3vw,2.3rem);align-items:center;margin:1.6rem 0}
+.project .pair>* ,.bench>*{min-width:0}
+#main .project button{box-sizing:border-box;display:block;background:var(--paper);color:var(--ink)!important;box-shadow:none;border:1px solid var(--edge);border-radius:9px;height:auto;min-height:46px;white-space:normal;letter-spacing:normal;text-transform:none;font:650 1rem/1.35 system-ui;padding:.72rem 1rem;cursor:pointer}
+#main .project button:hover{border-color:var(--accent)}
+.project .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:1.6rem}
+.cards article,.stats>div,#result{background:var(--panel);border:1px solid var(--edge);border-radius:15px;overflow:hidden}
+.cards article>div,.stats>div,#result{padding:clamp(1rem,2vw,1.6rem);font:1rem/1.55 system-ui}
+#main .project .cards p{margin:0;font-size:1rem}
+#main .project .cards h3{margin-bottom:.5rem}
+#main .project .cards div>a{display:inline-flex;align-items:center;min-height:44px}
+#main .project b{display:block;color:var(--accent);font:800 clamp(2rem,4vw,3.25rem)/1.2 system-ui;letter-spacing:-.045em;margin-bottom:.45rem}
+#main .project .frame,.cards iframe{display:block;width:100%;aspect-ratio:4/3;position:relative;overflow:hidden;background:#101828;border:0}
+#main .project .pair .frame{border-radius:15px}
+#main .project .frame img{display:block;width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+#main .project .fit img{object-fit:contain}
+.frame span{position:absolute;right:.6rem;bottom:.6rem;border-radius:50%;background:#081327df;color:white;font:22px/36px system-ui;text-align:center;width:36px}
+#main .project iframe{aspect-ratio:16/9;height:auto}
+#viewer{background:var(--panel);border:0;padding:.8rem;color:var(--ink);border-radius:14px;width:min(95vw,950px);margin:auto}
+#viewer::backdrop{background:#010615ed}
+#viewer img{display:block;width:100%;height:68vh;height:68dvh;object-fit:contain}
+.controls{display:flex;align-items:center;justify-content:center;gap:.45rem;margin-top:.8rem}
+#main .controls button{padding:.5rem;min-width:44px}
+.project .pair img,.project video{display:block;max-width:100%;width:100%;border-radius:14px;max-height:360px;object-fit:contain}
+#main .project .pair figure{margin:0}
+#main .project .paper{display:inline-flex;align-items:center;min-height:48px;font:700 1rem/1.4 system-ui}
+#main .project .panel{border:1px solid var(--edge);padding:clamp(1rem,2vw,1.6rem);background:var(--panel);border-radius:16px}
+#main .project .panel p:last-child{margin-bottom:0}
+#main .project .pair.top{align-items:start}
+#lab{background:linear-gradient(120deg,var(--paper),var(--panel))}
+
+#main #journey .pair{align-items:stretch}
+#main #journey .approach-line{margin:1.5rem 0 0}
+#main #journey .approach-line h3{font-size:1.08rem}
+@media(max-width:760px){.project .pair{grid-template-columns:minmax(0,1fr);gap:1rem}.portfolio-status-bar{flex-wrap:wrap;justify-content:center}#main .project p{font-size:1rem}#options button{width:100%;min-width:0}}
+@media(max-width:650px){#main .project .cards{grid-template-columns:minmax(0,1fr)}#main .project .stats>div{display:flex;align-items:center;gap:1rem}#main .stats b{min-width:6ch;font-size:1.6rem}#main #options button{font-size:15px;padding:.7rem}}
+@media(prefers-reduced-motion:reduce){#professional-hero *{animation:none!important;transition:none!important}}
+</style>
+<style id="portfolio-mobile">
+/* Portfolio phone and tablet adjustments. Load after the site's other styles. */
+@media screen and (max-width: 1024px) {
+ #professional-hero, #professional-hero *, #main, #main *, #footer, #footer * {box-sizing:border-box}
+ #professional-hero .professional-hero-content, #main .twe-media-copy, #main .soc-card, #main .posts article, #footer>* {min-width:0}
+ #professional-hero .portfolio-status-bar{max-width:100%;flex-wrap:wrap;justify-content:center}
+ #professional-hero .portfolio-clock{white-space:normal;overflow-wrap:anywhere;line-height:1.45}
+ #professional-hero .professional-actions a,#main .actions .button,#main .post button,#main .twe-media .button{white-space:normal;min-width:0;max-width:100%;height:auto;min-height:46px;line-height:1.4;padding:.85rem 1rem;text-align:center}
+ #main :is(img,video,iframe),#professional-hero video{max-width:100%}
+ #main :is(h1,h2,h3,p,a,figcaption,pre,.status),#footer :is(p,a),#professional-hero{overflow-wrap:anywhere}
+ #main pre,#main .cyber-console{max-width:100%;white-space:pre-wrap;overflow-wrap:anywhere}
+ #main .pagination{display:flex;flex-wrap:wrap;gap:5px;justify-content:center;height:auto;max-width:100%}
+ #main footer .pagination .page{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:5px;margin:0;line-height:1}
+ #main button,#main summary,#main .button,#main .pagination a,#professional-hero a{touch-action:manipulation}
+ #main .project button,#main .project summary{min-height:46px}
+ #main .twe-theme-options button{font-size:14px}
+ #main .twe-theme-bar{justify-content:center}
+ #main .project :is(.tag,.row,.bench,.phone,.example,.pair,.genBtns,.films,.labnav){min-width:0;max-width:100%}
+ #main .project .bench,#main .project .pair{grid-template-columns:minmax(0,1fr)}
+ #main #workbench[data-activity="0"] #scene,#main #workbench[data-activity="1"] #scene{grid-row:1}
+ #main #scene #pwLength{width:100%;min-height:46px;margin:.25rem 0;touch-action:pan-y}
+ #main #scene #pwValue{min-width:0;max-width:100%;font-size:17px;line-height:1.55;word-break:break-all;overflow-wrap:anywhere}
+ #main #scene #types button,#main #scene #toggles button,#main #scene .genBtns button{min-height:46px;min-width:0}
+ #main .project .films{grid-template-columns:minmax(0,1fr)}
+ #main .films iframe{height:auto;aspect-ratio:16/9;max-height:none}
+ #main .project :is(.bench,#scene,#workbench,.films figure,.notice,#award,#authapps){scroll-margin-block:4.5rem 1rem}
+ #main .project #cabinet button{min-height:48px}
+ #main .project #choices button{min-height:48px}
+ #footer .tech-ticker-wrap,#footer .tech-ticker{overflow:hidden;max-width:100%}
+ #main .twe-profile .actions{display:flex;flex-wrap:wrap}
+ #main .soc-dashboard{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media screen and (max-width:760px){
+ #professional-hero{padding:3.6rem 1rem 2rem;min-height:0}
+ #professional-hero .portfolio-status-bar{gap:.5rem;padding:.55rem .8rem;margin-bottom:1.25rem}
+ #professional-hero .portfolio-clock{flex-basis:100%;font-size:12px}
+ #professional-hero .professional-eyebrow{font-size:12px;letter-spacing:.1em;line-height:1.6}
+ #professional-hero .twe-tv-name{margin-top:.6rem}
+ #professional-hero h1{font-size:clamp(1.9rem,9vw,3.5rem);line-height:1.12;letter-spacing:.01em}
+ #professional-hero .professional-description,#main .project p,#main .project figcaption,#main .post p,#main .project .habit p{font-size:1rem;font-size:max(16px,1rem);line-height:1.6;text-align:left}
+ #professional-hero .professional-title{margin-bottom:.85rem;line-height:1.45}
+ #professional-hero .professional-actions{gap:.7rem;align-items:stretch;margin-bottom:1rem;flex-direction:column}
+ #professional-hero .professional-actions a{width:100%}
+ #main>.project,#main>.post,#main>.twe-media,#main>footer{padding:1.5rem 1rem}
+ #main>.project .bench,#main .twe-media-grid{padding:.8rem;gap:1rem}
+ #main .project .labnav{display:grid;grid-template-columns:1.25fr 1fr .72fr;gap:.35rem}
+ #main .project .labnav button{padding:.4rem .12rem;font-size:clamp(12px,3.55vw,16px);min-width:0;overflow-wrap:anywhere}
+ #main .project .labnav button.solved:after{display:block}
+ #main #lesson{font-size:clamp(1.4rem,7.7vw,2.9rem)}
+ #main .project .phone{width:100%}
+ #main .project #scene .genBtns{display:grid;grid-template-columns:1fr 1.2fr 1fr}
+ #main .project #scene .genBtns button{font-size:14px}
+ #main .project #types{grid-template-columns:1fr 1.4fr .65fr}
+ #main .project #types button{font-size:clamp(12px,3.5vw,16px);padding:.2rem .05rem}
+ #main .project #toggles{gap:0}
+ #main #scene #toggles button{font-size:14px;gap:.35rem}
+ #main .project .habit summary{line-height:1.35}
+ #main .project .habit a,#main #authapps a,#main .films figcaption a{display:block;min-height:44px;margin:0;padding:.65rem 0}
+ #main .project .pair figure{margin:0}
+ #main #compare{touch-action:manipulation}
+ #main .project #stage,#main .project .bench{overflow-wrap:anywhere}
+ #main .soc-dashboard{grid-template-columns:minmax(0,1fr)}
+ #main .twe-profile .image.right,#main .twe-profile .image.left{display:block;float:none;width:100%;max-width:100%;margin:0 0 1rem}
+ #main .twe-profile .actions li{padding:0;width:100%}
+ #main .twe-profile .actions .button{width:100%;display:block}
+ #main .pdfPreview{display:none}
+ #main a[href$=".pdf"]{display:inline-flex;align-items:center;min-height:48px;padding:.7rem 1rem;border:1px solid currentColor;border-radius:8px;line-height:1.4}
+ #main #scanResult{font-size:14px}
+ #main .twe-theme-bar{padding:.7rem .4rem;gap:.5rem}
+ #main #cabinet svg{min-width:0}
+ #main .project #choices button,#main .project .answers button{font-size:16px;line-height:1.4}
+ #main .project .row{gap:.25rem}
+}
+@media screen and (max-width:375px){
+ #main #scene #toggles button{width:100%;justify-content:space-between}
+ #main .project .labnav button{font-size:12px}
+ #main #scene .genBtns button{font-size:13px;padding:.5rem .1rem}
+ #main .twe-theme-label{display:none}
+ #main footer .pagination{display:grid;grid-template-columns:repeat(4,44px);justify-content:center}
+}
+@media (hover:none){
+ #main .habit:is(:hover,:focus-within,[open]),#main .project figure a:hover img,#professional-hero .professional-actions a:hover{transform:none}
+}
+</style>
+<style>
+#main .approach-line{position:relative;padding-left:clamp(1.15rem,2vw,1.7rem);margin-bottom:1.4rem;--ray:#0369c7;--track:#a2c8eb}
+#main[data-twe-theme=gaming] .approach-line{--ray:#67d6ff;--track:#365574}
+.approach-line::before,.approach-line::after{content:"";position:absolute;left:5px;top:0;width:2px;border-radius:4px;pointer-events:none}
+.approach-line::before{height:100%;background:var(--track)}
+#main .approach-line h3{position:relative;margin-bottom:.4rem}
+.approach-line h3::before{content:"";position:absolute;top:.625em;left:calc(6px - clamp(1.15rem,2vw,1.7rem));transform:translate(-50%,-50%);width:8px;height:8px;border-radius:50%;background:var(--ray);box-shadow:0 0 0 3px var(--paper),0 0 10px var(--ray)}
+#main .approach-line p:last-child{margin-bottom:0}
+@media(prefers-reduced-motion:no-preference){
+.approach-line::after{height:20%;width:3px;background:linear-gradient(transparent,var(--ray) 70%,#fff 84%,var(--ray) 90%,transparent);filter:drop-shadow(0 0 3px var(--ray)) drop-shadow(0 0 7px #34bbff);animation:traceSteps 5s linear infinite}
+@keyframes traceSteps{0%{transform:translateY(0);opacity:0}6%,80%{opacity:1}90%,100%{transform:translateY(400%);opacity:0}}}
+#main .money-rule{margin:1.7rem 0 0;padding:clamp(1rem,3vw,2.2rem);border-radius:15px;border:1px solid #aec9ed;border-left:5px solid #2166c7;color:#162954;background:linear-gradient(115deg,#e5f5ff,#f1edff);box-shadow:0 8px 26px #12469d13}
+#main .money-rule .tag{color:#1956aa}
+#main[data-twe-theme=gaming] .money-rule{color:#f3faff;background:linear-gradient(115deg,#103348,#201e40);border-color:#395575;border-left-color:#74dcff}
+#main[data-twe-theme=gaming] .money-rule .tag{color:#83e2ff}
+#main .money-rule h3{font-size:clamp(1.35rem,2.5vw,2rem);letter-spacing:-.03em;margin-bottom:.55rem;text-wrap:balance}
+#main .money-rule p{margin:0}
+</style>
+<style>
+#main #lab [hidden]{display:none!important}
+
+
+#main .project [hidden]{display:none!important}
+.d0{--stripe:#18b389}.d1{--stripe:#ae71de}.d2{--stripe:#399fea}.d3{--stripe:#eb9633}
+#five,#choices,#meter{display:grid;gap:.7rem}
+#five{grid-template-columns:repeat(5,minmax(0,1fr));margin:1.5rem 0 1rem}
+#main #five button,#main #choices button{text-align:left;margin:0;min-width:0;background:var(--panel);padding:1rem;line-height:1.35}
+#main #five button{border-top:4px solid var(--stripe);font-size:clamp(1rem,1.7vw,1.25rem)}
+#five small{display:block;margin-bottom:.7rem;font:700 .9rem monospace;color:var(--accent)}
+#main #five button[aria-pressed=true],#main #choices button[aria-pressed=true]{background:var(--msg);box-shadow:inset 0 0 0 2px var(--accent)}
+#main #five button[aria-pressed=true] small:after{content:'✓';float:right}
+#stories article{border-left:5px solid var(--stripe)}
+#stories strong{color:inherit}
+#workshop{max-width:760px;margin:1.3rem auto 0;padding:clamp(1rem,3vw,2rem);border:1px solid var(--edge);border-radius:18px;background:var(--paper);scroll-margin-top:50px;font:1rem/1.5 system-ui}
+#meter{grid-template-columns:repeat(3,1fr);margin-bottom:1.25rem}
+#meter span{height:6px;background:var(--edge);border-radius:9px}
+#meter .current{background:var(--accent)}
+#meter .done{background:#19b590}
+#main #choices button:before{content:'○ ';color:var(--accent)}
+#main #choices button[aria-pressed=true]:before{content:'✓ '}
+#response,#recap{margin:1rem 0;background:var(--panel);border-radius:12px;padding:1rem;border-left:4px solid var(--accent)}
+#main #response p:last-child,#main #recap p:last-child{margin-bottom:0}
+.bar,.resources,#legend{display:flex;flex-wrap:wrap;align-items:center;gap:.7rem}
+#main .bar button{margin:0}
+#main .bar #next{margin-left:auto;background:var(--accent);color:var(--paper)!important}
+#ranks{display:flex;gap:clamp(2px,.5vw,7px);height:54px;margin:1.2rem 0}
+#ranks span{flex:1;background:var(--stripe);border-radius:3px}
+#legend,#allRanks{font:550 1rem/1.5 system-ui}
+#legend span,#allRanks li{border-left:4px solid var(--stripe);padding-left:.55rem}
+#allRanks{margin:1.4rem 0;background:var(--panel);border-radius:12px;padding:0 1rem}
+#allRanks summary{padding:1rem 0;cursor:pointer;font-weight:700}
+#allRanks ol{columns:3;padding:0 0 1rem;list-style:decimal inside}
+#allRanks li{break-inside:avoid;margin-bottom:.75rem}
+#allRanks small{display:block;font-size:.85rem;font-weight:400}
+.resources{justify-content:space-between}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){#five button,#choices button{transition:transform .2s ease}#five button:hover,#choices button:hover{transform:translateY(-4px)}}
+@media(prefers-reduced-motion:no-preference){#stories article:not([hidden]),#finish:not([hidden]){animation:revealTheme .35s ease-out}@keyframes revealTheme{from{opacity:.4;transform:translateY(5px)}}}
+@media(max-width:920px){#main #five button{padding:.7rem}#allRanks ol{columns:2}}
+@media(max-width:740px){#five{grid-template-columns:repeat(2,minmax(0,1fr))}#five button:last-child{grid-column:1/-1}#five small{margin-bottom:.3rem}}
+@media(max-width:530px){#allRanks ol{columns:1}#main .bar button{width:100%}#main #five button{font-size:1rem}#main #choices button{padding:.8rem}}
+</style></head>
 	<body class="is-preload">
 
-		<!-- Wrapper -->
-			<div id="wrapper">
 
-				<!-- Header -->
-					<header id="header">
-						<a href="index.html" class="logo">Leadership & Strengths</a>
+  <div id="wrapper" class="fade-in">
+
+  
+<!-- =========================================================
+     TECH WITH ERIKA - PROFESSIONAL CYBER HERO
+========================================================== -->
+
+
+
+<section id="professional-hero">
+  <canvas id="portfolio-matrix" aria-hidden="true"></canvas>
+
+  <div class="professional-hero-content">
+
+    <div class="portfolio-status-bar">
+      <span class="portfolio-status-dot" aria-hidden="true"></span>
+      <span class="portfolio-status-text">PORTFOLIO ONLINE</span>
+      <span class="portfolio-clock" id="portfolio-clock">LOCAL TIME LOADING</span>
+    </div>
+
+    <div class="professional-eyebrow">
+      CLIFTONSTRENGTHS // TEAMWORK
+    </div>
+
+    <h1><span class="twe-tv-name"><span class="twe-crt-title" data-text="Erika Hernandez">Erika Hernandez</span></span></h1>
+
+<div class="professional-title">What it’s like to work with me</div>
+<p class="professional-description">I’m usually the person asking two questions: “What have we tried?” and “Who needs our help first?” My CliftonStrengths results helped me understand why I ask both.</p>
+<div class="professional-actions"><a class="hero-primary" href="#themes">Meet my top five</a><a class="hero-secure" href="#lab">Compare our approaches</a></div>
+</div></section>
+<script>
+  function updatePortfolioClock() {
+    const clock = document.getElementById("portfolio-clock");
+    if (!clock) return;
+
+    const now = new Date();
+
+    const formatter = new Intl.DateTimeFormat("en-US", {
+      weekday: "long",
+      year: "numeric",
+      month: "long",
+      day: "numeric",
+      hour: "numeric",
+      minute: "2-digit",
+      second: "2-digit",
+      timeZoneName: "short",
+      hour12: true
+    });
+
+    clock.textContent = formatter.format(now);
+  }
+
+  updatePortfolioClock();
+  setInterval(updatePortfolioClock, 1000);
+</script>
+
+<script>
+  (function () {
+    const canvas = document.getElementById("portfolio-matrix");
+    const hero = document.getElementById("professional-hero");
+
+    if (!canvas || !hero) return;
+
+    const ctx = canvas.getContext("2d"); if(!ctx) return;
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    let width;
+    let height;
+    let columns;
+    let drops;
+
+    const fontSize = 16;
+    const characters = "01ABCDEF<>[]{}:/\|$#@+-";
+
+    function resizeMatrix() {
+      width = canvas.width = hero.offsetWidth;
+      height = canvas.height = hero.offsetHeight;
+      columns = Math.floor(width / fontSize);
+
+      drops = new Array(columns)
+        .fill(1)
+        .map(function () {
+          return Math.floor(Math.random() * (height / fontSize));
+        });
+    }
+
+    function drawMatrix() {
+      ctx.fillStyle = "rgba(8,10,15,0.075)";
+      ctx.fillRect(0, 0, width, height);
+
+      ctx.fillStyle = "#70ff9d";
+      ctx.font = fontSize + "px Courier New";
+
+      for (let i = 0; i < drops.length; i++) {
+        const character = characters[
+          Math.floor(Math.random() * characters.length)
+        ];
+
+        ctx.fillText(
+          character,
+          i * fontSize,
+          drops[i] * fontSize
+        );
+
+        if (
+          drops[i] * fontSize > height &&
+          Math.random() > 0.975
+        ) {
+          drops[i] = 0;
+        }
+
+        drops[i]++;
+      }
+    }
+
+    resizeMatrix();
+    window.addEventListener("resize", resizeMatrix);
+
+    if (reducedMotion) {
+      drawMatrix();
+    } else {
+      setInterval(()=>{if(!document.hidden && hero.getBoundingClientRect().bottom>0) drawMatrix()},65);
+    }
+  })();
+</script>
+
+<!-- Header -->
+<header id="header">
+						<a href="index.html" class="logo">Strengths</a>
 					</header>
+
+
 
 <!-- Nav -->
 <nav id="nav">
@@ -54,12 +1187,13 @@
     </li>
 
     <li class="active">
-      <a href="manager.html">Strengths</a>
+      <a aria-current="page" href="manager.html">Strengths</a>
     </li>
 
   </ul>
 
   <ul class="icons">
+
     <li>
       <a href="https://www.linkedin.com/in/erika801/"
          class="icon brands fa-linkedin"
@@ -68,326 +1202,159 @@
         <span class="label">LinkedIn</span>
       </a>
     </li>
+
   </ul>
 
-</nav>
-				
+</nav>				
 				<!-- Main -->
-					<div id="main">
-
-
-<!-- Post -->
-<section class="post">
-
-	<header class="major">
-
-		<span class="date">Leadership & Management </span>
-
-		<h2>Leadership Built on Growth, Communication, and Operational Excellence</h2>
-
-		<p>
-			<span class="image left">
-				<img src="images/together.jpg" alt="Leadership and Team Collaboration" />
-			</span>
-
-			Strong leadership in technology environments requires more than technical expertise. It requires communication, adaptability, accountability, and the ability to build trust across teams and organizations. To better understand how I lead, collaborate, and support others, I completed the Gallup CliftonStrengths assessment as part of my continued leadership development.
-
-			<br><br>
-
-			This experience provided valuable insight into how I approach problem-solving, mentoring, project leadership, and operational decision-making in both IT and educational environments. The results continue to shape how I manage teams, communicate with stakeholders, support service operations, and create collaborative environments focused on growth and long-term success.
-
-			<br><br>
-
-			My leadership philosophy centers around continuous improvement, clear communication, accountability, and empowering others to succeed — whether in cybersecurity operations, infrastructure management, technical support, or higher education.
-
-		</p>
-
-	</header>
-
-	<hr />
-
-	<h2>Why CliftonStrengths Matters in Technology Leadership</h2>
-
-	<p>
-
-		In fast-moving IT and cybersecurity environments, strong leadership directly impacts operational success, team culture, and organizational growth. Understanding natural leadership strengths helps improve communication, decision-making, collaboration, and the ability to guide teams through technical and operational challenges.
-
-		<br><br>
-
-		CliftonStrengths helped me better understand how I naturally approach leadership, mentorship, strategic planning, and team development. These strengths continue to influence how I lead service operations, teach technical concepts, manage projects, and align technology initiatives with organizational goals.
-
-		<br><br>
-
-		If you'd like to explore your own strengths and leadership style, visit:
-
-		<br><br>
-
-		<a href="https://www.gallup.com/cliftonstrengths/en/home.aspx"
-		   target="_blank"
-		   rel="noopener noreferrer">
-		   Gallup CliftonStrengths
-		</a>
-
-	</p>
-
-	<hr />
-
-	<h2>My Top 5 CliftonStrengths</h2>
-
-	<ul>
-
-		<li>
-			<strong>Learner</strong> —
-			I continuously seek opportunities to improve my knowledge, technical skills, leadership abilities, and understanding of emerging technologies.
-		</li>
-
-		<li>
-			<strong>Achiever</strong> —
-			I am highly goal-oriented and driven to complete projects efficiently while maintaining strong standards, accountability, and operational consistency.
-		</li>
-
-		<li>
-			<strong>Focus</strong> —
-			I prioritize objectives clearly, stay organized under pressure, and help teams remain aligned on important goals and deliverables.
-		</li>
-
-		<li>
-			<strong>Positivity</strong> —
-			I bring encouragement, energy, and a collaborative mindset to both technical teams and classroom environments.
-		</li>
-
-		<li>
-			<strong>Futuristic</strong> —
-			I enjoy planning ahead, improving systems, exploring emerging technologies, and preparing teams and students for future opportunities and challenges.
-		</li>
-
-	</ul>
-
-	<hr />
-
-	<h2>Leadership Highlights</h2>
-
-	<div class="row">
-
-		<div class="col-6 col-12-small">
-
-			<ul>
-
-				<li>Supported IT & security operations across multi-site environments</li>
-
-				<li>Led infrastructure cleanup and operational improvement projects</li>
-
-				<li>Contributed to SOX, HIPAA, and IT compliance-related initiatives</li>
-
-				<li>Managed service desk workflows and operational support processes</li>
-
-				<li>Implemented and supported enterprise technology platforms and security tools</li>
-
-				<li>Improved operational efficiency through process optimization and documentation</li>
-
-			</ul>
-
-		</div>
-
-		<div class="col-6 col-12-small">
-
-			<ul>
-
-				<li>Designed and taught cybersecurity and IT-focused curriculum</li>
-
-				<li>Simplified technical concepts for both technical and non-technical audiences</li>
-
-				<li>Built collaborative relationships across teams, leadership, and stakeholders</li>
-
-				<li>Mentored students and technical staff in cybersecurity and infrastructure concepts</li>
-
-				<li>Combined hands-on technical experience with leadership and communication skills</li>
-
-				<li>Focused on long-term operational stability, scalability, and team success</li>
-
-			</ul>
-
-		</div>
-
-	</div>
-
-	<hr />
-
-	<h2>Leadership Philosophy</h2>
-
-	<blockquote>
-		“Strong leadership in technology is not just about solving technical problems — it’s about building trust, improving systems, supporting people, and creating environments where teams can succeed consistently.”
-	</blockquote>
-
-	<hr />
-
-	<h2>Professional Reflection</h2>
-
-	<p>
-
-		Understanding personal leadership strengths has helped me become a more effective communicator, educator, and IT professional. It has strengthened my ability to lead with clarity, adapt to fast-changing environments, and build stronger relationships across both technical and non-technical teams.
-
-		<br><br>
-
-		As John C. Maxwell states in <em>The 21 Irrefutable Laws of Leadership</em>:
-		<strong>“The more you understand yourself, the more effective you become.”</strong>
-
-		<br><br>
-
-		These insights continue to influence how I approach leadership, mentorship, project management, operational strategy, and long-term professional growth.
-
-	</p>
-
-	<!-- PDF -->
-	<iframe
-		src="images/clinton- Erika Results .pdf"
-		width="100%"
-		height="1100">
-	</iframe>
-
-</section>
-
-
-
-<hr />
-
-
-<!-- This is the quick strengths & leadership quiz section -->
-
-<section class="post">
-
-  <header class="major">
-    <h2>Quick Leadership &amp; Strengths Quiz</h2>
-    <p>
-      Take this 4-question mini quiz (inspired by CliftonStrengths &amp; 16Personalities-style traits)
-      to discover your natural leadership style in technology and team environments.
-    </p>
-  </header>
-
-  <div class="alert-demo" id="strengthsQuiz">
-
-    <h3>1. When a new project starts, what excites you most?</h3>
-    <button type="button" onclick="answerQuiz(1, 'executing')">Checking off tasks and delivering results</button>
-    <button type="button" onclick="answerQuiz(1, 'influencing')">Energizing the team and pitching the vision</button>
-    <button type="button" onclick="answerQuiz(1, 'relationship')">Making sure everyone feels supported and aligned</button>
-    <button type="button" onclick="answerQuiz(1, 'strategic')">Learning new tools and mapping out the future</button>
-
-    <br><br>
-
-    <h3>2. Under pressure, how do you naturally respond?</h3>
-    <button type="button" onclick="answerQuiz(2, 'executing')">Prioritize the list and power through the work</button>
-    <button type="button" onclick="answerQuiz(2, 'influencing')">Take charge and keep morale high</button>
-    <button type="button" onclick="answerQuiz(2, 'relationship')">Check in on the team and ease tension</button>
-    <button type="button" onclick="answerQuiz(2, 'strategic')">Step back, analyze the root cause, and adapt</button>
-
-    <br><br>
-
-    <h3>3. What role do you usually play in a group?</h3>
-    <button type="button" onclick="answerQuiz(3, 'executing')">The reliable finisher who keeps standards high</button>
-    <button type="button" onclick="answerQuiz(3, 'influencing')">The motivator who drives momentum</button>
-    <button type="button" onclick="answerQuiz(3, 'relationship')">The connector who builds trust</button>
-    <button type="button" onclick="answerQuiz(3, 'strategic')">The problem-solver who sees what's next</button>
-
-    <br><br>
-
-    <h3>4. What feels like the best compliment at work?</h3>
-    <button type="button" onclick="answerQuiz(4, 'executing')">"You always get it done right."</button>
-    <button type="button" onclick="answerQuiz(4, 'influencing')">"You really inspired the room."</button>
-    <button type="button" onclick="answerQuiz(4, 'relationship')">"You make this team better to work on."</button>
-    <button type="button" onclick="answerQuiz(4, 'strategic')">"I never thought of it that way."</button>
-
-    <br><br>
-
-    <button type="button" onclick="showQuizResult()">See My Strength Profile</button>
-    <button type="button" onclick="resetQuiz()">Reset</button>
-
-    <div id="quizResult" class="cyber-result dark">
-      Answer the 4 questions above and click <strong>See My Strength Profile</strong> to get your result.
+					<div id="main" data-twe-theme="light">
+  <div class="twe-theme-bar" role="group" aria-label="Professional profile appearance" hidden>
+    <span class="twe-theme-label">Profile mode</span>
+    <div class="twe-theme-options">
+      <button type="button" data-theme-choice="light" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>Light</button>
+      <button type="button" data-theme-choice="gaming" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/></svg>Dark</button>
     </div>
-
   </div>
+  <script>
+    (() => {
+      const profile = document.getElementById("main");
+      const bar = profile.querySelector(".twe-theme-bar");
+      const buttons = bar.querySelectorAll("[data-theme-choice]");
+      const key = "twe-professional-profile-theme";
+      function applyTheme(theme) {
+        profile.dataset.tweTheme = theme;
+        buttons.forEach(button => button.setAttribute("aria-pressed", String(button.dataset.themeChoice === theme)));
+      }
+      let saved;
+      try { saved = localStorage.getItem(key); } catch {}
+      applyTheme(saved === "gaming" ? "gaming" : "light");
+      buttons.forEach(button => button.addEventListener("click", () => {
+        const theme = button.dataset.themeChoice;
+        applyTheme(theme);
+        try { localStorage.setItem(key, theme); } catch {}
+      }));
+      bar.hidden = false;
+    })();
+  </script>
 
-</section>
 
+<section class="project" id="themes"><span class="tag">01 / My CliftonStrengths profile</span>
+<h2>My top five strengths</h2>
+<p>My report says I lead with <strong>Strategic Thinking</strong>. Learner and Futuristic show up in how I explore a problem. Achiever and Focus help me turn that thinking into action. Positivity shapes how I bring people along.</p>
+<p>Choose a strength to see where I’ve used it and what I watch for.</p>
+<div id="five" role="group" aria-label="Explore my top five strengths"><button class="d0" aria-pressed="true" aria-controls="story0"><small>01</small>Learner</button><button class="d1" aria-pressed="false" aria-controls="story1"><small>02</small>Achiever</button><button class="d1" aria-pressed="false" aria-controls="story2"><small>03</small>Focus</button><button class="d2" aria-pressed="false" aria-controls="story3"><small>04</small>Positivity</button><button class="d0" aria-pressed="false" aria-controls="story4"><small>05</small>Futuristic</button></div><div id="stories" aria-live="polite"><article class="panel d0" id="story0" ><span class="tag">Learner · Strategic Thinking</span><h3>Follow the question</h3><p>My Ph.D. research gives me a chance to compare breaches and test ideas. In my networking classes, I ask students to use Wireshark to show what happened instead of guessing.</p><p><strong>What I watch for:</strong> I set a deadline for research so the team knows when I’ll make a decision.</p></article><article class="panel d1" id="story1" hidden><span class="tag">Achiever · Executing</span><h3>Finish the rollout</h3><p>At MLPT, I rolled out endpoint management and protection for more than 400 devices. I want to know which devices still need attention and who owns the follow-up.</p><p><strong>What I watch for:</strong> I ask about workload before adding one more goal to someone’s plate.</p></article><article class="panel d1" id="story2" hidden><span class="tag">Focus · Executing</span><h3>Choose what matters first</h3><p>At MRM, I managed Jira escalations and coached technicians. When requests compete, I ask who is blocked, what can wait and whether a workaround exists.</p><p><strong>What I watch for:</strong> I revisit priorities when someone brings me new information.</p></article><article class="panel d2" id="story3" hidden><span class="tag">Positivity · Relationship Building</span><h3>Make it easier to ask for help</h3><p>I hired a technician with a teaching background. I valued his ability to explain unfamiliar tools to clinic staff and help people feel comfortable asking questions.</p><p><strong>What I watch for:</strong> I listen to what’s frustrating before offering encouragement or a solution.</p></article><article class="panel d0" id="story4" hidden><span class="tag">Futuristic · Strategic Thinking</span><h3>Plan for the next team</h3><p>Bringing 25+ clinics onto shared IT systems made me think about the next location. What could we standardize today so the next team has a smoother start?</p><p><strong>What I watch for:</strong> I pair the long-term goal with one change we can test this week.</p></article></div></section>
+<section class="project"><span class="tag">02 / Why this matters to me</span>
+<h2>It changes how I delegate.</h2>
+<div class="pair"><img src="images/together.jpg" alt="Team collaboration" loading="lazy"><div>
+<p>If I’m leading a rollout, my instinct is to investigate the tool, set a target and get moving. Someone else might notice that the front desk hasn’t had time to practice. I need that person in the conversation before we pick a launch date.</p>
+<p>CliftonStrengths gives me a way to start that conversation. I ask teammates what they enjoy, where they want more practice and what support they need. I use their answers to share responsibility without limiting anyone to one role.</p>
+<a class="paper" href="leadership.html">See how I coach my team →</a></div></div></section><section id="lab" class="project"><span class="tag">03 / Mini Check · Strengths &amp; Personality</span>
+<h2>60-second strengths &amp; style check</h2>
+<p>Answer four quick prompts inspired by CliftonStrengths domains and 16Personalities-style traits. It’s a lightweight conversation starter—not an official Gallup or MBTI assessment.</p>
+<div id="workshop">
+<div id="meter" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+<div id="case">
+<span id="step" class="tag"></span><h3 id="question" tabindex="-1"></h3>
+<div id="choices" role="group" aria-labelledby="question"></div>
+<div id="response" aria-live="polite" hidden><span class="tag">Domain &amp; style clue</span><p id="myMove"></p><span class="tag">How we pair up</span><p id="together"></p></div></div>
+<div id="finish" hidden><h3 tabindex="-1" id="endTitle">✓ Your mini profile</h3><p>Here’s a quick snapshot based on your four answers.</p><div id="recap"></div><p>My takeaway: pairing my Learner + Futuristic lens with your natural instincts usually catches blind spots early.</p></div>
+<div class="bar"><button id="back" hidden>← Back</button><button id="next" hidden>Next prompt →</button></div>
+<noscript>Enable JavaScript to take the quick strengths and style check.</noscript>
+</div></section>
 <script>
-  const quizAnswers = {};
-
-  function answerQuiz(questionNum, domain) {
-    quizAnswers[questionNum] = domain;
-    const result = document.getElementById("quizResult");
-    const answeredCount = Object.keys(quizAnswers).length;
-    result.innerHTML = `Answered ${answeredCount} of 4 questions. ${
-      answeredCount < 4 ? "Keep going!" : "Click <strong>See My Strength Profile</strong> below!"
-    }`;
-  }
-
-  function showQuizResult() {
-    const result = document.getElementById("quizResult");
-    if (Object.keys(quizAnswers).length < 4) {
-      result.innerHTML = "Please answer all 4 questions first to see your result.";
-      return;
-    }
-
-    const counts = { executing: 0, influencing: 0, relationship: 0, strategic: 0 };
-    Object.values(quizAnswers).forEach((domain) => {
-      counts[domain]++;
-    });
-
-    const topDomain = Object.keys(counts).reduce((a, b) =>
-      counts[a] >= counts[b] ? a : b
-    );
-
-    const profiles = {
-      executing: `
-        <strong>Your Top Domain: Executing</strong><br><br>
-        <strong>Similar CliftonStrengths Themes:</strong> Achiever, Focus, Responsibility, Consistency<br>
-        <strong>16Personalities-Style Vibe:</strong> Commander / Logistician energy<br><br>
-        <strong>Leadership Vibe:</strong> You turn ideas into reality. People rely on you to stay organized, maintain high standards, and get critical projects across the finish line.
-      `,
-      influencing: `
-        <strong>Your Top Domain: Influencing</strong><br><br>
-        <strong>Similar CliftonStrengths Themes:</strong> Activator, Communication, Woo, Command<br>
-        <strong>16Personalities-Style Vibe:</strong> Protagonist / Entrepreneur energy<br><br>
-        <strong>Leadership Vibe:</strong> You bring energy, clarity, and momentum. You help teams speak up, rally around a shared goal, and take action.
-      `,
-      relationship: `
-        <strong>Your Top Domain: Relationship Building</strong><br><br>
-        <strong>Similar CliftonStrengths Themes:</strong> Positivity, Empathy, Developer, Harmony<br>
-        <strong>16Personalities-Style Vibe:</strong> Consul / Advocate energy<br><br>
-        <strong>Leadership Vibe:</strong> You are the glue that holds teams together. You create trust, encourage growth, and bring out the best in the people around you.
-      `,
-      strategic: `
-        <strong>Your Top Domain: Strategic Thinking</strong><br><br>
-        <strong>Similar CliftonStrengths Themes:</strong> Learner, Futuristic, Analytical, Strategic<br>
-        <strong>16Personalities-Style Vibe:</strong> Architect / Logician energy<br><br>
-        <strong>Leadership Vibe:</strong> You absorb information quickly and see around corners. You help teams prepare for what's next, solve complex problems, and keep improving.
-      `
-    };
-
-    result.innerHTML = profiles[topDomain];
-  }
-
-  function resetQuiz() {
-    for (const key in quizAnswers) delete quizAnswers[key];
-    document.getElementById("quizResult").innerHTML =
-      "Answer the 4 questions above and click <strong>See My Strength Profile</strong> to get your result.";
-  }
+(()=>{
+const el=x=>document.getElementById(x);
+const buttons=[...el('five').children];
+buttons.forEach((b,i)=>b.onclick=()=>buttons.forEach((c,j)=>{
+ c.setAttribute('aria-pressed',i===j);el('story'+j).hidden=i!==j
+}));
+const cases=[
+['Prompt 1 of 4 · Energy','When a new project kicks off, what gives you energy first?',
+'strategic','Strategic Thinking · Architect / Logician vibe',
+[
+['Map the system and test assumptions','strategic','You’d pair naturally with my Learner + Futuristic side—we’d catch edge cases before rollout.'],
+['Ship a checklist and close open tickets','executing','You’d anchor my Achiever + Focus side—we’d keep momentum concrete and on schedule.'],
+['Check who needs context and buy-in','relationship','You’d balance my Positivity—we’d make sure clinics and staff feel ready, not rushed.'],
+['Rally stakeholders and set the pace','influencing','You’d push decisions forward when I’m still comparing options—great for launch day.']
+]],
+['Prompt 2 of 4 · Pressure','During an outage or tight deadline, what do you reach for?',
+'executing','Executing · Commander / Logistician vibe',
+[
+['A clear triage order and owner list','executing','We’d lock down the immediate blocker first so escalations stop piling up.'],
+['The logs and root-cause comparison','strategic','We’d double-check the signal before changing configs so we don’t mask the real issue.'],
+['A calm status update for people impacted','relationship','You’d keep communication steady while I trace what broke underneath.'],
+['Decisive calls to unblock the room','influencing','You’d align leadership fast while I document the follow-up steps.']
+]],
+['Prompt 3 of 4 · Teamwork','In a group review, what do people usually thank you for?',
+'relationship','Relationship Building · Consul / Advocate vibe',
+[
+['Noticing who was left out or confused','relationship','You’d spot adoption gaps I might miss when focused on architecture.'],
+['Spotting the pattern three steps ahead','strategic','We’d trade notes on long-term standards and reusable playbooks.'],
+['Following through until nothing slips','executing','You’d make sure every action item actually finishes, not just gets discussed.'],
+['Turning rough ideas into a clear pitch','influencing','You’d help translate technical work for executives and clients.']
+]],
+['Prompt 4 of 4 · Growth','Which compliment feels most accurate to you?',
+'influencing','Influencing · Protagonist / Entrepreneur vibe',
+[
+['“You made the room move with confidence.”','influencing','Great pairing for demos, workshops, and cross-team alignment.'],
+['“You figured out what nobody else saw.”','strategic','Great pairing for research, security reviews, and lab design.'],
+['“You got it across the finish line cleanly.”','executing','Great pairing for migrations, compliance prep, and rollouts.'],
+['“You made it safe to ask questions.”','relationship','Great pairing for mentoring, teaching, and onboarding.']
+]]
+];
+const profiles={
+strategic:'Strategic Thinking (Architect / Logician energy) — You like understanding how systems work and what comes next.',
+executing:'Executing (Commander / Logistician energy) — You bring standards, follow-through, and reliable completion.',
+relationship:'Relationship Building (Consul / Advocate energy) — You build trust, read the room, and help people adopt change.',
+influencing:'Influencing (Protagonist / Entrepreneur energy) — You create momentum, clarity, and shared conviction.'
+};
+let index=0;const picks=[];
+function choose(k){
+ picks[index]=k;
+ const opt=cases[index][4][k];
+ [...el('choices').children].forEach((b,i)=>b.setAttribute('aria-pressed',k===i));
+ el('response').hidden=false;el('myMove').textContent=cases[index][3];el('together').textContent=opt[2];
+ el('next').hidden=false;el('meter').children[index].className='done'
+}
+function draw(n,focus=true){
+ index=n;
+ const end=n===cases.length;
+ el('case').hidden=end;el('finish').hidden=!end;el('back').hidden=!n;
+ el('next').textContent=end?'Take it again':n===cases.length-1?'See my mini profile →':'Next prompt →';
+ el('next').hidden=!end;
+ [...el('meter').children].forEach((m,j)=>m.className=j<n?'done':j===n?'current':'');
+ if(end){
+ const counts={strategic:0,executing:0,relationship:0,influencing:0};
+ picks.forEach((k,i)=>counts[cases[i][4][k][1]]++);
+ const top=Object.keys(counts).reduce((a,b)=>counts[a]>=counts[b]?a:b);
+ const summary=document.createElement('p');summary.innerHTML='<strong>'+profiles[top]+'</strong>';
+ const lines=cases.map((c,i)=>{const p=document.createElement('p');p.textContent=c[0]+' · '+c[4][picks[i]][0];return p});
+ el('recap').replaceChildren(summary,...lines)
+ }else{
+ const [step,q,,,opts]=cases[n];el('step').textContent=step;el('question').textContent=q;el('response').hidden=true;
+ el('choices').replaceChildren(...opts.map(([label],k)=>{
+ const b=document.createElement('button');b.type='button';b.textContent=label;b.setAttribute('aria-pressed','false');b.onclick=()=>{choose(k);el('response').scrollIntoView({block:'nearest'})};return b
+ }));
+ if(picks[n]!==undefined)choose(picks[n])
+ }
+ if(focus){el(end?'endTitle':'question').focus({preventScroll:true});el('workshop').scrollIntoView({block:'start'})}
+}
+el('next').onclick=()=>{if(index===cases.length){picks.length=0;draw(0)}else draw(index+1)};
+el('back').onclick=()=>draw(index-1);draw(0,false)
+})();
 </script>
-						
 
-						
-<!-- Chatbase Chat Bubble Embed -->
+<section class="project"><span class="tag">04 / Full profile</span><h2>All 34 themes, in order</h2>
+<p>Each line represents one theme in my report, starting with Learner on the left. The colors show Gallup’s four domains. I use the ranking to reflect on what comes naturally to me, not to rule out skills I can develop.</p>
+<div id="ranks" aria-hidden="true"><span class="d0"></span><span class="d1"></span><span class="d1"></span><span class="d2"></span><span class="d0"></span><span class="d2"></span><span class="d3"></span><span class="d3"></span><span class="d3"></span><span class="d3"></span><span class="d3"></span><span class="d1"></span><span class="d1"></span><span class="d2"></span><span class="d0"></span><span class="d3"></span><span class="d1"></span><span class="d2"></span><span class="d0"></span><span class="d0"></span><span class="d2"></span><span class="d2"></span><span class="d2"></span><span class="d0"></span><span class="d0"></span><span class="d1"></span><span class="d2"></span><span class="d0"></span><span class="d1"></span><span class="d3"></span><span class="d3"></span><span class="d1"></span><span class="d1"></span><span class="d2"></span></div><div id="legend"><span class="d0">Strategic Thinking</span><span class="d1">Executing</span><span class="d2">Relationship Building</span><span class="d3">Influencing</span></div>
+<details id="allRanks"><summary>Explore my full ranking</summary><ol><li class="d0">Learner<small>Strategic Thinking</small></li><li class="d1">Achiever<small>Executing</small></li><li class="d1">Focus<small>Executing</small></li><li class="d2">Positivity<small>Relationship Building</small></li><li class="d0">Futuristic<small>Strategic Thinking</small></li><li class="d2">Relator<small>Relationship Building</small></li><li class="d3">Competition<small>Influencing</small></li><li class="d3">Activator<small>Influencing</small></li><li class="d3">Self-Assurance<small>Influencing</small></li><li class="d3">Woo<small>Influencing</small></li><li class="d3">Communication<small>Influencing</small></li><li class="d1">Responsibility<small>Executing</small></li><li class="d1">Discipline<small>Executing</small></li><li class="d2">Harmony<small>Relationship Building</small></li><li class="d0">Input<small>Strategic Thinking</small></li><li class="d3">Command<small>Influencing</small></li><li class="d1">Arranger<small>Executing</small></li><li class="d2">Connectedness<small>Relationship Building</small></li><li class="d0">Analytical<small>Strategic Thinking</small></li><li class="d0">Intellection<small>Strategic Thinking</small></li><li class="d2">Empathy<small>Relationship Building</small></li><li class="d2">Developer<small>Relationship Building</small></li><li class="d2">Includer<small>Relationship Building</small></li><li class="d0">Ideation<small>Strategic Thinking</small></li><li class="d0">Context<small>Strategic Thinking</small></li><li class="d1">Consistency<small>Executing</small></li><li class="d2">Adaptability<small>Relationship Building</small></li><li class="d0">Strategic<small>Strategic Thinking</small></li><li class="d1">Restorative<small>Executing</small></li><li class="d3">Significance<small>Influencing</small></li><li class="d3">Maximizer<small>Influencing</small></li><li class="d1">Deliberative<small>Executing</small></li><li class="d1">Belief<small>Executing</small></li><li class="d2">Individualization<small>Relationship Building</small></li></ol></details>
+<div class="resources"><a class="paper" href="images/clinton-%20Erika%20Results%20.pdf" target="_blank" rel="noopener">Open my original report (PDF) ↗</a><a class="paper" href="https://www.gallup.com/cliftonstrengths/en/253736/cliftonstrengths-domains.aspx">Gallup’s guide to the four domains ↗</a></div></section><!-- Chatbase Chat Bubble Embed -->
 <script>
 (function(){if(!window.chatbase||window.chatbase("getState")!=="initialized"){window.chatbase=(...arguments)=>{if(!window.chatbase.q){window.chatbase.q=[]}window.chatbase.q.push(arguments)};window.chatbase=new Proxy(window.chatbase,{get(target,prop){if(prop==="q"){return target.q}return(...args)=>target(prop,...args)}})}const onLoad=function(){const script=document.createElement("script");script.src="https://www.chatbase.co/embed.min.js";script.id="iMbCDAlvqlZg0IMqmuEpO";script.domain="www.chatbase.co";document.body.appendChild(script)};if(document.readyState==="complete"){onLoad()}else{window.addEventListener("load",onLoad)}})();
 </script>
 
-</body>
-							</section>
-
-<!-- Pagination -->
 <footer>
-
-  <div class="pagination">
+  <div class="pagination" role="navigation" aria-label="Portfolio pages">
 
     <a href="index.html" class="page">1</a>
 
@@ -401,30 +1368,15 @@
 
     <a href="leadership.html" class="page">6</a>
 
-    <span class="page active">7</span>
+    <span class="page active" aria-current="page">7</span>
 
   </div>
-
 </footer>
 
-</div>	
+</div>						
 
-
-	<!-- Footer -->
-	<footer id="footer">
-		<!--<section>
-			<iframe src="https://docs.google.com/forms/d/e/1FAIpQLSevOb3cIJNxduXE9-MzLzr_JZX-icOoTrLjtWJutdI7TGEevw/viewform?embedded=true" width="640" height="645" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
-
-
-
-
-
-<!-- This is where the banner is going to be placed at --> 
-
-
-
-
-  <section class="tech-ticker-wrap">
+				<!-- Footer -->
+					<footer id="footer"><section class="tech-ticker-wrap">
     <h3>Tools I’ve Worked With</h3>
 
     <div class="tech-ticker" aria-label="Technology ticker">
@@ -450,23 +1402,21 @@
 
       </div>
     </div>
-  </section>
-
-		
-		
-		</section> 
-		<section class="split contact">
+  </section><section class="split contact">
 			<section class="alt">
 			  <h3>Lives In</h3>
 			  <p>Salt Lake City, Utah<br /></p>
 			</section>
 			<section>
-  <h3>Email</h3>
-  <p>
-<a href="mailto:techwitherika@gmail.com?subject=Website%20Inquiry%20-%20Tech%20with%20Erika&body=Hi%20Erika,%0D%0A%0D%0AMy%20name%20is:%0D%0AReason%20for%20reaching%20out:%0D%0AHow%20to%20reach%20me:%0D%0A">
+ <h3>Email</h3>
+<p>
+  <a href="mailto:techwitherika@gmail.com?subject=Website%20Inquiry%20-%20Tech%20with%20Erika&body=Hi%20Erika,%0D%0A%0D%0AMy%20name%20is:%0D%0AReason%20for%20reaching%20out:%0D%0AHow%20to%20reach%20me:%0D%0A">
 Email me
 </a>
-  </p>
+
+
+</p>
+
 </section>
 
 			<section>
@@ -474,20 +1424,19 @@ Email me
 			  <ul class="icons alt">
 				<li><a href="https://www.linkedin.com/in/erika801/" class="icon brands fa-linkedin"><span class="label">Linkedin</span></a></li>
 				<!-- <li><a href="https://github.com/dez8" class="icon brands fa-github"><span class="label">GitHub</span></a></li> -->
-				<li><a href="https://www.instagram.com/start_securing/" class="icon brands fa-instagram" target="_blank" rel="noopener noreferrer"><span class="label">Instagram</span></a></li>
+				  <li><a href="https://www.instagram.com/start_securing/" class="icon brands fa-instagram" target="_blank" rel="noopener noreferrer"><span class="label">Instagram</span></a></li>
 			  </ul>
-			</section>
-		  </section>
-		  
-	</footer>
 
-<!-- Copyright -->
-	<div id="copyright">
-		<ul><li>&copy; Hernandez</li><li>Portfolio Site </li></ul>
-	</div>
+			</section></section></footer>
 
-</div>
+				<!-- Copyright -->
+					<div id="copyright">
+						<ul><li>&copy; Hernandez</li><li>Portfolio Site  </li></ul>
+					</div>
 
+				</div>
+	
+	
 		<!-- Scripts -->
 			<script src="assets/js/jquery.min.js"></script>
 			<script src="assets/js/jquery.scrollex.min.js"></script>
@@ -497,8 +1446,6 @@ Email me
 			<script src="assets/js/util.js"></script>
 			<script src="assets/js/main.js"></script>
 
+		
 	</body>
 </html>
-```[cite: 2]
-
-```
