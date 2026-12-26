@@ -927,9 +927,9 @@
  #main #lesson{font-size:clamp(1.4rem,7.7vw,2.9rem)}
  #main .project .phone{width:100%}
  #main .project #scene .genBtns{display:grid;grid-template-columns:1fr 1.2fr 1fr}
- #main .project #scene .genBtns button{font-size:14px}
+ #main #scene .genBtns button{font-size:14px}
  #main .project #types{grid-template-columns:1fr 1.4fr .65fr}
- #main .project #types button{font-size:clamp(12px,3.5vw,16px);padding:.2rem .05rem}
+ #main #scene #types button{font-size:clamp(12px,3.5vw,16px);padding:.2rem .05rem}
  #main .project #toggles{gap:0}
  #main #scene #toggles button{font-size:14px;gap:.35rem}
  #main .project .habit summary{line-height:1.35}
@@ -1248,19 +1248,21 @@
 <div class="pair"><img src="images/together.jpg" alt="Team collaboration" loading="lazy"><div>
 <p>If I’m leading a rollout, my instinct is to investigate the tool, set a target and get moving. Someone else might notice that the front desk hasn’t had time to practice. I need that person in the conversation before we pick a launch date.</p>
 <p>CliftonStrengths gives me a way to start that conversation. I ask teammates what they enjoy, where they want more practice and what support they need. I use their answers to share responsibility without limiting anyone to one role.</p>
-<a class="paper" href="leadership.html">See how I coach my team →</a></div></div></section><section id="lab" class="project"><span class="tag">03 / Mini Check · Strengths &amp; Personality</span>
-<h2>60-second strengths &amp; style check</h2>
-<p>Answer four quick prompts inspired by CliftonStrengths domains and 16Personalities-style traits. It’s a lightweight conversation starter—not an official Gallup or MBTI assessment.</p>
+<a class="paper" href="leadership.html">See how I coach my team →</a></div></div></section><section id="lab" class="project"><span class="tag">03 / Interactive · 60-second quiz</span>
+<h2>What do you bring to a team?</h2>
+<p>Choose the answer that feels more like you, even if both fit. After 10 quick choices, see which of my five strengths you relate to most and how we might work together.</p>
 <div id="workshop">
-<div id="meter" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+<div id="meter" style="grid-template-columns:repeat(10,1fr);gap:5px" aria-hidden="true"></div>
 <div id="case">
-<span id="step" class="tag"></span><h3 id="question" tabindex="-1"></h3>
+<span id="step" class="tag"></span><h3 id="question" tabindex="-1" style="scroll-margin-top:100px"></h3>
 <div id="choices" role="group" aria-labelledby="question"></div>
-<div id="response" aria-live="polite" hidden><span class="tag">Domain &amp; style clue</span><p id="myMove"></p><span class="tag">How we pair up</span><p id="together"></p></div></div>
-<div id="finish" hidden><h3 tabindex="-1" id="endTitle">✓ Your mini profile</h3><p>Here’s a quick snapshot based on your four answers.</p><div id="recap"></div><p>My takeaway: pairing my Learner + Futuristic lens with your natural instincts usually catches blind spots early.</p></div>
-<div class="bar"><button id="back" hidden>← Back</button><button id="next" hidden>Next prompt →</button></div>
-<noscript>Enable JavaScript to take the quick strengths and style check.</noscript>
-</div></section>
+</div>
+<div id="finish" hidden><span class="tag">✓ Your work style</span><h3 tabindex="-1" id="endTitle" style="scroll-margin-top:100px"></h3><div id="recap"></div>
+<details><summary>See all five scores</summary><p>Each theme appeared four times. These counts show how often you chose it.</p><div id="scores"></div></details></div>
+<div class="bar" style="margin-top:1rem"><button id="back" hidden>← Back</button><button id="next" hidden>Try again ↻</button></div>
+<noscript>Enable JavaScript to take the quiz.</noscript>
+</div>
+<p style="font-size:.94rem;margin:1rem auto;max-width:760px">I created this activity for reflection. It’s separate from Gallup’s official CliftonStrengths assessment. Your answers stay in this tab.</p></section>
 <script>
 (()=>{
 const el=x=>document.getElementById(x);
@@ -1268,79 +1270,62 @@ const buttons=[...el('five').children];
 buttons.forEach((b,i)=>b.onclick=()=>buttons.forEach((c,j)=>{
  c.setAttribute('aria-pressed',i===j);el('story'+j).hidden=i!==j
 }));
-const cases=[
-['Prompt 1 of 4 · Energy','When a new project kicks off, what gives you energy first?',
-'strategic','Strategic Thinking · Architect / Logician vibe',
-[
-['Map the system and test assumptions','strategic','You’d pair naturally with my Learner + Futuristic side—we’d catch edge cases before rollout.'],
-['Ship a checklist and close open tickets','executing','You’d anchor my Achiever + Focus side—we’d keep momentum concrete and on schedule.'],
-['Check who needs context and buy-in','relationship','You’d balance my Positivity—we’d make sure clinics and staff feel ready, not rushed.'],
-['Rally stakeholders and set the pace','influencing','You’d push decisions forward when I’m still comparing options—great for launch day.']
-]],
-['Prompt 2 of 4 · Pressure','During an outage or tight deadline, what do you reach for?',
-'executing','Executing · Commander / Logistician vibe',
-[
-['A clear triage order and owner list','executing','We’d lock down the immediate blocker first so escalations stop piling up.'],
-['The logs and root-cause comparison','strategic','We’d double-check the signal before changing configs so we don’t mask the real issue.'],
-['A calm status update for people impacted','relationship','You’d keep communication steady while I trace what broke underneath.'],
-['Decisive calls to unblock the room','influencing','You’d align leadership fast while I document the follow-up steps.']
-]],
-['Prompt 3 of 4 · Teamwork','In a group review, what do people usually thank you for?',
-'relationship','Relationship Building · Consul / Advocate vibe',
-[
-['Noticing who was left out or confused','relationship','You’d spot adoption gaps I might miss when focused on architecture.'],
-['Spotting the pattern three steps ahead','strategic','We’d trade notes on long-term standards and reusable playbooks.'],
-['Following through until nothing slips','executing','You’d make sure every action item actually finishes, not just gets discussed.'],
-['Turning rough ideas into a clear pitch','influencing','You’d help translate technical work for executives and clients.']
-]],
-['Prompt 4 of 4 · Growth','Which compliment feels most accurate to you?',
-'influencing','Influencing · Protagonist / Entrepreneur vibe',
-[
-['“You made the room move with confidence.”','influencing','Great pairing for demos, workshops, and cross-team alignment.'],
-['“You figured out what nobody else saw.”','strategic','Great pairing for research, security reviews, and lab design.'],
-['“You got it across the finish line cleanly.”','executing','Great pairing for migrations, compliance prep, and rollouts.'],
-['“You made it safe to ask questions.”','relationship','Great pairing for mentoring, teaching, and onboarding.']
-]]
+// Each pair meets once. Each theme appears twice on either side.
+const styles=[
+ ['Learner','The Explorer','You like to understand how things work.','Learner is my #1. I’d ask you to test a new tool with me and teach the team one trick we discovered.'],
+ ['Achiever','The Finisher','You like turning plans into visible progress.','Achiever is my #2. I’d work with you to get a pilot running and agree on what counts as done.'],
+ ['Focus','The Navigator','You help a team decide what deserves attention first.','Focus is my #3. I’d ask you to help me pick one priority and tell the team what can wait.'],
+ ['Positivity','The Encourager','You notice when people need a boost.','Positivity is my #4. I’d team up with you to make it easier for a new colleague to ask for help.'],
+ ['Futuristic','The Visionary','You picture what could work better down the road.','Futuristic is my #5. I’d sketch the next version with you, then choose one idea we could test today.']
 ];
-const profiles={
-strategic:'Strategic Thinking (Architect / Logician energy) — You like understanding how systems work and what comes next.',
-executing:'Executing (Commander / Logistician energy) — You bring standards, follow-through, and reliable completion.',
-relationship:'Relationship Building (Consul / Advocate energy) — You build trust, read the room, and help people adopt change.',
-influencing:'Influencing (Protagonist / Entrepreneur energy) — You create momentum, clarity, and shared conviction.'
-};
-let index=0;const picks=[];
-function choose(k){
- picks[index]=k;
- const opt=cases[index][4][k];
- [...el('choices').children].forEach((b,i)=>b.setAttribute('aria-pressed',k===i));
- el('response').hidden=false;el('myMove').textContent=cases[index][3];el('together').textContent=opt[2];
- el('next').hidden=false;el('meter').children[index].className='done'
-}
-function draw(n,focus=true){
- index=n;
- const end=n===cases.length;
- el('case').hidden=end;el('finish').hidden=!end;el('back').hidden=!n;
- el('next').textContent=end?'Take it again':n===cases.length-1?'See my mini profile →':'Next prompt →';
- el('next').hidden=!end;
- [...el('meter').children].forEach((m,j)=>m.className=j<n?'done':j===n?'current':'');
- if(end){
- const counts={strategic:0,executing:0,relationship:0,influencing:0};
- picks.forEach((k,i)=>counts[cases[i][4][k][1]]++);
- const top=Object.keys(counts).reduce((a,b)=>counts[a]>=counts[b]?a:b);
- const summary=document.createElement('p');summary.innerHTML='<strong>'+profiles[top]+'</strong>';
- const lines=cases.map((c,i)=>{const p=document.createElement('p');p.textContent=c[0]+' · '+c[4][picks[i]][0];return p});
- el('recap').replaceChildren(summary,...lines)
+const pairs=[
+ ['You get an hour with a new tool. What sounds more fun?',0,'Explore a feature I’ve never tried.',1,'Finish a small project with it.'],
+ ['A meeting stalls. What’s your instinct?',2,'Name the one decision we need today.',3,'Point out where we already agree.'],
+ ['Your team is planning a new office. What draws you in?',4,'Picture how the space could work in five years.',0,'Find out what other teams learned from their moves.'],
+ ['Your to-do list is long. What feels more satisfying?',1,'Clear several quick tasks.',2,'Block time for the biggest priority.'],
+ ['You’re leading phishing awareness training. What would you enjoy more?',3,'Help someone feel comfortable reporting a mistake.',4,'Imagine how the training could evolve as scams change.'],
+ ['A project gets complicated. Where do you start?',0,'Dig into the part I understand least.',2,'Decide what’s essential for the next deadline.'],
+ ['A teammate is losing steam. How do you help?',3,'Show them how far they’ve come.',0,'Learn a tricky step alongside them.'],
+ ['You have a little extra budget. Which pitch would you make?',4,'Build a prototype for a future service.',1,'Get a nearly finished upgrade across the line.'],
+ ['A new teammate joins. What do you do first?',1,'Help them finish their first task.',3,'Introduce them to people who’ll make them feel welcome.'],
+ ['You’re closing a planning session. What do you want people to remember?',2,'The single most important next step.',4,'What success could look like a year from now.']
+];
+let index=0;
+const answers=[];
+function draw(move=true){
+ const done=index===pairs.length;
+ el('case').hidden=done;el('finish').hidden=!done;
+ el('back').hidden=!index;el('next').hidden=!done;
+ el('meter').innerHTML=pairs.map((_,i)=>'<span class="'+(i<index?'done':i===index?'current':'')+'"></span>').join('');
+ if(!done){
+  const row=pairs[index];
+  el('step').textContent='Choice '+(index+1)+' of '+pairs.length;
+  el('question').textContent=row[0];
+  el('question').setAttribute('aria-label',el('step').textContent+'. '+row[0]);
+  el('choices').replaceChildren(...[1,3].map(n=>{
+   const b=document.createElement('button');
+   b.textContent=row[n+1];b.setAttribute('aria-pressed',answers[index]===row[n]);
+   b.onclick=e=>{if(e.detail>1)return;answers[index++]=row[n];draw()};
+   return b;
+  }));
  }else{
- const [step,q,,,opts]=cases[n];el('step').textContent=step;el('question').textContent=q;el('response').hidden=true;
- el('choices').replaceChildren(...opts.map(([label],k)=>{
- const b=document.createElement('button');b.type='button';b.textContent=label;b.setAttribute('aria-pressed','false');b.onclick=()=>{choose(k);el('response').scrollIntoView({block:'nearest'})};return b
- }));
- if(picks[n]!==undefined)choose(picks[n])
+  const sorted=styles.map((a,i)=>[...a,answers.filter(v=>v===i).length]).sort((a,b)=>b[4]-a[4]);
+  const top=sorted.filter(a=>a[4]===sorted[0][4]);
+  const even=top.length===5;
+  el('endTitle').textContent=even?'The All-Rounder':top.length===1?top[0][1]:'Your blend: '+top.map(a=>a[0]).join(' + ');
+  el('recap').innerHTML=even?'<p>You chose each theme twice. I’d ask which part of our next project you want to own, then we could divide the rest around the team’s strengths.</p>':top.map(([name,title,trait,match])=>'<p><strong>'+name+'</strong> · '+trait+'</p><p>'+match+'</p>').join('');
+  el('scores').innerHTML=sorted.map(([name,,,,count])=>'<div style="display:flex;gap:.6rem;align-items:center;margin:.65rem 0"><strong>'+name+'</strong><span style="flex:1;background:var(--edge);border-radius:6px"><span style="display:block;background:var(--accent);height:8px;border-radius:6px;width:'+count*25+'%"></span></span>'+count+'/4</div>').join('');
+  el('scores').parentElement.open=false;
  }
- if(focus){el(end?'endTitle':'question').focus({preventScroll:true});el('workshop').scrollIntoView({block:'start'})}
+ if(move){
+  el(done?'endTitle':'question').focus({preventScroll:true});
+  const rect=el('workshop').getBoundingClientRect();
+  if(rect.top<0||rect.bottom>innerHeight)el('workshop').scrollIntoView({block:'start'});
+ }
 }
-el('next').onclick=()=>{if(index===cases.length){picks.length=0;draw(0)}else draw(index+1)};
-el('back').onclick=()=>draw(index-1);draw(0,false)
+el('back').onclick=()=>{if(index){index--;draw()}};
+el('next').onclick=()=>{answers.length=0;index=0;draw()};
+draw(false);
 })();
 </script>
 
