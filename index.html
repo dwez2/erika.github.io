@@ -1323,201 +1323,281 @@
 <!----------------------------- Interactive Executive Risk, AI Governance & Research Lab ---------------- -->
 
 <style id="twe-governance-lab-styles">
-  .twe-lab-section {
+  #main .twe-lab-section {
     --lab-accent: #2c6fe8;
-    --lab-surface: #f3f6fb;
+    --lab-accent-soft: rgba(44, 111, 232, 0.14);
+    --lab-surface: #f4f7fb;
     --lab-card: #ffffff;
-    --lab-border: #cfd8e6;
-    --lab-muted: #4b5b73;
+    --lab-border: #d4dde9;
+    --lab-text: #182334;
+    --lab-muted: #52627a;
     --lab-ok: #0e8a6b;
     --lab-warn: #b4690e;
-    --lab-console-bg: #0c1322;
-    --lab-console-fg: #dff7ee;
+    --lab-console-bg: #0a111f;
+    --lab-console-fg: #c9f7e8;
+    padding: clamp(1.5rem, 3.5vw, 2.75rem);
   }
   #main[data-twe-theme="gaming"] .twe-lab-section {
     --lab-accent: #82ffe0;
-    --lab-surface: #121c33;
-    --lab-card: #16233d;
-    --lab-border: #3c5079;
-    --lab-muted: #b6c6e3;
+    --lab-accent-soft: rgba(130, 255, 224, 0.14);
+    --lab-surface: #10192d;
+    --lab-card: #16223b;
+    --lab-border: #3a4f78;
+    --lab-text: #eaf1ff;
+    --lab-muted: #a9bbd9;
     --lab-ok: #70ff9d;
     --lab-warn: #ffd28d;
-    --lab-console-bg: #080d18;
-    --lab-console-fg: #a8ffec;
+    --lab-console-bg: #070c16;
+    --lab-console-fg: #9effe6;
   }
-  .twe-lab-shell {
+  #main .twe-lab-section .twe-lab-shell {
     background: var(--lab-surface);
     border: 1px solid var(--lab-border);
     border-top: 4px solid var(--lab-accent);
     border-radius: 14px;
-    padding: clamp(1rem, 2.6vw, 1.85rem);
+    padding: clamp(1rem, 2.5vw, 1.75rem);
+    color: var(--lab-text);
   }
-  .twe-lens-bar {
+  #main .twe-lab-section .twe-lens-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 1.15rem;
+  }
+  #main .twe-lab-section .twe-lens-tabs {
     display: flex;
     flex-wrap: wrap;
     gap: 0.5rem;
-    align-items: center;
-    justify-content: space-between;
-    margin-bottom: 1.25rem;
   }
-  .twe-lens-tabs {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.45rem;
+  #main .twe-lab-section button {
+    appearance: none;
+    -webkit-appearance: none;
+    font-family: "Source Sans Pro", system-ui, -apple-system, sans-serif;
+    text-transform: none !important;
+    letter-spacing: 0.01em !important;
+    box-shadow: none !important;
+    height: auto !important;
+    line-height: 1.35 !important;
+    margin: 0 !important;
+    cursor: pointer;
+    transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease;
   }
-  #main .twe-lab-section button.twe-lens-btn,
-  #main .twe-lab-section button.twe-sim-btn,
-  #main .twe-lab-section button.twe-action-btn {
+  #main .twe-lab-section .twe-lens-btn {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    gap: 0.4rem;
-    min-height: 44px;
-    height: auto;
-    line-height: 1.25;
-    padding: 0.55rem 0.95rem;
+    min-height: 40px;
+    padding: 0.45rem 1rem;
     border-radius: 999px;
-    font-size: 0.82rem;
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
-    box-shadow: none;
+    border: 1px solid var(--lab-border) !important;
+    background: var(--lab-card) !important;
+    color: var(--lab-text) !important;
+    font-size: 0.85rem !important;
+    font-weight: 700 !important;
   }
-  #main .twe-lab-section button.twe-lens-btn[aria-pressed="true"] {
-    background: var(--lab-accent);
-    color: #0b1320 !important;
-    border-color: var(--lab-accent);
-    font-weight: 700;
+  #main .twe-lab-section .twe-lens-btn[aria-pressed="true"] {
+    background: var(--lab-accent) !important;
+    border-color: var(--lab-accent) !important;
+    color: #08111d !important;
   }
-  .twe-kpi-strip {
+  #main .twe-lab-section .twe-sim-badge {
+    font-family: "Courier New", Courier, monospace;
+    font-size: 0.76rem;
+    color: var(--lab-muted);
+  }
+  #main .twe-lab-section .twe-kpi-strip {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 0.75rem;
     margin-bottom: 1.25rem;
   }
-  .twe-kpi-tile {
+  #main .twe-lab-section .twe-kpi-tile {
     background: var(--lab-card);
     border: 1px solid var(--lab-border);
     border-radius: 10px;
-    padding: 0.85rem 0.95rem;
+    padding: 0.85rem 1rem;
+    text-align: left;
   }
-  .twe-kpi-label {
+  #main .twe-lab-section .twe-kpi-label {
     display: block;
-    font: 700 0.68rem/1.3 "Courier New", Courier, monospace;
+    font-family: "Courier New", Courier, monospace;
+    font-size: 0.68rem;
     letter-spacing: 0.08em;
     text-transform: uppercase;
     color: var(--lab-muted);
-    margin-bottom: 0.3rem;
+    margin-bottom: 0.25rem;
   }
-  .twe-kpi-val {
+  #main .twe-lab-section .twe-kpi-val {
     display: block;
     font-size: 1.15rem;
     font-weight: 700;
+    color: var(--lab-text);
     margin-bottom: 0.2rem;
   }
-  .twe-kpi-sub {
+  #main .twe-lab-section .twe-kpi-sub {
+    display: block;
     font-size: 0.78rem;
-    color: var(--lab-ok);
     font-weight: 600;
+    color: var(--lab-ok);
   }
-  .twe-kpi-sub.warn { color: var(--lab-warn); }
-  .twe-lab-grid {
+  #main .twe-lab-section .twe-kpi-sub.warn {
+    color: var(--lab-warn);
+  }
+  #main .twe-lab-section .twe-lab-grid {
     display: grid;
-    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
     gap: 1rem;
-    align-items: start;
+    align-items: stretch;
   }
-  .twe-panel-box {
+  #main .twe-lab-section .twe-panel-box {
+    display: flex;
+    flex-direction: column;
     background: var(--lab-card);
     border: 1px solid var(--lab-border);
     border-radius: 12px;
-    padding: 1rem 1.15rem;
+    padding: 1.1rem 1.2rem;
+    text-align: left;
   }
-  .twe-panel-box h3 {
-    margin: 0 0 0.45rem;
+  #main .twe-lab-section .twe-panel-box h3 {
+    margin: 0 0 0.35rem;
     font-size: 1rem;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
   }
-  .twe-node-map {
+  #main .twe-lab-section .twe-panel-lead {
+    margin: 0 0 0.8rem;
+    font-size: 0.9rem;
+    line-height: 1.45;
+    color: var(--lab-muted);
+  }
+  #main .twe-lab-section .twe-node-map {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 0.6rem;
-    margin: 0.85rem 0;
+    margin-bottom: 0.85rem;
   }
-  #main .twe-lab-section button.twe-node-btn {
+  #main .twe-lab-section .twe-node-btn {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    text-align: left;
-    height: auto;
-    min-height: 64px;
-    line-height: 1.3;
-    padding: 0.65rem 0.8rem;
+    justify-content: center;
+    min-height: 68px;
+    padding: 0.7rem 0.85rem;
     border-radius: 10px;
-    text-transform: none;
-    letter-spacing: 0;
-    box-shadow: none;
+    border: 1px solid var(--lab-border) !important;
+    background: var(--lab-surface) !important;
+    color: var(--lab-text) !important;
+    font-size: 0.92rem !important;
+    font-weight: 700 !important;
+    text-align: left;
   }
-  #main .twe-lab-section button.twe-node-btn[aria-pressed="true"] {
-    border-color: var(--lab-accent);
-    box-shadow: inset 0 0 0 2px var(--lab-accent);
+  #main .twe-lab-section .twe-node-btn[aria-pressed="true"] {
+    background: var(--lab-accent-soft) !important;
+    border-color: var(--lab-accent) !important;
   }
-  .twe-node-tag {
-    font: 700 0.68rem/1.2 monospace;
+  #main .twe-lab-section .twe-node-tag {
+    font-family: "Courier New", Courier, monospace;
+    font-size: 0.68rem;
     color: var(--lab-accent);
     margin-bottom: 0.2rem;
+    text-transform: uppercase;
   }
-  .twe-inspector {
-    margin-top: 0.65rem;
-    padding: 0.8rem 0.95rem;
+  #main .twe-lab-section .twe-inspector {
+    margin-top: auto;
+    padding: 0.85rem 1rem;
     border-radius: 10px;
     background: var(--lab-surface);
     border-left: 3px solid var(--lab-accent);
     font-size: 0.9rem;
-    line-height: 1.5;
+    line-height: 1.55;
+    color: var(--lab-text);
   }
-  .twe-sim-choices {
-    display: grid;
-    gap: 0.5rem;
-    margin: 0.7rem 0 0.85rem;
+  #main .twe-lab-section .twe-sim-choices {
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+    margin-bottom: 0.85rem;
   }
-  #main .twe-lab-section button.twe-sim-btn {
-    justify-content: flex-start;
+  #main .twe-lab-section .twe-sim-btn {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    width: 100%;
+    min-height: 44px;
+    padding: 0.6rem 0.85rem;
+    border-radius: 9px;
+    border: 1px solid var(--lab-border) !important;
+    background: var(--lab-surface) !important;
+    color: var(--lab-text) !important;
+    font-size: 0.88rem !important;
+    font-weight: 600 !important;
     text-align: left;
-    border-radius: 10px;
-    text-transform: none;
-    letter-spacing: 0;
   }
-  #main .twe-lab-section button.twe-sim-btn[aria-pressed="true"] {
-    border-color: var(--lab-accent);
-    box-shadow: inset 0 0 0 2px var(--lab-accent);
+  #main .twe-lab-section .twe-sim-btn[aria-pressed="true"] {
+    background: var(--lab-accent-soft) !important;
+    border-color: var(--lab-accent) !important;
   }
-  .twe-brief-out {
-    margin-top: 0.75rem;
-    padding: 0.85rem 0.95rem;
+  #main .twe-lab-section .twe-sim-tag {
+    flex: 0 0 auto;
+    font-family: "Courier New", Courier, monospace;
+    font-size: 0.72rem;
+    padding: 0.18rem 0.5rem;
+    border-radius: 999px;
+    background: var(--lab-card);
+    border: 1px solid var(--lab-border);
+    color: var(--lab-accent);
+  }
+  #main .twe-lab-section .twe-controls-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.55rem;
+    margin-bottom: 0.75rem;
+  }
+  #main .twe-lab-section .twe-action-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 40px;
+    padding: 0.45rem 0.9rem;
+    border-radius: 8px;
+    border: 1px solid var(--lab-accent) !important;
+    background: transparent !important;
+    color: var(--lab-accent) !important;
+    font-size: 0.8rem !important;
+    font-weight: 700 !important;
+  }
+  #main .twe-lab-section .twe-action-btn:hover {
+    background: var(--lab-accent-soft) !important;
+  }
+  #main .twe-lab-section .twe-copy-status {
+    font-size: 0.8rem;
+    color: var(--lab-muted);
+  }
+  #main .twe-lab-section .twe-brief-out {
+    margin: 0;
+    padding: 0.8rem 0.95rem;
     border-radius: 10px;
     background: var(--lab-console-bg);
     color: var(--lab-console-fg);
-    font: 0.82rem/1.55 "Courier New", Courier, monospace;
+    font-family: "Courier New", Courier, monospace;
+    font-size: 0.8rem;
+    line-height: 1.5;
     white-space: pre-wrap;
     overflow-wrap: anywhere;
-    min-height: 120px;
-  }
-  .twe-controls-row {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.55rem;
-    margin-top: 0.85rem;
-  }
-  .twe-copy-note {
-    font-size: 0.8rem;
-    color: var(--lab-muted);
-    align-self: center;
+    min-height: 108px;
   }
   @media (max-width: 900px) {
-    .twe-kpi-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .twe-lab-grid { grid-template-columns: 1fr; }
+    #main .twe-lab-section .twe-kpi-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    #main .twe-lab-section .twe-lab-grid { grid-template-columns: 1fr; }
   }
   @media (max-width: 560px) {
-    .twe-kpi-strip, .twe-node-map { grid-template-columns: 1fr; }
+    #main .twe-lab-section .twe-kpi-strip,
+    #main .twe-lab-section .twe-node-map { grid-template-columns: 1fr; }
+    #main .twe-lab-section .twe-sim-btn { flex-direction: column; align-items: flex-start; }
   }
 </style>
 
@@ -1526,8 +1606,8 @@
   <header class="major">
     <h2 id="gov-lab-heading">Executive Risk, AI Governance &amp; Research Sandbox</h2>
     <p>
-      An interactive command view built for leadership, AI governance, and Ph.D. research reviewers.
-      Switch lenses, inspect control nodes, test a governance decision, and generate a brief.
+      Interactive decision model for leadership, AI governance, and Ph.D. cyber defense (management) reviewers.
+      Switch lenses, inspect control trade-offs, and export a structured interview brief.
     </p>
   </header>
 
@@ -1537,9 +1617,9 @@
       <div class="twe-lens-tabs" role="group" aria-label="Select governance lens">
         <button type="button" class="twe-lens-btn" data-lens="soc" aria-pressed="true">SOC &amp; Ops</button>
         <button type="button" class="twe-lens-btn" data-lens="ai" aria-pressed="false">AI Governance</button>
-        <button type="button" class="twe-lens-btn" data-lens="phd" aria-pressed="false">Ph.D. Research</button>
+        <button type="button" class="twe-lens-btn" data-lens="phd" aria-pressed="false">Ph.D. Cyber Defense</button>
       </div>
-      <span class="twe-copy-note" id="twe-lens-caption">Active scope: 60+ multi-site healthcare &amp; SOX/HIPAA posture</span>
+      <span class="twe-sim-badge" id="twe-lens-caption">Simulated model · Multi-site IT &amp; controls framing</span>
     </div>
 
     <div class="twe-kpi-strip" id="twe-kpi-strip" aria-live="polite"></div>
@@ -1547,22 +1627,22 @@
     <div class="twe-lab-grid">
 
       <div class="twe-panel-box">
-        <h3>Interactive Control &amp; Telemetry Map</h3>
-        <p style="margin:0 0 0.5rem;font-size:0.9rem;">Click a node to inspect how I translate signals into policy, staffing, or evidence:</p>
+        <h3>Control &amp; Telemetry Map</h3>
+        <p class="twe-panel-lead">Select a node to inspect how operational signals map to policy, staffing, and auditability.</p>
         <div class="twe-node-map" id="twe-node-map" role="group" aria-label="Control nodes"></div>
         <div class="twe-inspector" id="twe-node-inspector" aria-live="polite"></div>
       </div>
 
       <div class="twe-panel-box">
-        <h3>Leadership &amp; Governance Triage</h3>
-        <p id="twe-scenario-prompt" style="margin:0 0 0.5rem;font-size:0.9rem;"></p>
+        <h3>Governance Triage &amp; Brief</h3>
+        <p class="twe-panel-lead" id="twe-scenario-prompt"></p>
         <div class="twe-sim-choices" id="twe-sim-choices" role="group" aria-label="Triage options"></div>
         <div class="twe-controls-row">
-          <button type="button" class="twe-action-btn" id="twe-run-audit-btn">Run Control Audit</button>
-          <button type="button" class="twe-action-btn" id="twe-copy-brief-btn">Copy Exec Brief</button>
-          <span class="twe-copy-note" id="twe-copy-status" aria-live="polite"></span>
+          <button type="button" class="twe-action-btn" id="twe-run-audit-btn">Simulate Audit</button>
+          <button type="button" class="twe-action-btn" id="twe-copy-brief-btn">Copy Brief</button>
+          <span class="twe-copy-status" id="twe-copy-status" aria-live="polite"></span>
         </div>
-        <div class="twe-brief-out" id="twe-brief-out" aria-live="polite"></div>
+        <pre class="twe-brief-out" id="twe-brief-out" aria-live="polite"></pre>
       </div>
 
     </div>
@@ -1575,84 +1655,84 @@
 (() => {
   const lenses = {
     soc: {
-      caption: "Active scope: 60+ multi-site healthcare & SOX/HIPAA posture",
+      caption: "Simulated model · Multi-site IT & controls framing",
       kpis: [
-        { label: "Endpoint Coverage", val: "400+ Managed", sub: "EDR + MDM verified", warn: false },
-        { label: "Audit Readiness", val: "SOX / HIPAA", sub: "Controls documented", warn: false },
-        { label: "Active Triage", val: "3 Anomalies", sub: "Phishing & auth review", warn: true },
-        { label: "Outage Comms", val: "Azure-Ready", sub: "Multi-site runbooks", warn: false }
+        { label: "Endpoint Scope", val: "400+ Devices", sub: "Phased EDR & MDM", warn: false },
+        { label: "Audit Posture", val: "SOX / ITGC", sub: "Evidence-mapped", warn: false },
+        { label: "Triage Queue", val: "3 Scenarios", sub: "Auth & phishing drills", warn: true },
+        { label: "Outage Comms", val: "Bilingual", sub: "Stakeholder playbooks", warn: false }
       ],
       nodes: [
-        { tag: "IAM / AUTH", title: "Identity & MFA Gate", detail: "Correlates impossible-travel sign-ins with clinic shift rosters before locking accounts to avoid blocking patient care." },
-        { tag: "ENDPOINT", title: "Patch & EDR Ring", detail: "Phased rollouts across 400+ endpoints with rollback gates so clinical workstations stay available." },
-        { tag: "COMPLIANCE", title: "SOX / ITGC Evidence", detail: "Maps change tickets, access reviews, and exception owners directly to audit-ready artifacts." },
-        { tag: "INCIDENT COMMS", title: "Executive Escalation", detail: "Pairs technical containment with plain-language stakeholder updates—including bilingual guidance during public outages." }
+        { tag: "IAM / AUTH", title: "Identity & MFA Gate", detail: "Correlates impossible-travel alerts with clinic schedules before revoking access so care teams aren't locked out blindly." },
+        { tag: "ENDPOINT", title: "Patch & EDR Ring", detail: "Uses staged rollout rings and rollback criteria so security updates protect endpoints without halting daily operations." },
+        { tag: "AUDIT TRAIL", title: "Controls & Exceptions", detail: "Links Jira escalations, approval owners, and compensating controls so internal audits stay verifiable." },
+        { tag: "COMMS", title: "Executive Escalation", detail: "Separates containment actions from status updates—keeping leadership and front-line staff aligned." }
       ],
       prompt: "Anomalous MFA prompts spike across two regional clinics at 08:15 MT. First move?",
       options: [
-        { label: "Enforce conditional risk-based containment + brief clinic leads", posture: "Contain & Communicate", brief: "ACTION: Risk-based session revoke + clinic lead SMS.\nRATIONALE: Protects PHI while preserving front-desk throughput.\nGOVERNANCE: Logs ticket ID, blast radius, and ITGC exception note." },
-        { label: "Global tenant lockdown before checking telemetry", posture: "Hard Stop", brief: "ACTION: Tenant-wide MFA reset.\nRATIONALE: Maximum short-term containment; high operational disruption.\nGOVERNANCE: Requires VP sign-off and SLA waiver tracking." },
-        { label: "Monitor-only for 2 hours to gather baseline", posture: "Observe First", brief: "ACTION: Extended SIEM correlation window.\nRATIONALE: Low disruption, higher dwell-time risk if credentialed.\nGOVERNANCE: Time-boxed to 30m with SOC lead co-sign." }
+        { label: "Targeted session revoke + clinic lead briefing", posture: "Balanced", brief: "LENS: SOC & OPS (SIMULATED)\nMOVE: Conditional session revoke + clinic lead update.\nTRADE-OFF: Contains risk while protecting front-desk throughput.\nARTIFACT: Ticketed exception + ITGC verification log." },
+        { label: "Tenant-wide lockdown before checking logs", posture: "Hard Stop", brief: "LENS: SOC & OPS (SIMULATED)\nMOVE: Tenant-wide MFA reset.\nTRADE-OFF: Fast containment, high operational disruption.\nARTIFACT: VP waiver + restoration SLA tracker." },
+        { label: "Observe-only for 2 hours to gather baseline", posture: "Delayed", brief: "LENS: SOC & OPS (SIMULATED)\nMOVE: Extended telemetry watch.\nTRADE-OFF: Minimal disruption, higher dwell-time exposure.\nARTIFACT: Time-boxed 30m check-in with SOC lead." }
       ],
       auditLines: [
-        "[SOC] Verifying NinjaOne/Bitdefender heartbeat across clinic rings...",
-        "[ITGC] Cross-checking Jira change approvals against privileged deltas...",
-        "[AUTH] Flagging 3 anomalous token replays for analyst review...",
-        "[PASS] Executive posture: AUDIT-READY with bounded risk."
+        "[SIM] Checking staged EDR ring health...",
+        "[SIM] Matching change tickets to privileged deltas...",
+        "[SIM] Verifying escalation & exception owners...",
+        "[SIM] Posture: READY FOR EXECUTIVE REVIEW"
       ]
     },
     ai: {
-      caption: "Active scope: AI governance, NIST AI RMF, model risk & shadow-AI controls",
+      caption: "Simulated model · AI governance, intake & risk-tier framing",
       kpis: [
-        { label: "Model Inventory", val: "Tiered Risk", sub: "Shadow-AI discovered", warn: true },
-        { label: "Data Boundaries", val: "PII / PHI Guard", sub: "Egress DLP enforced", warn: false },
-        { label: "Eval Cadence", val: "Red-Team + Drift", sub: "Prompt & bias checks", warn: false },
-        { label: "Human-in-Loop", val: "Defined Gates", sub: "High-impact sign-off", warn: false }
+        { label: "Intake Model", val: "Risk-Tiered", sub: "Use-case gating", warn: false },
+        { label: "Data Guard", val: "PII / PHI", sub: "Egress boundaries", warn: false },
+        { label: "Shadow AI", val: "Tracked", sub: "Discovery-first", warn: true },
+        { label: "Oversight", val: "Human-in-Loop", sub: "Sign-off thresholds", warn: false }
       ],
       nodes: [
-        { tag: "DISCOVERY", title: "Shadow AI Registry", detail: "Tracks browser extensions, API keys, and SaaS copilots so governance starts with real usage—not guesswork." },
-        { tag: "DATA GUARD", title: "RAG & Prompt DLP", detail: "Prevents regulated healthcare, HR, and student records from entering unapproved external inference endpoints." },
-        { tag: "ASSURANCE", title: "Eval & Drift Gates", detail: "Requires regression suites, hallucination thresholds, and fallback routing before promoting agentic workflows." },
-        { tag: "ACCOUNTABILITY", title: "Policy-to-Code", detail: "Translates NIST AI RMF and EU/enterprise guardrails into enforceable approval tiers and audit trails." }
+        { tag: "DISCOVERY", title: "Shadow-AI Registry", detail: "Inventories unapproved copilots and extensions first so policy reflects actual workflows rather than assumptions." },
+        { tag: "DATA SCOPE", title: "Boundary Controls", detail: "Prevents regulated records from entering external prompts until retention, residency, and DLP rules are clear." },
+        { tag: "ASSURANCE", title: "Eval & Drift Gates", detail: "Requires repeatable test cases, failure modes, and fallback paths before scaling agentic automation." },
+        { tag: "ACCOUNTABILITY", title: "Policy Ownership", detail: "Assigns named business, security, and legal owners—avoiding 'committee-only' AI governance." }
       ],
-      prompt: "Staff connect an unvetted LLM summarizer to internal ticket exports. First move?",
+      prompt: "Staff connect an unvetted AI summarizer to ticket exports. First move?",
       options: [
-        { label: "Quarantine egress, run PII/IP impact check, offer sanctioned path", posture: "Govern & Enable", brief: "ACTION: Block unapproved API key + open 48h governance review.\nRATIONALE: Stops data leakage while giving teams a safe alternative.\nGOVERNANCE: Maps to NIST AI RMF Map/Measure + DPIA log." },
-        { label: "Issue a blanket memo banning all AI tools", posture: "Policy Freeze", brief: "ACTION: Organization-wide AI prohibition.\nRATIONALE: Clear rule, but drives usage back into unmanaged personal accounts.\nGOVERNANCE: High shadow-IT blind spot." },
-        { label: "Allow pilot if vendor signs standard terms", posture: "Fast Track", brief: "ACTION: Conditional sandbox approval.\nRATIONALE: Accelerates experimentation; requires telemetry & retention audit.\nGOVERNANCE: Needs CISO + Legal co-approval." }
+        { label: "Block egress, run impact check, route to sanctioned pilot", posture: "Governed", brief: "LENS: AI GOVERNANCE (SIMULATED)\nMOVE: Quarantine export path + open structured intake.\nTRADE-OFF: Stops data leakage while preserving a safe path forward.\nARTIFACT: Data-flow note + risk-tier sign-off." },
+        { label: "Publish a blanket AI ban with no alternative", posture: "Rigid", brief: "LENS: AI GOVERNANCE (SIMULATED)\nMOVE: Broad prohibition memo.\nTRADE-OFF: Clear stance, high risk of unmanaged workarounds.\nARTIFACT: Unmonitored shadow-usage gap." },
+        { label: "Approve immediately if vendor signs terms", posture: "Fast", brief: "LENS: AI GOVERNANCE (SIMULATED)\nMOVE: Conditional pilot approval.\nTRADE-OFF: Speeds adoption, increases review debt.\nARTIFACT: Time-bound post-launch audit." }
       ],
       auditLines: [
-        "[AI-GOV] Scanning DNS/CASB logs for unauthorized LLM endpoints...",
-        "[PRIVACY] Checking prompt retention & PHI/SOX redaction rules...",
-        "[EVAL] Verifying fallback behavior on low-confidence outputs...",
-        "[PASS] Governance posture: CONDITIONAL—awaiting DPIA sign-off."
+        "[SIM] Auditing external inference egress rules...",
+        "[SIM] Checking redaction & retention constraints...",
+        "[SIM] Confirming accountable executive owner...",
+        "[SIM] Posture: CONDITIONAL — AWAITING SIGN-OFF"
       ]
     },
     phd: {
-      caption: "Active scope: D.Sc./Ph.D. Cyber Defense (Managerial) & empirical lab work",
+      caption: "Simulated model · Cyber defense (management) research framing",
       kpis: [
-        { label: "Research Track", val: "Cyber Defense", sub: "Managerial focus", warn: false },
-        { label: "Artifact Method", val: "Wireshark + Logs", sub: "Reproducible traces", warn: false },
-        { label: "Pedagogy", val: "Weber State", sub: "Hands-on labs", warn: false },
-        { label: "Open Question", val: "Alert Fatigue", sub: "Governance vs. speed", warn: true }
+        { label: "Specialization", val: "Management", sub: "Cyber Defense Ph.D.", warn: false },
+        { label: "Evidence Base", val: "Artifacts", sub: "Logs + lab traces", warn: false },
+        { label: "Teaching Lens", val: "Weber State", sub: "Applied diagnostics", warn: false },
+        { label: "Core Tension", val: "Alert Load", sub: "Speed vs. rigor", warn: true }
       ],
       nodes: [
-        { tag: "HYPOTHESIS", title: "Breach & Alert Corpus", detail: "Compares incident timelines and false-positive distributions to separate cosmetic tuning from real risk reduction." },
-        { tag: "TELEMETRY", title: "Packet & Host Proof", detail: "Uses PCAP analysis and lab baselines so leadership decisions rest on observable artifacts rather than vendor claims." },
-        { tag: "SOCIO-TECH", title: "Human Decision Load", detail: "Studies how escalation design, cognitive load, and incentives shape analyst accuracy during high-volume events." },
-        { tag: "TRANSLATION", title: "Board-Ready Findings", detail: "Turns dissertation-grade rigor into concise playbooks for CISOs, AI committees, and university classrooms." }
+        { tag: "DESIGN", title: "Problem Framing", detail: "Separates organizational incentives and workflow bottlenecks from purely technical tooling gaps." },
+        { tag: "EVIDENCE", title: "Trace Verification", detail: "Anchors managerial claims in reproducible lab artifacts (such as packet/log inspection) rather than hype." },
+        { tag: "HUMAN FACTORS", title: "Decision Fatigue", detail: "Examines how escalation thresholds and cognitive load affect accuracy during high-volume events." },
+        { tag: "TRANSLATION", title: "Board & Lab Briefs", detail: "Bridges academic rigor and practical execution for committees, CISOs, and internship teams." }
       ],
-      prompt: "Designing a Ph.D. internship study on SOC + AI triage reliability. First move?",
+      prompt: "Scoping a Ph.D. internship study on AI-assisted triage. First move?",
       options: [
-        { label: "Pre-register metrics (precision, recall, time-to-verify) on replay data", posture: "Empirical Rigor", brief: "ACTION: Anonymized alert-replay benchmark + IRB/ethics check.\nRATIONALE: Controls confounding factors before deploying AI assistance.\nGOVERNANCE: Produces publishable & defensible ROI evidence." },
-        { label: "Ship AI auto-close on live tickets and measure satisfaction", posture: "Live Experiment", brief: "ACTION: Production A/B test with human override.\nRATIONALE: Fast signal, but carries safety/audit exposure if unguarded.\nGOVERNANCE: Requires rollback SLA & shadow logging." },
-        { label: "Survey analysts only without log verification", posture: "Qualitative Only", brief: "ACTION: Structured interviews on fatigue.\nRATIONALE: Rich context on workflow friction; pair with telemetry for validity.\nGOVERNANCE: Useful Phase-1 scoping." }
+        { label: "Define baseline metrics & ethics guardrails before testing", posture: "Rigorous", brief: "LENS: PH.D. CYBER DEFENSE (SIMULATED)\nMOVE: Lock evaluation criteria + data-handling scope.\nTRADE-OFF: Slower launch, defensible findings.\nARTIFACT: Study protocol + comparable baseline." },
+        { label: "Auto-close low alerts in prod and compare tickets", posture: "Empirical", brief: "LENS: PH.D. CYBER DEFENSE (SIMULATED)\nMOVE: Bounded shadow/A-B comparison.\nTRADE-OFF: Rich signal, requires strict rollback controls.\nARTIFACT: False-negative review log." },
+        { label: "Run interviews only without log checks", posture: "Qualitative", brief: "LENS: PH.D. CYBER DEFENSE (SIMULATED)\nMOVE: Analyst workflow interviews.\nTRADE-OFF: Strong context, needs telemetry triangulation.\nARTIFACT: Thematic friction map." }
       ],
       auditLines: [
-        "[LAB] Validating schema integrity on anonymized trace set...",
-        "[METHOD] Checking baseline vs. AI-assisted triage variance...",
-        "[ETHICS] Confirming PII scrubbing & reproducible seed config...",
-        "[PASS] Research posture: REPRODUCIBLE—ready for committee review."
+        "[SIM] Validating evaluation metrics & scope...",
+        "[SIM] Checking PII/trace anonymization rules...",
+        "[SIM] Mapping findings to managerial decisions...",
+        "[SIM] Posture: SCOPED FOR COMMITTEE REVIEW"
       ]
     }
   };
@@ -1662,123 +1742,136 @@
   let activeOption = 0;
   let auditTimer = null;
 
+  const captionEl = document.getElementById("twe-lens-caption");
   const kpiStrip = document.getElementById("twe-kpi-strip");
   const nodeMap = document.getElementById("twe-node-map");
   const inspector = document.getElementById("twe-node-inspector");
   const promptEl = document.getElementById("twe-scenario-prompt");
   const choicesEl = document.getElementById("twe-sim-choices");
   const briefOut = document.getElementById("twe-brief-out");
-  const captionEl = document.getElementById("twe-lens-caption");
   const copyStatus = document.getElementById("twe-copy-status");
 
-  function renderLens() {
+  function render() {
     const data = lenses[activeLens];
     captionEl.textContent = data.caption;
 
-    document.querySelectorAll(".twe-lens-btn").forEach((btn) => {
+    document.querySelectorAll("#governance-lab .twe-lens-btn").forEach((btn) => {
       btn.setAttribute("aria-pressed", String(btn.dataset.lens === activeLens));
     });
 
-    kpiStrip.innerHTML = data.kpis.map((k) => `
-      <div class="twe-kpi-tile">
-        <span class="twe-kpi-label">${k.label}</span>
-        <span class="twe-kpi-val">${k.val}</span>
-        <span class="twe-kpi-sub${k.warn ? " warn" : ""}">${k.sub}</span>
-      </div>
-    `).join("");
+    kpiStrip.replaceChildren(...data.kpis.map((k) => {
+      const tile = document.createElement("div");
+      tile.className = "twe-kpi-tile";
+      const lbl = document.createElement("span");
+      lbl.className = "twe-kpi-label";
+      lbl.textContent = k.label;
+      const val = document.createElement("span");
+      val.className = "twe-kpi-val";
+      val.textContent = k.val;
+      const sub = document.createElement("span");
+      sub.className = "twe-kpi-sub" + (k.warn ? " warn" : "");
+      sub.textContent = k.sub;
+      tile.append(lbl, val, sub);
+      return tile;
+    }));
 
-    nodeMap.innerHTML = "";
-    data.nodes.forEach((n, idx) => {
+    nodeMap.replaceChildren(...data.nodes.map((n, idx) => {
       const btn = document.createElement("button");
       btn.type = "button";
       btn.className = "twe-node-btn";
       btn.setAttribute("aria-pressed", String(idx === activeNode));
-      btn.innerHTML = `<span class="twe-node-tag">${n.tag}</span><strong>${n.title}</strong>`;
+      const tag = document.createElement("span");
+      tag.className = "twe-node-tag";
+      tag.textContent = n.tag;
+      const title = document.createElement("span");
+      title.textContent = n.title;
+      btn.append(tag, title);
       btn.addEventListener("click", () => {
         activeNode = idx;
-        renderInspector();
-        renderNodePressed();
+        renderNodes();
       });
-      nodeMap.appendChild(btn);
-    });
-    renderInspector();
+      return btn;
+    }));
+    renderNodes();
 
     promptEl.textContent = data.prompt;
-    choicesEl.innerHTML = "";
-    data.options.forEach((opt, idx) => {
+    choicesEl.replaceChildren(...data.options.map((opt, idx) => {
       const btn = document.createElement("button");
       btn.type = "button";
       btn.className = "twe-sim-btn";
       btn.setAttribute("aria-pressed", String(idx === activeOption));
-      btn.textContent = `${opt.label} [${opt.posture}]`;
+      const label = document.createElement("span");
+      label.textContent = opt.label;
+      const tag = document.createElement("span");
+      tag.className = "twe-sim-tag";
+      tag.textContent = opt.posture;
+      btn.append(label, tag);
       btn.addEventListener("click", () => {
         activeOption = idx;
-        renderOptionPressed();
+        renderChoices();
         renderBrief();
       });
-      choicesEl.appendChild(btn);
-    });
+      return btn;
+    }));
+    renderChoices();
     renderBrief();
   }
 
-  function renderNodePressed() {
+  function renderNodes() {
+    const data = lenses[activeLens];
     [...nodeMap.children].forEach((b, i) => b.setAttribute("aria-pressed", String(i === activeNode)));
+    const n = data.nodes[activeNode];
+    inspector.textContent = `${n.title} (${n.tag}): ${n.detail}`;
   }
 
-  function renderInspector() {
-    const n = lenses[activeLens].nodes[activeNode];
-    inspector.innerHTML = `<strong>${n.title} (${n.tag}):</strong> ${n.detail}`;
-  }
-
-  function renderOptionPressed() {
+  function renderChoices() {
     [...choicesEl.children].forEach((b, i) => b.setAttribute("aria-pressed", String(i === activeOption)));
   }
 
   function renderBrief() {
-    const data = lenses[activeLens];
-    const opt = data.options[activeOption];
-    briefOut.textContent = `LENS: ${activeLens.toUpperCase()}\n${opt.brief}`;
+    briefOut.textContent = lenses[activeLens].options[activeOption].brief;
   }
 
-  document.querySelectorAll(".twe-lens-btn").forEach((btn) => {
+  document.querySelectorAll("#governance-lab .twe-lens-btn").forEach((btn) => {
     btn.addEventListener("click", () => {
+      if (auditTimer) clearInterval(auditTimer);
       activeLens = btn.dataset.lens;
       activeNode = 0;
       activeOption = 0;
       copyStatus.textContent = "";
-      renderLens();
+      render();
     });
   });
 
   document.getElementById("twe-run-audit-btn").addEventListener("click", () => {
     if (auditTimer) clearInterval(auditTimer);
-    const lines = lenses[activeLens].auditLines;
-    const opt = lenses[activeLens].options[activeOption];
+    const data = lenses[activeLens];
+    const lines = data.auditLines;
+    const brief = data.options[activeOption].brief;
     let i = 0;
     briefOut.textContent = "";
     auditTimer = setInterval(() => {
       if (i < lines.length) {
         briefOut.textContent += (i ? "\n" : "") + lines[i];
-        briefOut.scrollTop = briefOut.scrollHeight;
         i++;
       } else {
         clearInterval(auditTimer);
-        briefOut.textContent += `\n---\n${opt.brief}`;
+        briefOut.textContent += `\n---\n${brief}`;
       }
-    }, 320);
+    }, 280);
   });
 
   document.getElementById("twe-copy-brief-btn").addEventListener("click", async () => {
     const text = briefOut.textContent || "";
     try {
       await navigator.clipboard.writeText(text);
-      copyStatus.textContent = "Copied brief.";
+      copyStatus.textContent = "Copied.";
     } catch {
-      copyStatus.textContent = "Select text above to copy.";
+      copyStatus.textContent = "Select text to copy.";
     }
   });
 
-  renderLens();
+  render();
 })();
 </script>
 						
@@ -1970,5 +2063,3 @@ Email me
 	</body>
 </html>
 ```[cite: 4]
-
-If you want to tailor one specific claim in the **AI Governance** or **Ph.D. Research** lens (for instance, naming a dissertation topic or an AI framework your target labs care about), let me know and I can swap those lines in.
