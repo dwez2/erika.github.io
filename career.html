@@ -878,11 +878,23 @@
 #main #choices h3{margin-bottom:.55rem}
 #evidence{margin:.75rem 0;padding:.75rem;border-left:3px solid var(--accent);background:var(--paper)}
 #main #choices label{display:block;color:inherit;font:700 1rem/1.35 system-ui;text-transform:none;letter-spacing:0;margin:0}
-#cut{display:block;width:100%;height:44px;margin:0;accent-color:var(--accent);cursor:grab}
+#main #lab #cut[type=range]{
+ -webkit-appearance:none;appearance:none;display:block;width:100%;height:44px;margin:3px 0;padding:0;
+ background:transparent!important;border:0;box-shadow:none;border-radius:6px;cursor:pointer;
+ --rail:#bac6dc;--fill:linear-gradient(to right,var(--accent) 0 var(--position,0%),var(--rail) var(--position,0%) 100%);
+}
+#main[data-twe-theme=gaming] #lab #cut[type=range]{--rail:#536788}
+#main #lab #cut:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+#main #lab #cut::-webkit-slider-runnable-track{height:7px;border-radius:8px;background:var(--fill)}
+#main #lab #cut::-moz-range-track{height:7px;border-radius:8px;background:var(--fill)}
+#main #lab #cut::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;margin-top:-7.5px;width:22px;height:22px;border:3px solid var(--paper);background:var(--accent);border-radius:50%;box-shadow:0 0 0 1px var(--accent),0 0 10px #56c5fa77;cursor:grab}
+#main #lab #cut::-moz-range-thumb{box-sizing:border-box;width:22px;height:22px;border:3px solid var(--paper);background:var(--accent);border-radius:50%;box-shadow:0 0 0 1px var(--accent),0 0 10px #56c5fa77;cursor:grab}
+@media(forced-colors:active){#main #lab #cut[type=range]{--accent:Highlight;--rail:CanvasText;--paper:Canvas}}
 #reason{border-radius:9px;padding:.7rem;margin-bottom:.8rem;background:var(--paper)}
 #reason.bad{background:#ffebef;color:#93112a}
 #reason.good{background:#cdf9e8;color:#064a39}
-#main #actions button{flex:1 1 auto;padding:.6rem}
+#main #lab #actions{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);align-items:stretch}
+#main #lab #actions button{display:flex;justify-content:center;align-items:center;margin:0;padding:.65rem .4rem;min-width:0;min-height:48px;height:auto;line-height:1.35}
 #main #lab details{font:1rem/1.6 system-ui;margin:1rem 0}
 #lab summary{font-weight:700;cursor:pointer;padding:.7rem 0}
 #lab details a{display:inline-block;margin-right:1rem;padding:.5rem 0}
@@ -902,7 +914,7 @@
 #main #summary,#cash{display:block;font:750 1.15rem/1.5 system-ui;color:var(--signal)}
 #main #cash{font-size:clamp(1.1rem,2.3vw,1.55rem);color:white}
 #advice{margin:.55rem auto;min-height:3.1em}
-#main #clearPlan{margin:.8rem auto 0}
+
 #result i{position:absolute;top:-16px;height:12px;width:6px;animation:drop 1.8s linear;pointer-events:none}
 @media(prefers-reduced-motion:no-preference){#beam,.tray,.stats details{transition:transform .36s ease,box-shadow .3s}
 @media(hover:hover){.stats details:hover{transform:translateY(-6px)}}}
@@ -1343,6 +1355,8 @@ function select(i,focus=false){
  if(focus)id('billTitle').focus({preventScroll:true});
 }
 function update(){
+ const slider=id('cut');
+ slider.style.setProperty('--position',100*slider.valueAsNumber/Number(slider.max)+'%');
  const active=cases[current],v=values[current],risks=[],receipt=id('receipt');
  let total=0;
  receipt.replaceChildren();
